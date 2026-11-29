@@ -1,0 +1,36 @@
+{
+  "dataset": "https://github.com/google-deepmind/AQuA/blob/26b64ed1f22208c6742f47df547dfd65088ec30d/test.json",
+  "dataset_sha256": "de41581881ef95c5588c44ddc701c77fd480839241dd422a0d181262af24520c",
+  "protocol_sha256": {
+    "run_classic_sc.py": "1bdc25ba38565426104a756d7bea94fd5c47578183de034795092594f8a668b2",
+    "summarize_classic_sc.py": "55b8273da1d4753dd144df6a0ce66fb08eed85f4d562624e044417021c1ca2ed",
+    "classic_choice_parser.py": "ea308e06e3b4e0a24b852a88c4e732f01265391f8ea8706f86fa14fb61cc2982",
+    "run_aqua.py": "9a39334b0aafd65cb6053472aacd876d8bb6cd4b32c5e5a4c448d2c3247eadf7"
+  },
+  "gpu_at_launch": [
+    "4, GPU-dcfbcb79-fd8f-b8cf-c7e7-e8f765623780, 0, 0",
+    "5, GPU-1a1ef476-aa98-875d-ecba-e1b7d4e1f617, 0, 0"
+  ],
+  "start_utc": "2026-11-29T06:36:00.304261+00:00",
+  "generate": [
+    "/data/lmy/home/lmy/self-consistency/.venv-inference/bin/python",
+    "-B",
+    "-u",
+    "/data/lmy/home/lmy/self-consistency/runs/paper_aqua_test254_seed42/protocol/run_classic_sc.py",
+    "--output",
+    "/data/lmy/home/lmy/self-consistency/runs/paper_aqua_test254_seed42",
+    "--data",
+    "/data/lmy/home/lmy/self-consistency/data/aqua-test-26b64ed.json",
+    "--limit",
+    "254",
+    "--seed",
+    "42"
+  ],
+  "score": [
+    "/data/lmy/home/lmy/self-consistency/.venv-inference/bin/python",
+    "-B",
+    "-u",
+    "/data/lmy/home/lmy/self-consistency/runs/paper_aqua_test254_seed42/protocol/summarize_classic_sc.py",
+    "/data/lmy/home/lmy/self-consistency/runs/paper_aqua_test254_seed42"
+  ]
+}
