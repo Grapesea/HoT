@@ -1,0 +1,61 @@
+{
+  "row": 129,
+  "question": "An astronaut weighing 211 pounds on Earth would weigh 182 pounds on Venus. The weight of the astronaut on Venus would be approximately what percent of the astronaut’s weight on Earth?\nA)50%\nB)60%\nC)70%\nD)86%\nE)90%",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "To find what percent the astronaut's weight on Venus is of their weight on Earth, use the formula:\n\n$$\n\\text{Percent} = \\left( \\frac{\\text{Weight on Venus}}{\\text{Weight on Earth}} \\right) \\times 100\n$$\n\n$$\n\\text{Percent} = \\left( \\frac{182}{211} \\right) \\times 100 \\approx 86.26\\%\n$$\n\nSo, the weight on Venus is approximately **86%** of the weight on Earth.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 126
+        }
+      },
+      {
+        "content": "To find the percentage of the astronaut's weight on Venus compared to Earth, we use the formula:\n\n$$\n\\text{Percentage} = \\left( \\frac{\\text{Weight on Venus}}{\\text{Weight on Earth}} \\right) \\times 100\n$$\n\nSubstituting the given values:\n\n$$\n\\text{Percentage} = \\left( \\frac{182}{211} \\right) \\times 100 \\approx 86.26\\%\n$$\n\nThis is approximately **86%**.\n\n**Check units and assumptions:**  \n- Units are consistent (both weights are in pounds).  \n- The question assumes a direct comparison of weights on two planets, which is valid for this context.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 161
+        }
+      },
+      {
+        "content": "To find what percent the astronaut's weight on Venus is of their weight on Earth, use the formula:\n\n$$\n\\text{Percent} = \\left( \\frac{\\text{Weight on Venus}}{\\text{Weight on Earth}} \\right) \\times 100\n$$\n\n$$\n\\text{Percent} = \\left( \\frac{182}{211} \\right) \\times 100 \\approx 86.26\\%\n$$\n\nThis is approximately **86%**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 116
+        }
+      }
+    ],
+    [
+      {
+        "content": "The question asks for the percentage of the astronaut's weight on Venus relative to their weight on Earth. Using the formula:\n\n$$\n\\text{Percentage} = \\left( \\frac{\\text{Weight on Venus}}{\\text{Weight on Earth}} \\right) \\times 100\n$$\n\n$$\n\\text{Percentage} = \\left( \\frac{182}{211} \\right) \\times 100 \\approx 86.26\\%\n$$\n\nThis is approximately **86%**, so the correct answer is **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 550,
+          "completion_tokens": 127
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly apply the percentage formula to calculate the astronaut's weight on Venus relative to Earth. The calculation is:\n\n$$\n\\frac{182}{211} \\times 100 \\approx 86.26\\%\n$$\n\nThis rounds to **86%**, which matches option **D**.\n\n**Check units and assumptions:**  \n- Units are consistent (both weights are in pounds).  \n- The question assumes a direct comparison of weights on two planets, which is valid for this context.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 551,
+          "completion_tokens": 118
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the percentage formula to determine the astronaut's weight on Venus relative to Earth. The calculation is straightforward:  \n$$\n\\frac{182}{211} \\times 100 \\approx 86.26\\%\n$$  \nThis rounds to **86%**, which matches option **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 551,
+          "completion_tokens": 81
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

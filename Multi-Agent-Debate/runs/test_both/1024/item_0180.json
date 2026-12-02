@@ -1,0 +1,61 @@
+{
+  "row": 180,
+  "question": "A bee bypasses 0.05% of flowers it flies by because it can sense they don't have any nectar in them. How many flowers will the bee fly by to bypass 8 flowers?\nA)2000\nB)4000\nC)8000\nD)16000\nE)32000",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "To bypass 8 flowers, the bee must fly by more than 8 flowers, since it bypasses **0.05%** of the flowers it flies by.\n\nLet $ x $ be the total number of flowers the bee flies by. Then:\n\n$$\n0.05\\% \\text{ of } x = 8\n$$\n\n$$\n0.0005x = 8\n$$\n\n$$\nx = \\frac{8}{0.0005} = 16000\n$$\n\nSo, the bee must fly by **16,000** flowers to bypass 8.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 138
+        }
+      },
+      {
+        "content": "To solve this, we are told that the bee bypasses **0.05%** of the flowers it flies by. This means that **0.05%** of the total number of flowers it flies by equals **8 flowers**.\n\nLet the total number of flowers the bee flies by be $ x $.\n\nWe set up the equation:\n\n$$\n0.05\\% \\text{ of } x = 8\n$$\n\nConvert 0.05% to a decimal:\n\n$$\n0.0005 \\times x = 8\n$$\n\nSolve for $ x $:\n\n$$\nx = \\frac{8}{0.0005} = 16000\n$$\n\n**Justification:** The bee bypasses 0.05% of the flowers it flies by, and we are told this corresponds to 8 flowers. Using the percentage formula, we calculate the total number of flowers the bee flies by.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 206
+        }
+      },
+      {
+        "content": "To find how many flowers the bee flies by to bypass 8 flowers, we use the given percentage:\n\n- The bee bypasses **0.05%** of flowers.\n- This means **0.05% of total flowers = 8 flowers**.\n\nLet $ x $ be the total number of flowers the bee flies by.\n\n$$\n0.05\\% \\text{ of } x = 8\n$$\n$$\n\\frac{0.05}{100} \\times x = 8\n$$\n$$\n0.0005x = 8\n$$\n$$\nx = \\frac{8}{0.0005} = 16000\n$$\n\nSo, the bee flies by **16,000 flowers** to bypass 8 flowers.\n\n**Justification:** The bee bypasses 0.05% of the flowers it flies by, and we calculate the total number of flowers it must fly by to bypass 8 flowers using the percentage formula.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 221
+        }
+      }
+    ],
+    [
+      {
+        "content": "The bee bypasses **0.05%** of the flowers it flies by, and this corresponds to **8 flowers**. To find the total number of flowers the bee flies by, we use the formula:\n\n$$\n\\text{Percentage} \\times \\text{Total} = \\text{Part}\n$$\n\n$$\n0.05\\% \\times x = 8\n$$\n\n$$\n0.0005x = 8\n$$\n\n$$\nx = \\frac{8}{0.0005} = 16000\n$$\n\nSo, the bee must fly by **16,000 flowers** to bypass 8.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 641,
+          "completion_tokens": 149
+        }
+      },
+      {
+        "content": "The bee bypasses **0.05%** of the flowers it flies by, and we are told this corresponds to **8 flowers**. To find the total number of flowers the bee flies by, we use the formula:\n\n$$\n\\text{Percentage} \\times \\text{Total} = \\text{Part}\n$$\n\n$$\n0.05\\% \\times x = 8\n$$\n\n$$\n0.0005x = 8\n$$\n\n$$\nx = \\frac{8}{0.0005} = 16000\n$$\n\nThis means the bee must fly by **16,000 flowers** to bypass 8 flowers.\n\n**Justification:** The calculation is based on the percentage relationship between the total number of flowers and the number bypassed. The result is consistent with the given percentage and the number of bypassed flowers.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 642,
+          "completion_tokens": 193
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up the equation using the percentage relationship:  \n$$\n0.05\\% \\text{ of } x = 8\n$$  \n$$\n0.0005x = 8\n$$  \n$$\nx = \\frac{8}{0.0005} = 16000\n$$  \n\nThis calculation is accurate and leads to the correct answer.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 642,
+          "completion_tokens": 95
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

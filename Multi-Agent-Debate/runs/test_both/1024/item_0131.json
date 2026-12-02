@@ -1,0 +1,61 @@
+{
+  "row": 131,
+  "question": "[(272 - 32) (124 + 176)] / (17 x 15 - 15) = ?\nA)0\nB)2.25\nC)300\nD)400\nE)None of these",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "First, simplify each part of the expression:\n\n**Numerator:**\n- $272 - 32 = 240$\n- $124 + 176 = 300$\n- So, the numerator is $240 \\times 300 = 72,000$\n\n**Denominator:**\n- $17 \\times 15 = 255$\n- $255 - 15 = 240$\n\nNow divide:\n$$\n\\frac{72,000}{240} = 300\n$$\n\n**Answer: C) 300**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 146
+        }
+      },
+      {
+        "content": "First, simplify each part of the expression step by step:\n\n**Numerator:**\n- (272 - 32) = 240  \n- (124 + 176) = 300  \n- Multiply: 240 × 300 = 72,000\n\n**Denominator:**\n- (17 × 15) = 255  \n- 255 - 15 = 240\n\nNow divide:\n- 72,000 ÷ 240 = 300\n\n**Justification:** All operations are valid, and units are consistent (all numbers are unitless in this context). The calculation is correct.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 161
+        }
+      },
+      {
+        "content": "First, calculate the numerator:  \n(272 - 32) = 240  \n(124 + 176) = 300  \nSo, the numerator is: 240 × 300 = 72,000  \n\nNext, calculate the denominator:  \n(17 × 15) = 255  \n255 - 15 = 240  \n\nNow divide:  \n72,000 ÷ 240 = 300  \n\nSo the answer is **300**.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 133
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have correctly broken down the expression step by step and arrived at the same result: **300**. Their calculations are accurate and logically consistent.\n\n**Justification:** The numerator simplifies to $240 \\times 300 = 72,000$, and the denominator simplifies to $255 - 15 = 240$. Dividing $72,000 \\div 240 = 300$, which matches option **C**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 590,
+          "completion_tokens": 113
+        }
+      },
+      {
+        "content": "All calculations are correct. The numerator is $240 \\times 300 = 72,000$, and the denominator is $255 - 15 = 240$. Dividing $72,000 \\div 240 = 300$. The answer is valid and matches option C.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 591,
+          "completion_tokens": 79
+        }
+      },
+      {
+        "content": "Both peers correctly break down the expression and perform the calculations step by step. The numerator is calculated as (272 - 32) × (124 + 176) = 240 × 300 = 72,000. The denominator is (17 × 15) - 15 = 255 - 15 = 240. Dividing 72,000 by 240 gives 300. All steps are accurate and consistent.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 591,
+          "completion_tokens": 120
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

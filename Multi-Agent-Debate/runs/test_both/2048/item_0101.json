@@ -1,0 +1,61 @@
+{
+  "row": 101,
+  "question": "A club consists of members whose ages are in A.P. The common difference being 3 months. If the youngest member of the club is just 7 years old and the sum of the ages of all the members is 250, then number of members in the club are :\nA)18\nB)20\nC)25\nD)26\nE)27",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- The ages of club members form an **arithmetic progression (A.P.)**.\n- The **common difference** is **3 months** = **0.25 years**.\n- The **youngest member** is **7 years old**.\n- The **sum of all ages** is **250 years**.\n- We are to find the **number of members** in the club.\n\n---\n\n### Step 1: Let the number of members be $ n $.\n\nLet the ages of the members be:\n\n$$\na, a + d, a + 2d, \\dots, a + (n - 1)d\n$$\n\nWhere:\n- $ a = 7 $ (youngest member)\n- $ d = 0.25 $ (common difference in years)\n\n---\n\n### Step 2: Use the formula for the sum of an A.P.:\n\n$$\nS_n = \\frac{n}{2} [2a + (n - 1)d]\n$$\n\nWe are given $ S_n = 250 $, so:\n\n$$\n250 = \\frac{n}{2} [2(7) + (n - 1)(0.25)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25(n - 1)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25n - 0.25]\n$$\n\n$$\n250 = \\frac{n}{2} [13.75 + 0.25n]\n$$\n\n$$\n250 = \\frac{n}{2} (0.25n + 13.75)\n$$\n\n$$\n250 = \\frac{n}{2} \\cdot (0.25n + 13.75)\n$$\n\nMultiply both sides by 2:\n\n$$\n500 = n(0.25n + 13.75)\n$$\n\n$$\n500 = 0.25n^2 + 13.75n\n$$\n\nMultiply through by 4 to eliminate decimals:\n\n$$\n2000 = n^2 + 55n\n$$\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\n---\n\n### Step 3: Solve the quadratic equation:\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\nUse the quadratic formula:\n\n$$\nn = \\frac{-55 \\pm \\sqrt{55^2 + 4 \\cdot 2000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{3025 + 8000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{11025}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm 105}{2}\n$$\n\nTake the positive root:\n\n$$\nn = \\frac{-55 + 105}{2} = \\frac{50}{2} = 25\n$$\n\n---\n\n### ✅ Final Answer:\n\n**Number of members = 25**\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 713
+        }
+      },
+      {
+        "content": "We are given:\n\n- The ages of club members form an **arithmetic progression (A.P.)**.\n- The **common difference** is **3 months**.\n- The **youngest member** is **7 years old**.\n- The **sum of all ages** is **250 years**.\n- We are to find the **number of members** in the club.\n\n---\n\n### Step 1: Convert units to be consistent\n\nThe common difference is given in **months**, but the ages are in **years**. So we convert the common difference to years:\n\n$$\n3 \\text{ months} = \\frac{3}{12} = 0.25 \\text{ years}\n$$\n\n---\n\n### Step 2: Use the formula for the sum of an A.P.\n\nThe sum $ S_n $ of the first $ n $ terms of an A.P. is:\n\n$$\nS_n = \\frac{n}{2} [2a + (n - 1)d]\n$$\n\nWhere:\n- $ a = 7 $ (first term, youngest member's age)\n- $ d = 0.25 $ (common difference)\n- $ S_n = 250 $ (sum of all ages)\n\nSubstitute into the formula:\n\n$$\n250 = \\frac{n}{2} [2(7) + (n - 1)(0.25)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25(n - 1)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25n - 0.25]\n$$\n\n$$\n250 = \\frac{n}{2} [13.75 + 0.25n]\n$$\n\nMultiply both sides by 2:\n\n$$\n500 = n(13.75 + 0.25n)\n$$\n\n$$\n500 = 13.75n + 0.25n^2\n$$\n\nMultiply through by 4 to eliminate decimals:\n\n$$\n2000 = 55n + n^2\n$$\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\n---\n\n### Step 3: Solve the quadratic equation\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\nUse the quadratic formula:\n\n$$\nn = \\frac{-55 \\pm \\sqrt{55^2 - 4(1)(-2000)}}{2(1)}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{3025 + 8000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{11025}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm 105}{2}\n$$\n\nTake the positive root:\n\n$$\nn = \\frac{-55 + 105}{2} = \\frac{50}{2} = 25\n$$\n\n---\n\n### Step 4: Final Answer\n\nThe number of members in the club is **25**.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 702
+        }
+      },
+      {
+        "content": "We are given:\n\n- The ages of the members form an **arithmetic progression (A.P.)**.\n- The **common difference** is **3 months** = **0.25 years**.\n- The **youngest member** is **7 years old**.\n- The **sum of the ages** of all members is **250 years**.\n- We are to find the **number of members** in the club.\n\n---\n\n### Step 1: Let the number of members be $ n $.\n\nLet the ages of the members be:\n\n$$\na, a + d, a + 2d, \\dots, a + (n - 1)d\n$$\n\nWhere:\n- $ a = 7 $ (youngest member)\n- $ d = 0.25 $ (common difference in years)\n\n---\n\n### Step 2: Use the formula for the sum of an A.P.\n\n$$\nS_n = \\frac{n}{2} [2a + (n - 1)d]\n$$\n\nWe are given $ S_n = 250 $, so:\n\n$$\n250 = \\frac{n}{2} [2(7) + (n - 1)(0.25)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25(n - 1)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25n - 0.25]\n$$\n\n$$\n250 = \\frac{n}{2} [13.75 + 0.25n]\n$$\n\n$$\n250 = \\frac{n}{2} (0.25n + 13.75)\n$$\n\n$$\n250 = \\frac{n}{2} \\cdot (0.25n + 13.75)\n$$\n\nMultiply both sides by 2:\n\n$$\n500 = n(0.25n + 13.75)\n$$\n\n$$\n500 = 0.25n^2 + 13.75n\n$$\n\nMultiply both sides by 4 to eliminate decimals:\n\n$$\n2000 = n^2 + 55n\n$$\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\n---\n\n### Step 3: Solve the quadratic equation\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\nUse the quadratic formula:\n\n$$\nn = \\frac{-55 \\pm \\sqrt{55^2 - 4(1)(-2000)}}{2(1)}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{3025 + 8000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{11025}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm 105}{2}\n$$\n\nTake the positive root:\n\n$$\nn = \\frac{-55 + 105}{2} = \\frac{50}{2} = 25\n$$\n\n---\n\n### Final Answer:\n\n**C) 25**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 713
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given:\n\n- The ages of club members form an **arithmetic progression (A.P.)**.\n- The **common difference** is **3 months** = **0.25 years**.\n- The **youngest member** is **7 years old**.\n- The **sum of all ages** is **250 years**.\n- We are to find the **number of members** in the club.\n\nLet the number of members be $ n $, and the first term (youngest member) be $ a = 7 $.\n\nThe sum of an A.P. is given by:\n\n$$\nS_n = \\frac{n}{2} [2a + (n - 1)d]\n$$\n\nSubstitute the known values:\n\n$$\n250 = \\frac{n}{2} [2(7) + (n - 1)(0.25)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25(n - 1)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25n - 0.25]\n$$\n\n$$\n250 = \\frac{n}{2} [13.75 + 0.25n]\n$$\n\n$$\n250 = \\frac{n}{2} (0.25n + 13.75)\n$$\n\n$$\n250 = \\frac{n(0.25n + 13.75)}{2}\n$$\n\nMultiply both sides by 2:\n\n$$\n500 = n(0.25n + 13.75)\n$$\n\n$$\n500 = 0.25n^2 + 13.75n\n$$\n\nMultiply through by 4 to eliminate decimals:\n\n$$\n2000 = n^2 + 55n\n$$\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\nSolve using the quadratic formula:\n\n$$\nn = \\frac{-55 \\pm \\sqrt{55^2 + 4(2000)}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{3025 + 8000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{11025}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm 105}{2}\n$$\n\nTake the positive root:\n\n$$\nn = \\frac{-55 + 105}{2} = \\frac{50}{2} = 25\n$$\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 835,
+          "completion_tokens": 592
+        }
+      },
+      {
+        "content": "We are given:\n\n- The ages of club members form an **arithmetic progression (A.P.)**.\n- The **common difference** is **3 months** = **0.25 years**.\n- The **youngest member** is **7 years old**.\n- The **sum of all ages** is **250 years**.\n- We are to find the **number of members**.\n\nLet the number of members be $ n $, and the first term (youngest member) be $ a = 7 $.\n\nThe sum of an A.P. is given by:\n\n$$\nS_n = \\frac{n}{2} [2a + (n - 1)d]\n$$\n\nSubstitute the known values:\n\n$$\n250 = \\frac{n}{2} [2(7) + (n - 1)(0.25)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25(n - 1)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25n - 0.25]\n$$\n\n$$\n250 = \\frac{n}{2} [13.75 + 0.25n]\n$$\n\n$$\n250 = \\frac{n}{2} (0.25n + 13.75)\n$$\n\n$$\n250 = \\frac{n(0.25n + 13.75)}{2}\n$$\n\nMultiply both sides by 2:\n\n$$\n500 = n(0.25n + 13.75)\n$$\n\n$$\n500 = 0.25n^2 + 13.75n\n$$\n\nMultiply through by 4 to eliminate decimals:\n\n$$\n2000 = n^2 + 55n\n$$\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\nSolve using the quadratic formula:\n\n$$\nn = \\frac{-55 \\pm \\sqrt{55^2 + 4(2000)}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{3025 + 8000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{11025}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm 105}{2}\n$$\n\nTake the positive root:\n\n$$\nn = \\frac{-55 + 105}{2} = \\frac{50}{2} = 25\n$$\n\n---\n\n**Justification**: The quadratic equation was correctly derived and solved, leading to $ n = 25 $, which matches the given options.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 836,
+          "completion_tokens": 619
+        }
+      },
+      {
+        "content": "Both peers correctly apply the formula for the sum of an arithmetic progression:\n\n$$\nS_n = \\frac{n}{2} [2a + (n - 1)d]\n$$\n\nWhere:\n- $ S_n = 250 $ (sum of ages)\n- $ a = 7 $ (youngest member's age)\n- $ d = 0.25 $ (common difference in years)\n\nSubstituting:\n\n$$\n250 = \\frac{n}{2} [2(7) + (n - 1)(0.25)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25(n - 1)]\n$$\n\n$$\n250 = \\frac{n}{2} [14 + 0.25n - 0.25]\n$$\n\n$$\n250 = \\frac{n}{2} [13.75 + 0.25n]\n$$\n\n$$\n250 = \\frac{n}{2} (0.25n + 13.75)\n$$\n\n$$\n250 = \\frac{n(0.25n + 13.75)}{2}\n$$\n\n$$\n500 = 0.25n^2 + 13.75n\n$$\n\n$$\n0.25n^2 + 13.75n - 500 = 0\n$$\n\nMultiply through by 4 to eliminate decimals:\n\n$$\nn^2 + 55n - 2000 = 0\n$$\n\nSolve using quadratic formula:\n\n$$\nn = \\frac{-55 \\pm \\sqrt{55^2 + 4(2000)}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{3025 + 8000}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm \\sqrt{11025}}{2}\n$$\n\n$$\nn = \\frac{-55 \\pm 105}{2}\n$$\n\nTake the positive root:\n\n$$\nn = \\frac{-55 + 105}{2} = \\frac{50}{2} = 25\n$$\n\nBoth peers correctly arrive at the same result.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 835,
+          "completion_tokens": 511
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

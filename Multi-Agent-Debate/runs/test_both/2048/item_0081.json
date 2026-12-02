@@ -1,0 +1,61 @@
+{
+  "row": 81,
+  "question": "Julie’s yard is rectangular. One side of the yard is 100 feet wide. The total area of the yard is 3,000 square feet. What is the length of the other side of the yard?\nA)30 feet\nB)20 feet\nC)10 feet\nD)50 feet\nE)60 feet",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "To find the length of the other side of the rectangular yard, use the formula for the area of a rectangle:\n\n$$\n\\text{Area} = \\text{length} \\times \\text{width}\n$$\n\nWe are given:\n- Area = 3,000 square feet\n- One side (width) = 100 feet\n\nLet the unknown length be $ x $. Then:\n\n$$\n3000 = x \\times 100\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{3000}{100} = 30\n$$\n\n**Answer: A) 30 feet**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 118,
+          "completion_tokens": 145
+        }
+      },
+      {
+        "content": "To find the length of the other side of the rectangular yard, we use the formula for the area of a rectangle:\n\n$$\n\\text{Area} = \\text{length} \\times \\text{width}\n$$\n\nWe are given:\n- Area = 3,000 square feet\n- One side (width) = 100 feet\n\nLet the unknown length be $ L $. Then:\n\n$$\n3,000 = L \\times 100\n$$\n\nSolving for $ L $:\n\n$$\nL = \\frac{3,000}{100} = 30\n$$\n\n**Units and assumptions check:** The units are consistent (feet and square feet), and the assumption that the yard is rectangular is valid.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 166
+        }
+      },
+      {
+        "content": "To find the length of the other side of the yard, we use the formula for the area of a rectangle:\n\n$$\n\\text{Area} = \\text{length} \\times \\text{width}\n$$\n\nWe are given:\n- Area = 3,000 square feet\n- One side (width) = 100 feet\n\nLet the unknown side (length) be $ x $.\n\n$$\n3000 = x \\times 100\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{3000}{100} = 30\n$$\n\nSo, the length of the other side is **30 feet**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 152
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly applied the formula for the area of a rectangle and solved for the unknown length. The calculation is straightforward:\n\n$$\n\\text{Length} = \\frac{\\text{Area}}{\\text{Width}} = \\frac{3000}{100} = 30\n$$\n\nThe answer is consistent and logically derived.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 628,
+          "completion_tokens": 77
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly applied the formula for the area of a rectangle and solved for the unknown length. The calculation is straightforward: dividing the total area by the known width gives the length. The units are consistent, and the assumption of a rectangular shape is valid.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 629,
+          "completion_tokens": 61
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the formula for the area of a rectangle and solve for the unknown length. They both use the given values (area = 3,000 square feet, width = 100 feet) and correctly calculate the length as 30 feet. The reasoning is consistent and mathematically sound.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 629,
+          "completion_tokens": 76
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

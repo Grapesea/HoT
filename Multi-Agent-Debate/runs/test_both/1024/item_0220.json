@@ -1,0 +1,61 @@
+{
+  "row": 220,
+  "question": "Two numbers are in the ratio 3:5. If 9 is subtracted from each, the new numbers are in the ratio 12:23. The smaller number is?\nA)21\nB)33\nC)35\nD)42\nE)58",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the two numbers be $3x$ and $5x$ (since they are in the ratio 3:5).\n\nAfter subtracting 9 from each, the new numbers are $3x - 9$ and $5x - 9$, and their ratio is 12:23.\n\nSo we set up the equation:\n\n$$\n\\frac{3x - 9}{5x - 9} = \\frac{12}{23}\n$$\n\nCross-multiplying:\n\n$$\n23(3x - 9) = 12(5x - 9)\n$$\n\n$$\n69x - 207 = 60x - 108\n$$\n\n$$\n69x - 60x = -108 + 207\n$$\n\n$$\n9x = 99\n$$\n\n$$\nx = 11\n$$\n\nSo the smaller number is $3x = 3 \\times 11 = 33$.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 222
+        }
+      },
+      {
+        "content": "Let the two numbers be $3x$ and $5x$, since they are in the ratio 3:5.\n\nWhen 9 is subtracted from each, the new numbers are $3x - 9$ and $5x - 9$, and their ratio becomes 12:23.\n\nSo we set up the equation:\n\n$$\n\\frac{3x - 9}{5x - 9} = \\frac{12}{23}\n$$\n\nCross-multiplying:\n\n$$\n23(3x - 9) = 12(5x - 9)\n$$\n\nExpanding both sides:\n\n$$\n69x - 207 = 60x - 108\n$$\n\nSimplifying:\n\n$$\n69x - 60x = -108 + 207\n$$\n$$\n9x = 99\n$$\n$$\nx = 11\n$$\n\nSo the smaller number is $3x = 3 \\times 11 = 33$.\n\n**Check units and assumptions:**  \n- The ratio is maintained correctly.  \n- The subtraction of 9 is applied to both numbers.  \n- The resulting ratio is consistent with the given 12:23.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 277
+        }
+      },
+      {
+        "content": "Let the two numbers be $3x$ and $5x$ (since they are in the ratio 3:5).\n\nAfter subtracting 9 from each, the new numbers are $3x - 9$ and $5x - 9$, and their ratio is 12:23.\n\nSo we set up the equation:\n\n$$\n\\frac{3x - 9}{5x - 9} = \\frac{12}{23}\n$$\n\nCross-multiplying:\n\n$$\n23(3x - 9) = 12(5x - 9)\n$$\n\nExpanding both sides:\n\n$$\n69x - 207 = 60x - 108\n$$\n\nSimplify:\n\n$$\n69x - 60x = -108 + 207\n$$\n$$\n9x = 99\n$$\n$$\nx = 11\n$$\n\nSo the original numbers are:\n\n$$\n3x = 33 \\quad \\text{and} \\quad 5x = 55\n$$\n\nThe smaller number is **33**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 250
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly set up the problem by letting the numbers be $3x$ and $5x$, then subtracting 9 from each and setting up the ratio equation:\n\n$$\n\\frac{3x - 9}{5x - 9} = \\frac{12}{23}\n$$\n\nThey correctly cross-multiplied and solved for $x = 11$, leading to the original numbers $33$ and $55$, with the smaller number being $33$.\n\n**Justification:** The setup is correct, the algebra is accurate, and the final answer matches the given choices.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 131
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the problem, solve the equation, and arrive at the correct value of $ x = 11 $, leading to the smaller number being $ 3x = 33 $.\n\n- The initial assumption that the numbers are $ 3x $ and $ 5x $ is valid since they are in the ratio 3:5.\n- Subtracting 9 from each and setting up the ratio $ \\frac{3x - 9}{5x - 9} = \\frac{12}{23} $ is correct.\n- The algebraic manipulation is accurate, leading to $ x = 11 $.\n- The smaller number is indeed $ 3x = 33 $.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 820,
+          "completion_tokens": 163
+        }
+      },
+      {
+        "content": "Both peers correctly set up the problem, solve the equation, and arrive at the same answer: $ x = 11 $, leading to the smaller number being $ 3x = 33 $.\n\nThe logic is sound:  \n- The original numbers are in the ratio 3:5, so they are represented as $ 3x $ and $ 5x $.  \n- After subtracting 9 from each, the new ratio is 12:23, which leads to a valid equation.  \n- Solving the equation gives $ x = 11 $, and the smaller number is $ 3x = 33 $.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 819,
+          "completion_tokens": 142
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

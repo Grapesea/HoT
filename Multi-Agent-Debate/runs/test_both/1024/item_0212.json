@@ -1,0 +1,61 @@
+{
+  "row": 212,
+  "question": "John conducted a survey about car color. 60% of the people who took the survey were women. Of the men who were surveyed, 75% preferred red cars over green cars. If 10 men liked green cars more than red, how many people took the survey?\nA)100\nB)120\nC)50\nD)200\nE)80",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the total number of people surveyed be $ x $.\n\n- 60% of the people were women, so 40% were men.  \n  Therefore, the number of men is $ 0.4x $.\n\n- Of the men, 75% preferred red cars, so 25% preferred green cars.  \n  The number of men who preferred green cars is $ 0.25 \\times 0.4x = 0.1x $.\n\n- We are told that 10 men liked green cars more than red, so:\n  $$\n  0.1x = 10\n  $$\n\n- Solving for $ x $:\n  $$\n  x = \\frac{10}{0.1} = 100\n  $$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 127,
+          "completion_tokens": 174
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step.\n\n- Let the total number of people surveyed be **T**.\n- 60% of the people were women, so 40% were men.  \n  → Number of men = 0.4T\n\n- Of the men surveyed, 75% preferred red cars over green cars.  \n  → That means 25% of the men preferred green cars.\n\n- We are told that **10 men** liked green cars more than red.  \n  → 25% of the men = 10  \n  → 0.25 × (0.4T) = 10  \n  → 0.1T = 10  \n  → T = 100\n\n**Justification:** We used the given percentage of men and the percentage of men who preferred green cars to set up an equation and solve for the total number of people surveyed.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 128,
+          "completion_tokens": 198
+        }
+      },
+      {
+        "content": "Let's analyze the information step by step:\n\n- 60% of the people surveyed were women → 40% were men.\n- Of the men surveyed, 75% preferred red cars over green cars → 25% preferred green cars.\n- 10 men liked green cars more than red → This represents 25% of the men surveyed.\n\nLet the total number of men surveyed be **M**.\n\nFrom the information:\n- 25% of M = 10 → $ 0.25M = 10 $\n- Solving for M: $ M = \\frac{10}{0.25} = 40 $\n\nSo, there were **40 men** surveyed.\n\nSince men make up 40% of the total survey participants:\n- Let the total number of people surveyed be **T**.\n- 40% of T = 40 → $ 0.4T = 40 $\n- Solving for T: $ T = \\frac{40}{0.4} = 100 $\n\n**Answer: A) 100**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 128,
+          "completion_tokens": 241
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are told that 10 men liked green cars more than red, and this represents 25% of the men surveyed.  \nSo, 25% of the men = 10 → 1% of the men = 4 → 100% of the men = 40.  \nSince men make up 40% of the total survey participants, 40% of the total = 40 → Total = 100.\n\n**Justification:** We calculated the total number of men from the given percentage and then used the percentage of men in the total population to find the total number of people surveyed.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 714,
+          "completion_tokens": 138
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly break down the problem and solve it step by step. \n\n- 40% of the total surveyed were men.\n- 25% of those men preferred green cars, and this number is given as 10.\n- Using this, we calculate the total number of men as $ \\frac{10}{0.25} = 40 $.\n- Since men make up 40% of the total, the total number of people surveyed is $ \\frac{40}{0.4} = 100 $.\n\nThis confirms the answer is consistent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 715,
+          "completion_tokens": 134
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up the problem and solve it step by step. They both determine that 25% of the men (who make up 40% of the total) preferred green cars, which equals 10 men. This leads to the equation:\n\n$$\n0.25 \\times 0.4x = 10 \\Rightarrow 0.1x = 10 \\Rightarrow x = 100\n$$\n\nThis confirms that the total number of people surveyed is **100**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 715,
+          "completion_tokens": 119
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

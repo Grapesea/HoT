@@ -1,0 +1,61 @@
+{
+  "row": 75,
+  "question": "A ship went on a voyage. After it had traveled 180 miles a plane started with 10 times the speed of the ship. Find the distance when they meet from starting point.\nA)238\nB)289\nC)200\nD)287\nE)187",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let the speed of the ship be $ v $ miles per hour.\n\nThen the speed of the plane is $ 10v $ miles per hour.\n\nThe ship has a head start of 180 miles.\n\nLet $ t $ be the time (in hours) it takes for the plane to catch up to the ship.\n\nIn that time, the ship travels an additional distance of $ vt $, and the plane travels $ 10vt $.\n\nWhen they meet, the total distance the ship has traveled is:\n\n$$\n180 + vt\n$$\n\nThe total distance the plane has traveled is:\n\n$$\n10vt\n$$\n\nSince they meet at the same point, these distances are equal:\n\n$$\n180 + vt = 10vt\n$$\n\nSolving for $ t $:\n\n$$\n180 = 9vt \\Rightarrow t = \\frac{180}{9v} = \\frac{20}{v}\n$$\n\nNow, substitute $ t $ into the distance the ship has traveled:\n\n$$\n\\text{Distance} = 180 + vt = 180 + v \\cdot \\frac{20}{v} = 180 + 20 = 200\n$$\n\n**Answer: C) 200**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 110,
+          "completion_tokens": 278
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step.\n\n- The ship has already traveled **180 miles** before the plane starts.\n- The plane travels at **10 times the speed** of the ship.\n- We are to find the **distance from the starting point** where they meet.\n\nLet the speed of the ship be $ v $ (in miles per hour).  \nThen the speed of the plane is $ 10v $.\n\nLet $ t $ be the time (in hours) the plane travels until it meets the ship.\n\nIn that time:\n- The ship travels an additional $ vt $ miles.\n- The plane travels $ 10vt $ miles.\n\nAt the meeting point, the total distance the ship has traveled is:\n$$\n180 + vt\n$$\n\nThe total distance the plane has traveled is:\n$$\n10vt\n$$\n\nSince they meet at the same point, these distances are equal:\n$$\n180 + vt = 10vt\n$$\n\nSolving for $ t $:\n$$\n180 = 10vt - vt = 9vt\n$$\n$$\nt = \\frac{180}{9v} = \\frac{20}{v}\n$$\n\nNow, substitute $ t $ back into the expression for the distance from the starting point where they meet:\n$$\n\\text{Distance} = 180 + vt = 180 + v \\cdot \\frac{20}{v} = 180 + 20 = 200\n$$\n\n**Final Answer: C) 200**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 341
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step.\n\n- The ship has already traveled **180 miles** before the plane starts.\n- The plane travels at **10 times the speed** of the ship.\n- Let the speed of the ship be **v** (miles per hour).\n- Then the speed of the plane is **10v**.\n\nLet **t** be the time (in hours) it takes for the plane to catch up to the ship after it starts.\n\nIn that time:\n- The ship travels an additional **v × t** miles.\n- The plane travels **10v × t** miles.\n\nAt the meeting point, the total distance the ship has traveled is:\n$$\n180 + v \\times t\n$$\n\nThe total distance the plane has traveled is:\n$$\n10v \\times t\n$$\n\nSince they meet at the same point, these distances are equal:\n$$\n180 + v \\times t = 10v \\times t\n$$\n\nSolving for **t**:\n$$\n180 = 10v \\times t - v \\times t = 9v \\times t\n$$\n$$\nt = \\frac{180}{9v} = \\frac{20}{v}\n$$\n\nNow, substitute **t** back into the distance the plane travels:\n$$\n\\text{Distance} = 10v \\times t = 10v \\times \\frac{20}{v} = 200 \\text{ miles}\n$$\n\nSo, the distance from the starting point when they meet is **200 miles**.\n\n**Answer: C) 200**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 359
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly analyze the problem and arrive at the same conclusion: the distance from the starting point where the ship and the plane meet is **200 miles**.\n\n**Justification:**  \nLet the speed of the ship be $ v $. The plane's speed is $ 10v $. The ship has a 180-mile head start. Let $ t $ be the time (in hours) it takes for the plane to catch up. In that time, the ship travels an additional $ vt $ miles, and the plane travels $ 10vt $ miles. Since they meet, the total distance the ship has traveled is $ 180 + vt $, and the plane has traveled $ 10vt $. Setting these equal gives:\n\n$$\n180 + vt = 10vt \\Rightarrow 180 = 9vt \\Rightarrow t = \\frac{20}{v}\n$$\n\nSubstituting back, the distance from the starting point is:\n\n$$\n180 + vt = 180 + v \\cdot \\frac{20}{v} = 180 + 20 = 200\n$$\n\n**Final Answer: C) 200**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 727,
+          "completion_tokens": 261
+        }
+      },
+      {
+        "content": "All the peer solutions correctly model the problem and arrive at the same answer: **200 miles**. The key steps involve:\n\n- Letting the ship's speed be $ v $, so the plane's speed is $ 10v $.\n- The ship has a 180-mile head start.\n- Let $ t $ be the time the plane travels until it catches up.\n- In that time, the ship travels an additional $ vt $, so the total distance the ship has traveled is $ 180 + vt $.\n- The plane travels $ 10vt $, and since they meet, these distances are equal: $ 180 + vt = 10vt $.\n- Solving gives $ t = \\frac{20}{v} $, and substituting back gives a total distance of 200 miles.\n\n**Justification**: The logic is sound, and the answer is consistent across all derivations.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 203
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up the problem and solve it step by step. They both assume the ship's speed is $ v $, the plane's speed is $ 10v $, and the ship has a 180-mile head start. They calculate the time it takes for the plane to catch up and then find the total distance from the starting point when they meet, arriving at **200 miles**.\n\n**Justification:** The logic is sound, the equations are correct, and the final answer is consistent across both peers.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 120
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

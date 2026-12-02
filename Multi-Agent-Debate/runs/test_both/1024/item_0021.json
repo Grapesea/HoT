@@ -1,0 +1,61 @@
+{
+  "row": 21,
+  "question": "Alex and Jacob works at a toy shop that make toys. Alex takes 7 hours to make a toy, and Jacob takes 9 hours to make a toy. During a month, both of them makes 35 toys in total. If both of them have worked for almost similar number of hours how many toys have been prepared by Jacob?\nA)15\nB)16\nC)17\nD)18\nE)19",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let’s denote:\n\n- $ x $: number of toys Alex made  \n- $ y $: number of toys Jacob made  \n\nWe are given:\n\n1. $ x + y = 35 $ (total toys made)\n2. Alex takes 7 hours per toy, Jacob takes 9 hours per toy.\n3. They worked for **almost similar number of hours**, so their total hours are approximately equal.\n\nLet’s calculate the total hours each worked:\n\n- Alex’s total hours: $ 7x $\n- Jacob’s total hours: $ 9y $\n\nWe are told they worked for **almost similar number of hours**, so:\n\n$$\n7x \\approx 9y\n$$\n\nNow solve the system:\n\nFrom $ x + y = 35 $, we get $ x = 35 - y $\n\nSubstitute into the hours equation:\n\n$$\n7(35 - y) \\approx 9y\n$$\n\n$$\n245 - 7y \\approx 9y\n$$\n\n$$\n245 \\approx 16y\n$$\n\n$$\ny \\approx \\frac{245}{16} = 15.3125\n$$\n\nSo Jacob made approximately **15.31** toys. Since the number of toys must be an integer, and the total is 35, we test nearby values.\n\nTry $ y = 15 $, then $ x = 20 $\n\nCheck hours:\n\n- Alex: $ 7 \\times 20 = 140 $ hours  \n- Jacob: $ 9 \\times 15 = 135 $ hours  \n\nDifference: 5 hours — close enough.\n\nTry $ y = 16 $, then $ x = 19 $\n\n- Alex: $ 7 \\times 19 = 133 $ hours  \n- Jacob: $ 9 \\times 16 = 144 $ hours  \n\nDifference: 11 hours — not as close.\n\nSo the best fit is $ y = 15 $, with hours close to each other.\n\n**Answer: A) 15**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 453
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step.\n\n- Alex takes **7 hours** to make one toy.\n- Jacob takes **9 hours** to make one toy.\n- Together, they make **35 toys** in a month.\n- They work for **almost similar number of hours**.\n\nWe are to find how many toys **Jacob** made.\n\n---\n\n### Step 1: Define variables\n\nLet:\n- $ x $ = number of toys Alex made\n- $ y $ = number of toys Jacob made\n\nFrom the problem:\n$$\nx + y = 35 \\tag{1}\n$$\n\nAlso, since they worked for **almost similar number of hours**, the total hours worked by each should be close.\n\nLet’s calculate the total hours each worked:\n- Alex's total hours: $ 7x $\n- Jacob's total hours: $ 9y $\n\nWe are told that the hours are **almost similar**, so:\n$$\n7x \\approx 9y \\tag{2}\n$$\n\n---\n\n### Step 2: Solve the system\n\nFrom equation (1):  \n$$\nx = 35 - y\n$$\n\nSubstitute into equation (2):\n$$\n7(35 - y) \\approx 9y\n$$\n$$\n245 - 7y \\approx 9y\n$$\n$$\n245 \\approx 16y\n$$\n$$\ny \\approx \\frac{245}{16} \\approx 15.3125\n$$\n\nSo, Jacob made approximately **15.31 toys**.\n\nSince the number of toys must be an integer, and the hours are **almost similar**, the closest integer values that satisfy the condition are:\n\nTry $ y = 15 $, then $ x = 20 $\n\nCheck hours:\n- Alex: $ 7 \\times 20 = 140 $ hours\n- Jacob: $ 9 \\times 15 = 135 $ hours\n\nDifference: $ 140 - 135 = 5 $ hours — close enough.\n\nTry $ y = 16 $, then $ x = 19 $\n\nCheck hours:\n- Alex: $ 7 \\times 19 = 133 $ hours\n- Jacob: $ 9 \\times 16 = 144 $ hours\n\nDifference: $ 144 - 133 = 11 $ hours — not as close.\n\nSo, **15 toys** is the best fit.\n\n---\n\n### FINAL: A",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 538
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step.\n\nLet the number of toys made by Alex be $ x $, and the number of toys made by Jacob be $ y $.\n\nWe are given:\n- $ x + y = 35 $ (total toys made)\n- Alex takes 7 hours per toy, Jacob takes 9 hours per toy.\n- Both worked for **almost similar number of hours**.\n\nLet’s denote the number of hours Alex worked as $ 7x $, and the number of hours Jacob worked as $ 9y $.\n\nSince they worked for **almost similar number of hours**, we can assume:\n$$\n7x \\approx 9y\n$$\n\nWe can now solve the system of equations:\n1. $ x + y = 35 $\n2. $ 7x \\approx 9y $\n\nFrom equation (1), solve for $ x $:\n$$\nx = 35 - y\n$$\n\nSubstitute into equation (2):\n$$\n7(35 - y) \\approx 9y\n$$\n$$\n245 - 7y \\approx 9y\n$$\n$$\n245 \\approx 16y\n$$\n$$\ny \\approx \\frac{245}{16} \\approx 15.3125\n$$\n\nSo, Jacob made approximately **15.31** toys. Since the number of toys must be an integer, and the question says \"almost similar number of hours,\" we look for the closest integer value for $ y $ that makes the hours close.\n\nTry $ y = 15 $:\n- Jacob's hours: $ 9 \\times 15 = 135 $\n- Alex's toys: $ 35 - 15 = 20 $\n- Alex's hours: $ 7 \\times 20 = 140 $\n- Difference: $ 140 - 135 = 5 $ hours\n\nTry $ y = 16 $:\n- Jacob's hours: $ 9 \\times 16 = 144 $\n- Alex's toys: $ 35 - 16 = 19 $\n- Alex's hours: $ 7 \\times 19 = 133 $\n- Difference: $ 144 - 133 = 11 $ hours\n\nTry $ y = 17 $:\n- Jacob's hours: $ 9 \\times 17 = 153 $\n- Alex's toys: $ 35 - 17 = 18 $\n- Alex's hours: $ 7 \\times 18 = 126 $\n- Difference: $ 153 - 126 = 27 $ hours\n\nTry $ y = 18 $:\n- Jacob's hours: $ 9 \\times 18 = 162 $\n- Alex's toys: $ 35 - 18 = 17 $\n- Alex's hours: $ 7 \\times 17 = 119 $\n- Difference: $ 162 - 119 = 43 $ hours\n\nTry $ y = 14 $:\n- Jacob's hours: $ 9 \\times 14 = 126 $\n- Alex's toys: $ 35 - 14 = 21 $\n- Alex's hours: $ 7 \\times 21 = 147 $\n- Difference: $ 147 - 126 = 21 $ hours\n\nFrom the above, the closest match is when $ y = 15 $, with a difference of only 5 hours.\n\n**Answer: A) 15**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 793
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let $ x $ be the number of toys Alex made, and $ y $ be the number of toys Jacob made.  \nWe are given:\n\n- $ x + y = 35 $  \n- Alex takes 7 hours per toy, Jacob takes 9 hours per toy.  \n- They worked for **almost similar number of hours**.\n\nLet’s express the total hours worked by each:\n\n- Alex’s hours: $ 7x $  \n- Jacob’s hours: $ 9y $\n\nWe are told the hours are **almost similar**, so we want $ 7x \\approx 9y $.\n\nFrom $ x + y = 35 $, we get $ x = 35 - y $.  \nSubstitute into the hours equation:\n\n$$\n7(35 - y) \\approx 9y  \n\\Rightarrow 245 - 7y \\approx 9y  \n\\Rightarrow 245 \\approx 16y  \n\\Rightarrow y \\approx \\frac{245}{16} = 15.3125\n$$\n\nSo, $ y \\approx 15.31 $, which is closest to **15**.\n\nCheck:\n\n- If $ y = 15 $, then $ x = 20 $  \n- Alex’s hours: $ 7 \\times 20 = 140 $  \n- Jacob’s hours: $ 9 \\times 15 = 135 $  \n- Difference: $ 140 - 135 = 5 $ hours — very close.\n\nThus, the best answer is:\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 761,
+          "completion_tokens": 345
+        }
+      },
+      {
+        "content": "Let’s denote:\n\n- $ x $: number of toys Alex made  \n- $ y $: number of toys Jacob made  \n\nWe are given:\n\n1. $ x + y = 35 $  \n2. Alex takes 7 hours per toy, Jacob takes 9 hours per toy.  \n3. They worked for **almost similar number of hours**.\n\nWe are to find $ y $, the number of toys Jacob made.\n\nLet’s express the total hours worked by each:\n\n- Alex’s total hours: $ 7x $  \n- Jacob’s total hours: $ 9y $\n\nWe are told the hours are **almost similar**, so we can assume:\n\n$$\n|7x - 9y| \\text{ is small}\n$$\n\nFrom $ x + y = 35 $, we get $ x = 35 - y $. Substitute into the hours equation:\n\n$$\n|7(35 - y) - 9y| = |245 - 7y - 9y| = |245 - 16y|\n$$\n\nWe want this value to be small. Try values of $ y $:\n\n- $ y = 15 $: $ |245 - 240| = 5 $  \n- $ y = 16 $: $ |245 - 256| = 11 $  \n- $ y = 14 $: $ |245 - 224| = 21 $\n\nThe smallest difference is when $ y = 15 $, meaning Jacob made **15 toys**.\n\n---\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 343
+        }
+      },
+      {
+        "content": "Let’s denote:\n\n- $ x $: number of toys Alex made  \n- $ y $: number of toys Jacob made  \n\nWe are given:\n\n1. $ x + y = 35 $  \n2. Alex takes 7 hours per toy, Jacob takes 9 hours per toy.  \n3. They worked for **almost similar number of hours**.\n\nWe want to find the value of $ y $ (toys made by Jacob) such that the total hours worked by both are as close as possible.\n\nLet’s test the options:\n\n### Option A: $ y = 15 $, then $ x = 20 $  \n- Alex’s hours: $ 7 \\times 20 = 140 $  \n- Jacob’s hours: $ 9 \\times 15 = 135 $  \n- Difference: $ 140 - 135 = 5 $ hours — very close.\n\n### Option B: $ y = 16 $, then $ x = 19 $  \n- Alex’s hours: $ 7 \\times 19 = 133 $  \n- Jacob’s hours: $ 9 \\times 16 = 144 $  \n- Difference: $ 144 - 133 = 11 $ hours — not as close.\n\n### Option C: $ y = 17 $, then $ x = 18 $  \n- Alex’s hours: $ 7 \\times 18 = 126 $  \n- Jacob’s hours: $ 9 \\times 17 = 153 $  \n- Difference: $ 153 - 126 = 27 $ hours — much larger.\n\n### Option D: $ y = 18 $, then $ x = 17 $  \n- Alex’s hours: $ 7 \\times 17 = 119 $  \n- Jacob’s hours: $ 9 \\times 18 = 162 $  \n- Difference: $ 162 - 119 = 43 $ hours — even larger.\n\n### Option E: $ y = 19 $, then $ x = 16 $  \n- Alex’s hours: $ 7 \\times 16 = 112 $  \n- Jacob’s hours: $ 9 \\times 19 = 171 $  \n- Difference: $ 171 - 112 = 59 $ hours — largest difference.\n\nThus, **Option A** gives the closest hours worked by both, satisfying the condition of \"almost similar number of hours.\"\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 560
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

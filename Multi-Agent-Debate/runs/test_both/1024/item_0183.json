@@ -1,0 +1,61 @@
+{
+  "row": 183,
+  "question": "A number is as much greater than 36 as is less than 86. Find the Number.\nA)60\nB)56\nC)51\nD)61\nE)41",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Let the number be $ x $.\n\nIt is given that the number is as much greater than 36 as it is less than 86. This means:\n\n$$\nx - 36 = 86 - x\n$$\n\nSolving:\n\n$$\nx + x = 86 + 36 \\\\\n2x = 122 \\\\\nx = 61\n$$\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 87,
+          "completion_tokens": 87
+        }
+      },
+      {
+        "content": "Let the number be $ x $.\n\nThe problem states:  \n\"A number is as much greater than 36 as it is less than 86.\"\n\nThis means the difference between $ x $ and 36 is the same as the difference between 86 and $ x $:\n\n$$\nx - 36 = 86 - x\n$$\n\nSolving for $ x $:\n\n$$\nx + x = 86 + 36 \\\\\n2x = 122 \\\\\nx = 61\n$$\n\n**Check units and assumptions:**  \n- The problem involves simple arithmetic and no units are mentioned, so we assume all values are in the same unit (e.g., whole numbers).  \n- The assumption is that the number lies between 36 and 86, which is consistent with the result.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 88,
+          "completion_tokens": 179
+        }
+      },
+      {
+        "content": "Let the number be $ x $.\n\nAccording to the problem, the number is as much greater than 36 as it is less than 86. This means:\n\n$$\nx - 36 = 86 - x\n$$\n\nSolving for $ x $:\n\n$$\nx - 36 = 86 - x \\\\\n2x = 122 \\\\\nx = 61\n$$\n\nSo the number is **61**.\n\n**Option D) 61** is correct.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 88,
+          "completion_tokens": 112
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem states that a number is \"as much greater than 36 as it is less than 86.\" This implies the number is equidistant from 36 and 86. Therefore, it is the midpoint between 36 and 86.\n\n$$\n\\text{Midpoint} = \\frac{36 + 86}{2} = \\frac{122}{2} = 61\n$$\n\nSo the number is **61**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 494,
+          "completion_tokens": 107
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the equation:  \n$$\nx - 36 = 86 - x\n$$  \nSolving this gives:  \n$$\n2x = 122 \\Rightarrow x = 61\n$$  \nThis matches **Option D**.\n\n**Justification:** The equation correctly represents the condition that the number is equidistant from 36 and 86, and solving it yields 61, which is one of the options.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 496,
+          "completion_tokens": 108
+        }
+      },
+      {
+        "content": "Both peers correctly set up the equation $ x - 36 = 86 - x $, which represents the condition that the number is equidistant from 36 and 86. Solving this equation:\n\n$$\nx - 36 = 86 - x \\\\\n2x = 122 \\\\\nx = 61\n$$\n\nThis confirms that the number is **61**, and the correct answer is **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 495,
+          "completion_tokens": 99
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

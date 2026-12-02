@@ -1,0 +1,61 @@
+{
+  "row": 169,
+  "question": "A man spend 810 in buying trouser at Rs 70 each and shirt at 30 each. What will be the ratio of trouser and shirt when the maximum number of trouser is purchased?\nA)9 Trousers\nB)8 Trousers\nC)10 Trousers\nD)7 Trousers\nE)11 Trousers",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the number of trousers be $ x $ and the number of shirts be $ y $.\n\nGiven:\n- Cost of one trouser = Rs 70\n- Cost of one shirt = Rs 30\n- Total amount spent = Rs 810\n\nSo, the equation is:\n$$\n70x + 30y = 810\n$$\n\nWe are to find the **maximum number of trousers** that can be bought, which means we want to **maximize $ x $**.\n\nTo do this, we minimize $ y $, the number of shirts.\n\nLet’s solve for $ y $ in terms of $ x $:\n$$\n30y = 810 - 70x \\\\\ny = \\frac{810 - 70x}{30}\n$$\n\nFor $ y $ to be a whole number, $ 810 - 70x $ must be divisible by 30.\n\nTry values of $ x $ starting from the maximum possible:\n\n- $ x = 9 $: $ 70 \\times 9 = 630 $, $ 810 - 630 = 180 $, $ y = 180 / 30 = 6 $ → valid\n- $ x = 10 $: $ 70 \\times 10 = 700 $, $ 810 - 700 = 110 $, $ y = 110 / 30 = 3.666 $ → not valid\n- $ x = 11 $: $ 70 \\times 11 = 770 $, $ 810 - 770 = 40 $, $ y = 40 / 30 = 1.333 $ → not valid\n\nSo, the **maximum number of trousers** is **9**, with 6 shirts.\n\nNow, the **ratio of trousers to shirts** is:\n$$\n\\frac{9}{6} = \\frac{3}{2}\n$$\n\nBut the question asks for the **ratio of trousers and shirt when the maximum number of trousers is purchased**, and the options are the number of trousers.\n\nSo, the answer is:\n\n**A) 9 Trousers**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 497
+        }
+      },
+      {
+        "content": "To solve this, we need to determine the **maximum number of trousers** that can be bought with Rs 810, given that each trouser costs Rs 70 and each shirt costs Rs 30.\n\n---\n\n### Step 1: Maximize the number of trousers\nTo maximize the number of trousers, we should **minimize the number of shirts** (since shirts are cheaper, we can buy more of them, but we want to maximize trousers, so we should buy as few shirts as possible).\n\nLet’s assume the man buys **only trousers** to find the maximum number:\n\n$$\n\\text{Number of trousers} = \\left\\lfloor \\frac{810}{70} \\right\\rfloor = \\left\\lfloor 11.571 \\right\\rfloor = 11\n$$\n\nSo, the **maximum number of trousers** is **11**.\n\n---\n\n### Step 2: Find the number of shirts\nIf he buys 11 trousers, the cost is:\n\n$$\n11 \\times 70 = 770\n$$\n\nRemaining money:\n\n$$\n810 - 770 = 40\n$$\n\nNow, with Rs 40, how many shirts can he buy?\n\n$$\n\\left\\lfloor \\frac{40}{30} \\right\\rfloor = 1\n$$\n\nSo, he can buy **1 shirt**.\n\n---\n\n### Step 3: Find the ratio of trousers to shirts\n$$\n\\text{Ratio} = 11 : 1\n$$\n\nBut the question asks for the **ratio of trousers to shirts when the maximum number of trousers is purchased**.\n\nSo, the answer is **11 trousers : 1 shirt**, which corresponds to **11 trousers**.\n\n---\n\n### Final Answer:\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 391
+        }
+      },
+      {
+        "content": "To find the maximum number of trousers that can be bought, we need to minimize the number of shirts, since trousers are more expensive.\n\nLet:\n- $ x $ = number of trousers\n- $ y $ = number of shirts\n\nGiven:\n- Cost of one trouser = Rs 70\n- Cost of one shirt = Rs 30\n- Total amount spent = Rs 810\n\nEquation:\n$$\n70x + 30y = 810\n$$\n\nWe want to **maximize** $ x $, so we minimize $ y $.\n\nStart with the maximum possible $ x $ such that $ 70x \\leq 810 $:\n\n$$\nx = \\left\\lfloor \\frac{810}{70} \\right\\rfloor = \\left\\lfloor 11.57 \\right\\rfloor = 11\n$$\n\nCheck if $ x = 11 $ is possible:\n\n$$\n70 \\times 11 = 770\n$$\nRemaining money = $ 810 - 770 = 40 $\n\nCan we buy a shirt with Rs 40? No, since a shirt costs Rs 30, and 40 is not enough for another shirt.\n\nSo, the maximum number of trousers is **11**.\n\nNow, find the ratio of trousers to shirts:\n\n- Trousers = 11\n- Shirts = 0 (since no shirt can be bought with the remaining money)\n\nBut since we can't have 0 shirts, we try $ x = 10 $:\n\n$$\n70 \\times 10 = 700\n$$\nRemaining money = $ 810 - 700 = 110 $\n\nNow, number of shirts = $ \\left\\lfloor \\frac{110}{30} \\right\\rfloor = 3 $\n\nSo, ratio = $ 10 : 3 $\n\nBut the question asks for the **maximum number of trousers** that can be bought, which is **11**.\n\nHowever, since 11 trousers would leave Rs 40, which is not enough for a shirt, the **maximum number of trousers that can be bought with at least one shirt** is **10**.\n\nSo, the correct answer is:\n\n**A) 9 Trousers** — **No**, this is not correct.\n\n**B) 8 Trousers** — **No**\n\n**C) 10 Trousers** — **Yes**, this is the correct answer.\n\n**D) 7 Trousers** — **No**\n\n**E) 11 Trousers** — **No**, because you can't buy a shirt with the remaining money.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 594
+        }
+      }
+    ],
+    [
+      {
+        "content": "To maximize the number of trousers, we minimize the number of shirts. Let’s calculate the maximum number of trousers that can be bought with Rs 810.\n\nLet $ x $ = number of trousers, $ y $ = number of shirts.\n\n$$\n70x + 30y = 810\n$$\n\nTo maximize $ x $, set $ y = 0 $:\n\n$$\n70x = 810 \\Rightarrow x = \\frac{810}{70} = 11.57\n$$\n\nSince $ x $ must be an integer, the maximum number of trousers is **11**.\n\nNow, check if 11 trousers can be bought with Rs 810:\n\n$$\n11 \\times 70 = 770\n$$\n\nRemaining money: $ 810 - 770 = 40 $\n\nCan we buy a shirt with Rs 40? No, since a shirt costs Rs 30, and we have Rs 40 left. So, we can buy **1 shirt** with Rs 30, leaving Rs 10 unused.\n\nThus, the ratio of trousers to shirts is **11:1**.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 662,
+          "completion_tokens": 264
+        }
+      },
+      {
+        "content": "Let’s analyze the problem again carefully.\n\nWe are given:\n- Total money = Rs 810\n- Cost of one trouser = Rs 70\n- Cost of one shirt = Rs 30\n\nWe are to find the **maximum number of trousers** that can be bought, and then determine the **ratio of trousers to shirts** in that scenario.\n\n---\n\n### Step 1: Maximize the number of trousers\n\nTo maximize the number of trousers, we should **minimize the number of shirts** (since shirts are cheaper). So, we try to buy as many trousers as possible with the total amount.\n\nLet’s calculate the **maximum number of trousers** that can be bought:\n\n$$\n\\text{Max trousers} = \\left\\lfloor \\frac{810}{70} \\right\\rfloor = \\left\\lfloor 11.571 \\right\\rfloor = 11\n$$\n\nSo, the **maximum number of trousers** is **11**.\n\nNow, let’s calculate how much money is left after buying 11 trousers:\n\n$$\n\\text{Cost of 11 trousers} = 11 \\times 70 = 770\n$$\n$$\n\\text{Remaining money} = 810 - 770 = 40\n$$\n\nNow, check if the remaining Rs 40 can buy a shirt:\n\n$$\n\\text{Cost of 1 shirt} = 30\n$$\n$$\n\\text{Remaining money} = 40 \\Rightarrow \\text{Can buy 1 shirt}\n$$\n\nSo, with 11 trousers and 1 shirt, the total cost is:\n\n$$\n11 \\times 70 + 1 \\times 30 = 770 + 30 = 800\n$$\n\nWait! That’s **Rs 800**, not Rs 810. So, we have **Rs 10 left**.\n\nThat means we **cannot** buy a shirt with the remaining Rs 40 (since 30 is the cost of one shirt, and 10 is not enough for another shirt).\n\nSo, the **maximum number of trousers** is **11**, and the number of shirts is **0**.\n\nBut the question asks for the **ratio of trousers to shirts when the maximum number of trousers is purchased**.\n\nIf **no shirts** are bought, the ratio is **11:0**, which is undefined.\n\nHowever, the options are only the number of trousers, not the ratio. So, the question is likely asking for the **maximum number of trousers** that can be bought, which is **11**.\n\n---\n\n### Final Answer:\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 664,
+          "completion_tokens": 581
+        }
+      },
+      {
+        "content": "Let’s analyze the problem again carefully.\n\nWe are given:\n- Total amount spent = Rs 810\n- Cost of one trouser = Rs 70\n- Cost of one shirt = Rs 30\n\nWe are to find the **ratio of trousers to shirts** when the **maximum number of trousers** is purchased.\n\n---\n\n### Step 1: Maximize the number of trousers\nTo maximize the number of trousers, we should **minimize the number of shirts**.\n\nLet:\n- $ x $ = number of trousers\n- $ y $ = number of shirts\n\nEquation:\n$$\n70x + 30y = 810\n$$\n\nWe want to **maximize $ x $**. To do this, we minimize $ y $, starting from $ y = 0 $.\n\nTry $ y = 0 $:\n$$\n70x = 810 \\Rightarrow x = \\frac{810}{70} = 11.57 \\Rightarrow \\text{Not an integer}\n$$\n\nTry $ y = 1 $:\n$$\n70x + 30 = 810 \\Rightarrow 70x = 780 \\Rightarrow x = \\frac{780}{70} = 11.14 \\Rightarrow \\text{Not an integer}\n$$\n\nTry $ y = 2 $:\n$$\n70x + 60 = 810 \\Rightarrow 70x = 750 \\Rightarrow x = \\frac{750}{70} = 10.71 \\Rightarrow \\text{Not an integer}\n$$\n\nTry $ y = 3 $:\n$$\n70x + 90 = 810 \\Rightarrow 70x = 720 \\Rightarrow x = \\frac{720}{70} = 10.29 \\Rightarrow \\text{Not an integer}\n$$\n\nTry $ y = 4 $:\n$$\n70x + 120 = 810 \\Rightarrow 70x = 690 \\Rightarrow x = \\frac{690}{70} = 9.86 \\Rightarrow \\text{Not an integer}\n$$\n\nTry $ y = 5 $:\n$$\n70x + 150 = 810 \\Rightarrow 70x = 660 \\Rightarrow x = \\frac{660}{70} = 9.43 \\Rightarrow \\text{Not an integer}\n$$\n\nTry $ y = 6 $:\n$$\n70x + 180 = 810 \\Rightarrow 70x = 630 \\Rightarrow x = \\frac{630}{70} = 9 \\Rightarrow \\text{Integer}\n$$\n\nSo, when $ x = 9 $, $ y = 6 $, and the total is:\n$$\n70(9) + 30(6) = 630 + 180 = 810\n$$\n\nThis is a valid solution, and it gives the **maximum number of trousers** (9) that can be bought with the given amount.\n\n---\n\n### Step 2: Find the ratio of trousers to shirts\n$$\n\\text{Ratio} = \\frac{9}{6} = \\frac{3}{2}\n$$\n\nBut the question asks for the **number of trousers** when the **maximum number of trousers is purchased**, not the ratio.\n\nSo, the correct answer is:\n\n**A) 9 Trousers**\n\n---\n\n### FINAL: A",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 664,
+          "completion_tokens": 774
+        }
+      }
+    ]
+  ],
+  "first_vote": null,
+  "final_vote": "E"
+}

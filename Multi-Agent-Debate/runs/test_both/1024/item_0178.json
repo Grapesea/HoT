@@ -1,0 +1,61 @@
+{
+  "row": 178,
+  "question": "What will be the cost of gardening 1-metre – broad boundary around a rectangular plot having perimeter of 340 metres at the rate of 10 per square metre?\nA)3400\nB)1700\nC)3440\nD)Cannot be determined\nE)None of these",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To find the cost of gardening a 1-metre broad boundary around a rectangular plot, we need to determine the **area of the boundary**.\n\nLet the length and width of the rectangular plot be $ l $ and $ w $, respectively.\n\n### Step 1: Use the perimeter to form an equation\nThe perimeter of a rectangle is given by:\n$$\n2(l + w) = 340 \\Rightarrow l + w = 170\n$$\n\n### Step 2: Find the area of the boundary\nThe boundary is 1 metre wide around the plot. This forms a larger rectangle around the original one. The dimensions of the larger rectangle are:\n- Length: $ l + 2 $\n- Width: $ w + 2 $\n\nSo, the area of the larger rectangle is:\n$$\n(l + 2)(w + 2)\n$$\n\nThe area of the original plot is:\n$$\nlw\n$$\n\nThus, the area of the boundary is:\n$$\n(l + 2)(w + 2) - lw = lw + 2l + 2w + 4 - lw = 2l + 2w + 4\n$$\n\nFrom earlier, $ l + w = 170 $, so:\n$$\n2l + 2w = 2(l + w) = 2 \\times 170 = 340\n$$\n\nTherefore, the area of the boundary is:\n$$\n340 + 4 = 344 \\text{ square metres}\n$$\n\n### Step 3: Calculate the cost\nAt the rate of 10 per square metre:\n$$\n344 \\times 10 = 3440\n$$\n\n### Final Answer:\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 110,
+          "completion_tokens": 373
+        }
+      },
+      {
+        "content": "To determine the cost of gardening a 1-metre broad boundary around a rectangular plot, we need to calculate the **area of the boundary** and then multiply it by the **rate per square metre**.\n\n### Step-by-step:\n\n1. **Perimeter of the plot** = 340 m  \n   The perimeter of a rectangle is given by:  \n   $$\n   P = 2(l + w)\n   $$  \n   where $ l $ is the length and $ w $ is the width.\n\n2. **We are not given the actual dimensions** of the rectangle, only the perimeter.  \n   Therefore, we **cannot determine the exact area** of the boundary, because the area of the boundary depends on both the length and width of the rectangle.\n\n3. **The boundary is 1-metre wide**, so the area of the boundary is the area of the larger rectangle (original plot + 1 m on all sides) minus the area of the original plot.\n\n   Let the original plot have length $ l $ and width $ w $.  \n   Then the area of the boundary is:  \n   $$\n   \\text{Area of boundary} = (l + 2)(w + 2) - lw = 2l + 2w + 4\n   $$  \n   Since $ 2(l + w) = 340 $, we know $ l + w = 170 $.  \n   So, the area of the boundary becomes:  \n   $$\n   2(l + w) + 4 = 2(170) + 4 = 344 \\text{ m}^2\n   $$\n\n4. **Rate per square metre** = 10  \n   So, the total cost = $ 344 \\times 10 = 3440 $\n\n### Final Answer:\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 394
+        }
+      },
+      {
+        "content": "To determine the cost of gardening a 1-metre broad boundary around a rectangular plot, we need to find the **area of the boundary**.\n\n### Step 1: Understand the given\n- **Perimeter of the rectangular plot** = 340 metres\n- **Width of the boundary** = 1 metre\n- **Rate of gardening** = ₹10 per square metre\n\n### Step 2: Let the length and breadth of the rectangle be $ l $ and $ b $, respectively.\n\nWe know:\n$$\n2(l + b) = 340 \\Rightarrow l + b = 170\n$$\n\n### Step 3: Area of the boundary\nThe boundary is a 1-metre wide strip around the rectangle. This forms a larger rectangle with:\n- **Length** = $ l + 2 $\n- **Breadth** = $ b + 2 $\n\nSo, the **area of the boundary** is:\n$$\n\\text{Area} = (l + 2)(b + 2) - lb = lb + 2l + 2b + 4 - lb = 2l + 2b + 4\n$$\n\nFrom earlier, $ l + b = 170 $, so:\n$$\n\\text{Area} = 2(l + b) + 4 = 2(170) + 4 = 340 + 4 = 344 \\text{ square metres}\n$$\n\n### Step 4: Cost of gardening\n$$\n\\text{Cost} = 344 \\times 10 = ₹3440\n$$\n\n### Final Answer:\n**C) 3440**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 366
+        }
+      }
+    ],
+    [
+      {
+        "content": "To determine the cost of gardening a 1-metre broad boundary around a rectangular plot, we need to calculate the **area of the boundary**.\n\n### Step 1: Use the perimeter to find $ l + w $\nGiven:\n- Perimeter = 340 m  \n- Perimeter of a rectangle = $ 2(l + w) $  \nSo, $ l + w = \\frac{340}{2} = 170 $ m\n\n### Step 2: Calculate the area of the boundary\nThe boundary is 1 metre wide around the plot. This forms a larger rectangle with dimensions:\n- Length = $ l + 2 $\n- Width = $ w + 2 $\n\nSo, the area of the larger rectangle is:\n$$\n(l + 2)(w + 2) = lw + 2l + 2w + 4\n$$\n\nThe area of the original plot is $ lw $, so the area of the boundary is:\n$$\n(lw + 2l + 2w + 4) - lw = 2l + 2w + 4 = 2(l + w) + 4\n$$\n\nSubstitute $ l + w = 170 $:\n$$\n2(170) + 4 = 340 + 4 = 344 \\text{ m}^2\n$$\n\n### Step 3: Calculate the cost\nAt the rate of 10 per square metre:\n$$\n344 \\times 10 = 3440\n$$\n\n### Final Answer:\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 760,
+          "completion_tokens": 341
+        }
+      },
+      {
+        "content": "To determine the cost of gardening a 1-metre broad boundary around a rectangular plot, we need to calculate the **area of the boundary**.\n\n### Key Points:\n- The **perimeter** of the plot is 340 m, so $ 2(l + w) = 340 $, which gives $ l + w = 170 $.\n- A 1-metre wide boundary around the plot increases the **total area** to be gardened. This area is the **difference** between the area of the larger rectangle (plot + boundary) and the original plot.\n- The **larger rectangle** has dimensions $ (l + 2) $ and $ (w + 2) $, so its area is $ (l + 2)(w + 2) $.\n- The **original area** is $ lw $.\n- The **area of the boundary** is:\n  $$\n  (l + 2)(w + 2) - lw = lw + 2l + 2w + 4 - lw = 2l + 2w + 4\n  $$\n- Since $ l + w = 170 $, then $ 2l + 2w = 340 $, so the area of the boundary is:\n  $$\n  340 + 4 = 344 \\text{ m}^2\n  $$\n- At the rate of 10 per square metre, the total cost is:\n  $$\n  344 \\times 10 = 3440\n  $$\n\n### Final Answer:\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 761,
+          "completion_tokens": 351
+        }
+      },
+      {
+        "content": "The problem involves calculating the area of a 1-metre wide boundary around a rectangular plot with a given perimeter of 340 metres. The key is to recognize that the area of the boundary is not simply the perimeter multiplied by 1, but rather the **difference between the area of the larger rectangle (including the boundary)** and the **area of the original plot**.\n\nHowever, the given solution assumes that the area of the boundary is $ 2(l + w) + 4 $, which is **incorrect**. This formula is not a standard geometric formula for the area of a boundary. The correct approach would require knowing the **dimensions** of the plot (length and width), which are not provided.\n\nSince the **length and width are not given**, we **cannot** determine the exact area of the boundary, and therefore **cannot** calculate the cost.\n\n### Final Answer:\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 760,
+          "completion_tokens": 187
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

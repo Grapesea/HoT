@@ -1,0 +1,61 @@
+{
+  "row": 78,
+  "question": "The average (arithmetic mean) of the weight of 10 vehicles is 12.2 tons. The average weight of the group of vehicles increased by 2.6 tons after a new heavy duty truck was added to the group? What is the weight in tons of the heavy duty truck?\nA)40.8\nB)41.6\nC)42.2\nD)43.5\nE)44.8",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- The average weight of 10 vehicles is **12.2 tons**.\n- After adding a new heavy-duty truck, the **average weight increases by 2.6 tons**.\n- We are to find the **weight of the new truck**.\n\n---\n\n### Step 1: Total weight of the original 10 vehicles\n$$\n\\text{Total weight} = 10 \\times 12.2 = 122 \\text{ tons}\n$$\n\n---\n\n### Step 2: New average after adding the truck\n$$\n\\text{New average} = 12.2 + 2.6 = 14.8 \\text{ tons}\n$$\n\n---\n\n### Step 3: Total weight of the 11 vehicles\n$$\n\\text{New total weight} = 11 \\times 14.8 = 162.8 \\text{ tons}\n$$\n\n---\n\n### Step 4: Weight of the new truck\n$$\n\\text{Weight of truck} = 162.8 - 122 = 40.8 \\text{ tons}\n$$\n\n---\n\n**Answer: A) 40.8**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 137,
+          "completion_tokens": 261
+        }
+      },
+      {
+        "content": "We are given:\n\n- The average weight of 10 vehicles is **12.2 tons**.\n- After adding a new heavy-duty truck, the **average weight increases by 2.6 tons**.\n- We are to find the **weight of the new truck**.\n\n---\n\n### Step 1: Total weight of the original 10 vehicles\n$$\n\\text{Total weight} = 10 \\times 12.2 = 122 \\text{ tons}\n$$\n\n---\n\n### Step 2: New average after adding the truck\n$$\n\\text{New average} = 12.2 + 2.6 = 14.8 \\text{ tons}\n$$\n\n---\n\n### Step 3: Total weight of the 11 vehicles\n$$\n\\text{New total weight} = 11 \\times 14.8 = 162.8 \\text{ tons}\n$$\n\n---\n\n### Step 4: Weight of the new truck\n$$\n\\text{Weight of truck} = 162.8 - 122 = 40.8 \\text{ tons}\n$$\n\n---\n\n### Justification:\n- We used the definition of average to compute the total weight before and after adding the truck.\n- The difference between the new total and the original total gives the weight of the new truck.\n- All units are consistent (tons), and the assumption is that the average increases due to the addition of the new truck, which is reasonable.\n\n---\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 138,
+          "completion_tokens": 322
+        }
+      },
+      {
+        "content": "We are given:\n\n- The average weight of 10 vehicles is **12.2 tons**.\n- After adding a new heavy-duty truck, the **average weight increases by 2.6 tons**.\n- We are to find the **weight of the new truck**.\n\n---\n\n### Step 1: Total weight of the original 10 vehicles\n$$\n\\text{Total weight} = 10 \\times 12.2 = 122 \\text{ tons}\n$$\n\n---\n\n### Step 2: New average after adding the truck\n$$\n\\text{New average} = 12.2 + 2.6 = 14.8 \\text{ tons}\n$$\n\n---\n\n### Step 3: Total weight of the 11 vehicles (including the new truck)\n$$\n\\text{New total weight} = 11 \\times 14.8 = 162.8 \\text{ tons}\n$$\n\n---\n\n### Step 4: Weight of the new truck\n$$\n\\text{Weight of new truck} = 162.8 - 122 = 40.8 \\text{ tons}\n$$\n\n---\n\n**Answer: A) 40.8**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 138,
+          "completion_tokens": 267
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given:\n\n- The average weight of 10 vehicles is **12.2 tons**.\n- After adding a new truck, the **average increases by 2.6 tons**, so the new average is **12.2 + 2.6 = 14.8 tons**.\n- We are to find the **weight of the new truck**.\n\n---\n\n### Step 1: Total weight of the original 10 vehicles  \n$$\n10 \\times 12.2 = 122 \\text{ tons}\n$$\n\n---\n\n### Step 2: Total weight of the 11 vehicles (including the new truck)  \n$$\n11 \\times 14.8 = 162.8 \\text{ tons}\n$$\n\n---\n\n### Step 3: Weight of the new truck  \n$$\n162.8 - 122 = 40.8 \\text{ tons}\n$$\n\n---\n\n**Answer: A) 40.8**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 715,
+          "completion_tokens": 216
+        }
+      },
+      {
+        "content": "We are given:\n\n- The average weight of 10 vehicles is **12.2 tons**, so the total weight is $10 \\times 12.2 = 122$ tons.\n- After adding a new truck, the average increases by **2.6 tons**, making the new average $12.2 + 2.6 = 14.8$ tons.\n- The new total weight is $11 \\times 14.8 = 162.8$ tons.\n- The weight of the new truck is the difference: $162.8 - 122 = 40.8$ tons.\n\nAll units are consistent, and the logic follows correctly.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 716,
+          "completion_tokens": 156
+        }
+      },
+      {
+        "content": "The original total weight of 10 vehicles is $10 \\times 12.2 = 122$ tons.  \nAfter adding the new truck, the average weight becomes $12.2 + 2.6 = 14.8$ tons.  \nThe new total weight of 11 vehicles is $11 \\times 14.8 = 162.8$ tons.  \nThe weight of the new truck is $162.8 - 122 = 40.8$ tons.  \n\nThis matches option A.  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 716,
+          "completion_tokens": 128
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

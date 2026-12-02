@@ -1,0 +1,61 @@
+{
+  "row": 219,
+  "question": "The average wages of a worker during a fortnight comprising of 15 consecutive working days was $90 per day. During the first 7 days, his average wage was $87 per day and the average wage during the last 7 days was $92 per day. What was his wage on the 8th day?\nA)$83\nB)$92\nC)$90\nD)$97\nE)$104",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "To find the wage on the 8th day, we use the total wages over the 15-day period and subtract the wages from the first 7 days and the last 7 days.\n\n- Total wages for 15 days = $15 \\times 90 = 1350$\n- Wages for first 7 days = $7 \\times 87 = 609$\n- Wages for last 7 days = $7 \\times 92 = 644$\n\nNow, subtract the wages of the first 7 and last 7 days from the total:\n\n$$\n\\text{Wage on the 8th day} = 1350 - 609 - 644 = 1350 - 1253 = 97\n$$\n\n**Answer: D) $97**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 189
+        }
+      },
+      {
+        "content": "To find the wage on the 8th day, we need to calculate the total wages for the 15-day period and subtract the wages for the first 7 days and the last 7 days.\n\n### Step 1: Total wages for 15 days\nAverage wage = $90 per day  \nTotal wages = 15 × $90 = **$1350**\n\n### Step 2: Wages for the first 7 days\nAverage wage = $87 per day  \nTotal wages = 7 × $87 = **$609**\n\n### Step 3: Wages for the last 7 days\nAverage wage = $92 per day  \nTotal wages = 7 × $92 = **$644**\n\n### Step 4: Wages on the 8th day\nTotal wages for 15 days = $1350  \nWages for first 7 days + last 7 days = $609 + $644 = **$1253**\n\nWage on the 8th day = $1350 − $1253 = **$97**\n\n### Justification:\n- We used the average wage to compute total wages for the full period and for the two sub-periods.\n- The 8th day is the only day not included in the first 7 or last 7 days, so we subtract the known totals to find it.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 136,
+          "completion_tokens": 307
+        }
+      },
+      {
+        "content": "To find the wage on the 8th day, we can use the total wages over the 15-day period and subtract the wages from the first 7 days and the last 7 days.\n\n- Total wages for 15 days = 15 × $90 = $1350  \n- Wages for first 7 days = 7 × $87 = $609  \n- Wages for last 7 days = 7 × $92 = $644  \n\nNow, subtract the wages of the first 7 and last 7 days from the total:\n\n- Wages on the 8th day = $1350 - $609 - $644 = $1350 - $1253 = **$97**\n\n**Justification:** The total wages for the 15 days is $1350. Subtracting the wages of the first 7 days and the last 7 days gives the wage on the 8th day.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 136,
+          "completion_tokens": 218
+        }
+      }
+    ],
+    [
+      {
+        "content": "The total wages for 15 days = 15 × $90 = $1350  \nWages for first 7 days = 7 × $87 = $609  \nWages for last 7 days = 7 × $92 = $644  \n\nWage on the 8th day = $1350 − $609 − $644 = $97  \n\n**Justification:** The 8th day is the only day not included in the first 7 or last 7 days, so subtracting those totals from the overall total gives the wage on the 8th day.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 742,
+          "completion_tokens": 141
+        }
+      },
+      {
+        "content": "The total wages for 15 days is $15 \\times 90 = 1350$.  \nThe wages for the first 7 days is $7 \\times 87 = 609$.  \nThe wages for the last 7 days is $7 \\times 92 = 644$.  \n\nTo find the wage on the 8th day, subtract the wages of the first 7 and last 7 days from the total:\n\n$$\n1350 - 609 - 644 = 1350 - 1253 = 97\n$$\n\nThis calculation is correct and consistent with the given data.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 149
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the total wages for the 15-day period and subtract the wages from the first 7 days and the last 7 days to find the wage on the 8th day.\n\n- Total wages for 15 days = $15 × $90 = $1350  \n- Wages for first 7 days = $7 × $87 = $609  \n- Wages for last 7 days = $7 × $92 = $644  \n- Wage on the 8th day = $1350 − $609 − $644 = $97  \n\nThis calculation is accurate and consistent across both peers.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 155
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

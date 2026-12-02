@@ -1,0 +1,61 @@
+{
+  "row": 141,
+  "question": "A flagstaff 17.5 metre high casts a shadow of length 40.25 metre. The height of building, which casts a shadow of length 28.75 metre under similar conditions will be :\nA)12 metre\nB)12.5 metre\nC)13.5 metre\nD)14 metre\nE)15 metre",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "The problem involves similar triangles, where the ratio of the height of the flagstaff to the length of its shadow is the same as the ratio of the height of the building to the length of its shadow.\n\nLet the height of the building be $ h $.\n\nWe are given:\n- Height of flagstaff = 17.5 m\n- Length of flagstaff's shadow = 40.25 m\n- Length of building's shadow = 28.75 m\n\nUsing the proportion:\n\n$$\n\\frac{17.5}{40.25} = \\frac{h}{28.75}\n$$\n\nSolving for $ h $:\n\n$$\nh = \\frac{17.5 \\times 28.75}{40.25}\n$$\n\n$$\nh = \\frac{503.125}{40.25} \\approx 12.5\n$$\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 204
+        }
+      },
+      {
+        "content": "The problem involves similar triangles formed by the flagstaff and its shadow, and the building and its shadow. Since the conditions are similar, the ratio of height to shadow length remains constant.\n\n**Check units and assumptions:**\n- All measurements are in meters, so units are consistent.\n- The triangles are similar, so the ratio of height to shadow length is the same for both the flagstaff and the building.\n\n**Justification:**\nLet the height of the building be $ h $.\n\nUsing the ratio from the flagstaff:\n$$\n\\frac{17.5}{40.25} = \\frac{h}{28.75}\n$$\n\nSolving for $ h $:\n$$\nh = \\frac{17.5 \\times 28.75}{40.25}\n$$\n\n$$\nh = \\frac{503.125}{40.25} \\approx 12.5\n$$\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 208
+        }
+      },
+      {
+        "content": "We are given that a flagstaff of height 17.5 m casts a shadow of 40.25 m. We are to find the height of a building that casts a shadow of 28.75 m under similar conditions.\n\nThis is a **similar triangles** problem, where the ratio of height to shadow length remains constant.\n\n### Step 1: Find the ratio of height to shadow length for the flagstaff:\n$$\n\\text{Ratio} = \\frac{17.5}{40.25}\n$$\n\n$$\n\\text{Ratio} = \\frac{17.5}{40.25} = \\frac{70}{161} = \\frac{10}{23} \\approx 0.4348\n$$\n\n### Step 2: Use the same ratio to find the height of the building:\nLet the height of the building be $ h $. Then:\n$$\n\\frac{h}{28.75} = \\frac{10}{23}\n$$\n\n$$\nh = \\frac{10}{23} \\times 28.75 = \\frac{287.5}{23} = 12.5\n$$\n\n### Final Answer:\n**B) 12.5 metre**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 284
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem involves similar triangles, where the ratio of height to shadow length is constant under similar conditions.\n\nGiven:\n- Height of flagstaff = 17.5 m\n- Shadow of flagstaff = 40.25 m\n- Shadow of building = 28.75 m\n\nUsing the ratio:\n$$\n\\frac{17.5}{40.25} = \\frac{h}{28.75}\n$$\n\nSolving for $ h $:\n$$\nh = \\frac{17.5 \\times 28.75}{40.25} = \\frac{503.125}{40.25} \\approx 12.5\n$$\n\nThus, the height of the building is **12.5 metres**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 751,
+          "completion_tokens": 177
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly identify the problem as involving similar triangles and apply the correct proportional reasoning. The key is that the ratio of height to shadow length remains constant under similar conditions.\n\nUsing the given values:\n\n- Height of flagstaff = 17.5 m  \n- Shadow of flagstaff = 40.25 m  \n- Shadow of building = 28.75 m  \n- Let height of building = $ h $\n\nUsing the proportion:\n\n$$\n\\frac{17.5}{40.25} = \\frac{h}{28.75}\n$$\n\nSolving for $ h $:\n\n$$\nh = \\frac{17.5 \\times 28.75}{40.25} = \\frac{503.125}{40.25} \\approx 12.5\n$$\n\nThis confirms the height of the building is **12.5 m**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 753,
+          "completion_tokens": 209
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly identify the problem as involving similar triangles and apply the proportion correctly. The calculation is accurate, and the result is approximately 12.5 meters.\n\n**Justification:** The ratio of height to shadow length remains constant under similar conditions, so the height of the building is calculated using the same ratio as the flagstaff.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 77
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

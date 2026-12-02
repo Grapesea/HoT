@@ -1,0 +1,61 @@
+{
+  "row": 249,
+  "question": "The capacity of a tank of dimensions (8 m × 6 m × 2.5 m) is\nA)120 litres\nB)1200 litres\nC)12000 litres\nD)120000 litres\nE)None of these",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "To find the capacity of the tank, calculate its volume:\n\n$$\n\\text{Volume} = \\text{length} \\times \\text{width} \\times \\text{height} = 8 \\times 6 \\times 2.5 = 120 \\, \\text{m}^3\n$$\n\nSince $1 \\, \\text{m}^3 = 1000 \\, \\text{litres}$, the capacity is:\n\n$$\n120 \\times 1000 = 120,000 \\, \\text{litres}\n$$\n\nThus, the correct answer is **D) 120000 litres**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 154
+        }
+      },
+      {
+        "content": "To find the capacity of the tank, we first calculate its volume in cubic meters:\n\n$$\n\\text{Volume} = 8 \\, \\text{m} \\times 6 \\, \\text{m} \\times 2.5 \\, \\text{m} = 120 \\, \\text{m}^3\n$$\n\nNext, we convert cubic meters to liters. Since $1 \\, \\text{m}^3 = 1000 \\, \\text{liters}$:\n\n$$\n120 \\, \\text{m}^3 = 120 \\times 1000 = 120,000 \\, \\text{liters}\n$$\n\nThus, the correct answer is **D) 120000 litres**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 179
+        }
+      },
+      {
+        "content": "To find the capacity of the tank, calculate its volume in cubic meters and then convert to liters.\n\nVolume = length × width × height  \n= 8 m × 6 m × 2.5 m  \n= 120 m³  \n\nSince 1 m³ = 1000 liters,  \n120 m³ = 120 × 1000 = 120,000 liters  \n\nThus, the correct answer is **D)120000 litres**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 114
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculate the volume of the tank as $8 \\times 6 \\times 2.5 = 120 \\, \\text{m}^3$, and then convert it to liters by multiplying by 1000, resulting in $120,000 \\, \\text{liters}$. Therefore, the correct answer is **D) 120000 litres**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 597,
+          "completion_tokens": 95
+        }
+      },
+      {
+        "content": "All the calculations are consistent: the volume of the tank is $8 \\times 6 \\times 2.5 = 120 \\, \\text{m}^3$, and since $1 \\, \\text{m}^3 = 1000 \\, \\text{liters}$, the capacity is $120 \\times 1000 = 120,000 \\, \\text{liters}$. Therefore, the correct answer is **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 598,
+          "completion_tokens": 113
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the volume of the tank as 120 m³ and then convert it to liters by multiplying by 1000, resulting in 120,000 liters. This matches option D.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 598,
+          "completion_tokens": 58
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

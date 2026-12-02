@@ -1,0 +1,9 @@
+{
+  "total": 254,
+  "first_vote_correct": 203,
+  "final_vote_correct": 207,
+  "final_vote_accuracy": 0.8149606299212598,
+  "no_final_majority": 23,
+  "prompt_tokens": 623730,
+  "completion_tokens": 455689
+}

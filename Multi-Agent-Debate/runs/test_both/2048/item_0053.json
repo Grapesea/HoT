@@ -1,0 +1,61 @@
+{
+  "row": 53,
+  "question": "There are 10 oranges in a basket. Find the no. of ways in which 2 oranges are chosen from the basket?\nA)45\nB)90\nC)120\nD)150\nE)180",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "To find the number of ways to choose 2 oranges from 10, we use the combination formula:\n\n$$\n\\binom{10}{2} = \\frac{10 \\times 9}{2 \\times 1} = 45\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 95,
+          "completion_tokens": 61
+        }
+      },
+      {
+        "content": "To find the number of ways to choose 2 oranges from 10, we use the combination formula:\n\n$$\n\\binom{n}{r} = \\frac{n!}{r!(n-r)!}\n$$\n\nHere, $ n = 10 $ and $ r = 2 $:\n\n$$\n\\binom{10}{2} = \\frac{10!}{2!(10-2)!} = \\frac{10 \\times 9}{2 \\times 1} = 45\n$$\n\nUnits and assumptions: The problem assumes that the oranges are distinguishable only by their identity, and we are choosing without regard to order. This is a standard combination problem.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 96,
+          "completion_tokens": 151
+        }
+      },
+      {
+        "content": "To find the number of ways to choose 2 oranges from 10, we use the combination formula:\n\n$$\n\\binom{10}{2} = \\frac{10 \\times 9}{2 \\times 1} = 45\n$$\n\nSo, the correct answer is **A) 45**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 96,
+          "completion_tokens": 75
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem asks for the number of ways to choose 2 oranges from 10, which is a classic combination problem. The formula for combinations is:\n\n$$\n\\binom{n}{r} = \\frac{n!}{r!(n-r)!}\n$$\n\nHere, $ n = 10 $ and $ r = 2 $, so:\n\n$$\n\\binom{10}{2} = \\frac{10 \\times 9}{2 \\times 1} = 45\n$$\n\nThis calculation assumes that the order of selection does not matter, which is correct for choosing items without regard to sequence.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 429,
+          "completion_tokens": 135
+        }
+      },
+      {
+        "content": "Both peers correctly applied the combination formula to calculate the number of ways to choose 2 oranges from 10, resulting in 45. This is a standard combination problem where order does not matter, and the formula $\\binom{10}{2} = \\frac{10 \\times 9}{2 \\times 1} = 45$ is appropriate.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 430,
+          "completion_tokens": 82
+        }
+      },
+      {
+        "content": "Both peers correctly apply the combination formula to solve the problem. The key is that the order of selection does not matter when choosing 2 oranges from 10, making it a combination problem, not a permutation one. Using the formula:\n\n$$\n\\binom{10}{2} = \\frac{10 \\times 9}{2 \\times 1} = 45\n$$\n\nThis confirms that the correct answer is **45**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 430,
+          "completion_tokens": 99
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

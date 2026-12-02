@@ -1,0 +1,61 @@
+{
+  "row": 175,
+  "question": "Jerry purchased a 1-year $5,000 bond that paid an annual interest rate of 12% compounded every six months. How much interest had this bond accrued at maturity?\nA)$5102\nB)$618\nC)$216\nD)$202\nE)$200",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "To find the interest accrued on a bond with compound interest, we use the formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ P = 5000 $ (principal)\n- $ r = 0.12 $ (annual interest rate)\n- $ n = 2 $ (compounded semi-annually)\n- $ t = 1 $ (1 year)\n\n$$\nA = 5000 \\left(1 + \\frac{0.12}{2}\\right)^{2 \\cdot 1} = 5000 \\left(1 + 0.06\\right)^2 = 5000 \\cdot (1.06)^2\n$$\n\n$$\n1.06^2 = 1.1236\n$$\n\n$$\nA = 5000 \\cdot 1.1236 = 5618\n$$\n\nInterest accrued = $ A - P = 5618 - 5000 = 618 $\n\n**Answer: B) $618**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 110,
+          "completion_tokens": 253
+        }
+      },
+      {
+        "content": "To determine the interest accrued on a bond with compound interest, we use the compound interest formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A $ is the amount of money accumulated after n years, including interest.\n- $ P $ is the principal amount (initial amount of money).\n- $ r $ is the annual interest rate (decimal).\n- $ n $ is the number of times that interest is compounded per year.\n- $ t $ is the time the money is invested for in years.\n\nGiven:\n- $ P = 5000 $\n- $ r = 12\\% = 0.12 $\n- $ n = 2 $ (compounded every 6 months)\n- $ t = 1 $ year\n\nNow plug in the values:\n\n$$\nA = 5000 \\left(1 + \\frac{0.12}{2}\\right)^{2 \\times 1}\n$$\n$$\nA = 5000 \\left(1 + 0.06\\right)^2\n$$\n$$\nA = 5000 \\times (1.06)^2\n$$\n$$\nA = 5000 \\times 1.1236\n$$\n$$\nA = 5618\n$$\n\nThe total amount after 1 year is $5618. The interest accrued is:\n\n$$\n\\text{Interest} = A - P = 5618 - 5000 = 618\n$$\n\n**Justification**: The bond compounds interest semi-annually, so we used the correct compounding frequency. The final amount is calculated correctly, and the interest is the difference between the final amount and the principal.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 389
+        }
+      },
+      {
+        "content": "To calculate the interest accrued on a bond with compound interest, we use the formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A $ = final amount\n- $ P $ = principal amount = $5,000\n- $ r $ = annual interest rate = 12% = 0.12\n- $ n $ = number of times interest is compounded per year = 2 (semi-annually)\n- $ t $ = time in years = 1\n\n$$\nA = 5000 \\left(1 + \\frac{0.12}{2}\\right)^{2 \\times 1} = 5000 \\left(1 + 0.06\\right)^2 = 5000 \\times (1.06)^2\n$$\n\n$$\n1.06^2 = 1.1236\n$$\n\n$$\nA = 5000 \\times 1.1236 = 5618\n$$\n\nInterest accrued = Final amount - Principal = $5618 - $5000 = **$618**\n\n**Justification for each option:**\n- **A) $5102** – Incorrect, this is less than the principal.\n- **B) $618** – Correct, matches the calculated interest.\n- **C) $216** – Incorrect, too low.\n- **D) $202** – Incorrect, too low.\n- **E) $200** – Incorrect, too low.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 357
+        }
+      }
+    ],
+    [
+      {
+        "content": "The bond has a principal of $5,000, an annual interest rate of 12%, compounded semi-annually over 1 year. Using the compound interest formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\n$$\nA = 5000 \\left(1 + \\frac{0.12}{2}\\right)^{2} = 5000 \\times (1.06)^2 = 5000 \\times 1.1236 = 5618\n$$\n\nInterest accrued = $ A - P = 5618 - 5000 = 618 $\n\nThis matches option **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 745,
+          "completion_tokens": 166
+        }
+      },
+      {
+        "content": "The calculation of the final amount using the compound interest formula is correct:\n\n$$\nA = 5000 \\left(1 + \\frac{0.12}{2}\\right)^{2} = 5000 \\cdot (1.06)^2 = 5000 \\cdot 1.1236 = 5618\n$$\n\nInterest accrued = $ 5618 - 5000 = 618 $\n\nThis matches option **B**. All assumptions (compounding semi-annually, 1-year term, correct rate) are valid.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 746,
+          "completion_tokens": 135
+        }
+      },
+      {
+        "content": "Both peers correctly applied the compound interest formula. The principal is $5,000, the annual interest rate is 12%, compounded semi-annually over 1 year. Using the formula:\n\n$$\nA = 5000 \\left(1 + \\frac{0.12}{2}\\right)^{2} = 5000 \\cdot (1.06)^2 = 5000 \\cdot 1.1236 = 5618\n$$\n\nInterest accrued = $ 5618 - 5000 = 618 $\n\nThis matches option **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 746,
+          "completion_tokens": 142
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

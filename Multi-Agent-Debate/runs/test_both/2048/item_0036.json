@@ -1,0 +1,61 @@
+{
+  "row": 36,
+  "question": "While selling a watch, a shopkeeper gives a discount of 5%. If he gives a discount of 7%, he earns Rs. 15 less as profit. The marked price of the watch is:\nA)Rs. 697.50\nB)Rs. 712.50\nC)Rs. 787.50\nD)Rs. 750\nE)Rs. 780",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Let the **marked price** of the watch be **Rs. x**.\n\n- When a **5% discount** is given, the **selling price** is:  \n  $ x \\times (1 - 0.05) = 0.95x $\n\n- When a **7% discount** is given, the **selling price** is:  \n  $ x \\times (1 - 0.07) = 0.93x $\n\nThe difference in selling price is:  \n$ 0.95x - 0.93x = 0.02x $\n\nThis difference equals **Rs. 15** (as profit is reduced by Rs. 15).  \nSo:  \n$ 0.02x = 15 $\n\nSolving for $ x $:  \n$ x = \\frac{15}{0.02} = 750 $\n\n**Therefore, the marked price is Rs. 750.**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 137,
+          "completion_tokens": 213
+        }
+      },
+      {
+        "content": "Let the **marked price (MP)** of the watch be **Rs. x**.\n\n### Case 1: 5% discount\n- Selling price (SP₁) = MP × (1 - 5%) = x × 0.95\n- Profit = SP₁ - Cost Price (CP)\n\n### Case 2: 7% discount\n- Selling price (SP₂) = MP × (1 - 7%) = x × 0.93\n- Profit = SP₂ - CP\n\nGiven:  \nProfit in Case 1 - Profit in Case 2 = Rs. 15  \nSo:  \n(x × 0.95 - CP) - (x × 0.93 - CP) = 15  \nSimplify:  \nx × 0.95 - x × 0.93 = 15  \nx × (0.95 - 0.93) = 15  \nx × 0.02 = 15  \nx = 15 / 0.02 = 750\n\n### Justification:\n- The difference in profit is due to the difference in discount, which is 2% of the marked price.\n- 2% of the marked price equals Rs. 15.\n- Therefore, the marked price is Rs. 750.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 138,
+          "completion_tokens": 292
+        }
+      },
+      {
+        "content": "Let the **marked price** of the watch be **Rs. x**.\n\n### Case 1: Discount of 5%\nSelling price = $ x - 0.05x = 0.95x $\n\n### Case 2: Discount of 7%\nSelling price = $ x - 0.07x = 0.93x $\n\nThe difference in selling price = $ 0.95x - 0.93x = 0.02x $\n\nThis difference equals the **Rs. 15 less profit**, so:\n\n$$\n0.02x = 15\n$$\n\n$$\nx = \\frac{15}{0.02} = 750\n$$\n\n### Final Answer:\n**D) Rs. 750**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 138,
+          "completion_tokens": 176
+        }
+      }
+    ],
+    [
+      {
+        "content": "The key idea is that the **difference in profit** (Rs. 15) is due to the **difference in discount** (2% of the marked price). This leads to the equation:\n\n$$\n0.02x = 15 \\Rightarrow x = \\frac{15}{0.02} = 750\n$$\n\nThis calculation is consistent across all peer arguments, and the logic is sound.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 789,
+          "completion_tokens": 94
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly model the problem by considering the difference in selling prices due to the change in discount. The key assumption is that the **cost price remains constant**, and the **difference in profit** is directly due to the **difference in selling price**. This is a valid assumption because the problem states that the profit decreases by Rs. 15 when the discount increases by 2%, implying that the cost price is fixed.\n\nThe calculation is also correct:  \n$$\n0.02x = 15 \\Rightarrow x = \\frac{15}{0.02} = 750\n$$\n\nThus, the marked price is **Rs. 750**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 791,
+          "completion_tokens": 152
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the marked price by recognizing that the difference in selling prices due to a 2% discount equals Rs. 15. This leads to the equation:\n\n$$\n0.02x = 15 \\Rightarrow x = \\frac{15}{0.02} = 750\n$$\n\nThis confirms that the marked price is **Rs. 750**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 790,
+          "completion_tokens": 95
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

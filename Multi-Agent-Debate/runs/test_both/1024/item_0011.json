@@ -1,0 +1,61 @@
+{
+  "row": 11,
+  "question": "At a certain factory, 10 percent of the staplers produced on Monday were defective and 2 percent of the non-defective staplers were rejected by mistake. If 72 of the non-defective staplers were rejected, what was the number of staplers produced that day?\nA)4,000\nB)4,200\nC)4,500\nD)4,800\nE)5,000",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are told:\n\n- 10% of the staplers were **defective**.\n- 2% of the **non-defective** staplers were **rejected by mistake**.\n- 72 non-defective staplers were rejected.\n\nLet the total number of staplers produced be $ x $.\n\n### Step 1: Find the number of non-defective staplers\nSince 10% were defective, 90% were non-defective:\n\n$$\n\\text{Non-defective} = 0.9x\n$$\n\n### Step 2: Find the number of non-defective staplers rejected\n2% of the non-defective staplers were rejected:\n\n$$\n\\text{Rejected non-defective} = 0.02 \\times 0.9x = 0.018x\n$$\n\nWe are told this equals 72:\n\n$$\n0.018x = 72\n$$\n\n### Step 3: Solve for $ x $\n\n$$\nx = \\frac{72}{0.018} = 4000\n$$\n\n### Final Answer:\n**A) 4,000**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 139,
+          "completion_tokens": 253
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step.\n\nWe are told:\n\n- 10% of the staplers produced were **defective**.\n- 2% of the **non-defective** staplers were **rejected by mistake**.\n- 72 non-defective staplers were rejected.\n\nWe are to find the **total number of staplers produced** that day.\n\n---\n\n### Step 1: Let the total number of staplers produced be $ x $.\n\n- Number of **defective** staplers = $ 0.10x $\n- Number of **non-defective** staplers = $ x - 0.10x = 0.90x $\n\n---\n\n### Step 2: 2% of the non-defective staplers were rejected by mistake.\n\nSo, the number of **rejected non-defective** staplers is:\n\n$$\n0.02 \\times 0.90x = 0.018x\n$$\n\nWe are told this equals 72:\n\n$$\n0.018x = 72\n$$\n\n---\n\n### Step 3: Solve for $ x $:\n\n$$\nx = \\frac{72}{0.018} = 4000\n$$\n\n---\n\n### Final Answer:\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 275
+        }
+      },
+      {
+        "content": "We are given:\n\n- 10% of the staplers produced were **defective**.\n- 2% of the **non-defective** staplers were **rejected by mistake**.\n- 72 non-defective staplers were rejected.\n\nLet the total number of staplers produced be $ x $.\n\n### Step 1: Find the number of non-defective staplers\nIf 10% were defective, then 90% were non-defective:\n\n$$\n\\text{Non-defective} = 0.9x\n$$\n\n### Step 2: Find the number of non-defective staplers rejected\n2% of the non-defective staplers were rejected:\n\n$$\n\\text{Rejected non-defective} = 0.02 \\times 0.9x = 0.018x\n$$\n\nWe are told this equals 72:\n\n$$\n0.018x = 72\n$$\n\n### Step 3: Solve for $ x $\n\n$$\nx = \\frac{72}{0.018} = 4000\n$$\n\n### Final Answer:\n**A) 4,000**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 255
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the total number of staplers produced be $ x $.\n\n- 10% of the staplers were defective, so 90% were non-defective: $ 0.9x $.\n- 2% of the non-defective staplers were rejected by mistake: $ 0.02 \\times 0.9x = 0.018x $.\n- We are told that 72 non-defective staplers were rejected: $ 0.018x = 72 $.\n\nSolving for $ x $:\n\n$$\nx = \\frac{72}{0.018} = 4000\n$$\n\n### Final Answer:\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 789,
+          "completion_tokens": 154
+        }
+      },
+      {
+        "content": "Let’s recheck the logic and calculations.\n\n- Let the total number of staplers produced be $ x $.\n- 10% are defective → $ 0.10x $ are defective.\n- Therefore, $ 0.90x $ are non-defective.\n- 2% of the non-defective staplers were rejected by mistake → $ 0.02 \\times 0.90x = 0.018x $.\n- We are told that 72 non-defective staplers were rejected → $ 0.018x = 72 $.\n- Solving for $ x $:  \n  $$\n  x = \\frac{72}{0.018} = 4000\n  $$\n\nThis matches the previous calculations and reasoning.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 791,
+          "completion_tokens": 179
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly identify that 90% of the staplers are non-defective (since 10% are defective), and 2% of those non-defective staplers were rejected by mistake. This gives:\n\n$$\n0.02 \\times 0.9x = 0.018x\n$$\n\nWe are told that 72 non-defective staplers were rejected, so:\n\n$$\n0.018x = 72\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{72}{0.018} = 4000\n$$\n\nThis confirms the total number of staplers produced is **4,000**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 790,
+          "completion_tokens": 161
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

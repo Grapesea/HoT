@@ -1,0 +1,61 @@
+{
+  "row": 247,
+  "question": "John would make the 3-letter codes with diffenrent 5 vowels and 20 consonants with the condition that the middle letter must be vowel and the first letter and the third letter must be different from each other and are both consonant. How many different codes can be made?\nA)1,980\nB)2,020\nC)2,100\nD)2,200\nE)1,900",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- 5 vowels\n- 20 consonants\n- A 3-letter code with the following conditions:\n  - The **middle letter** must be a **vowel**.\n  - The **first and third letters** must be **consonants**.\n  - The **first and third letters must be different**.\n\n---\n\n### Step-by-step:\n\n1. **Middle letter (position 2):**  \n   Must be a **vowel**.  \n   There are **5 choices** for this.\n\n2. **First letter (position 1):**  \n   Must be a **consonant**, and **different** from the third letter.  \n   So, we can choose **any of the 20 consonants** for the first letter.\n\n3. **Third letter (position 3):**  \n   Must be a **consonant**, and **different** from the first letter.  \n   So, after choosing the first letter (a consonant), there are **19 remaining consonants** for the third letter.\n\n---\n\n### Total number of codes:\n\n$$\n\\text{Total} = (\\text{choices for middle letter}) \\times (\\text{choices for first letter}) \\times (\\text{choices for third letter})\n$$\n\n$$\n= 5 \\times 20 \\times 19 = 1900\n$$\n\n---\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 139,
+          "completion_tokens": 296
+        }
+      },
+      {
+        "content": "We are given:\n\n- 5 vowels\n- 20 consonants\n- A 3-letter code with the following conditions:\n  1. The **middle letter must be a vowel**.\n  2. The **first and third letters must be consonants**.\n  3. The **first and third letters must be different**.\n\n---\n\n### Step-by-step breakdown:\n\n1. **Middle letter (position 2):**  \n   Must be a **vowel**.  \n   There are **5 choices** for this position.\n\n2. **First letter (position 1):**  \n   Must be a **consonant**.  \n   There are **20 choices**.\n\n3. **Third letter (position 3):**  \n   Must be a **consonant**, and **different** from the first letter.  \n   So, after choosing the first letter (20 choices), there are **19 remaining consonants** for the third letter.\n\n---\n\n### Total number of codes:\n\n$$\n\\text{Total} = (\\text{choices for middle letter}) \\times (\\text{choices for first letter}) \\times (\\text{choices for third letter})\n$$\n\n$$\n\\text{Total} = 5 \\times 20 \\times 19 = 1900\n$$\n\n---\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 283
+        }
+      },
+      {
+        "content": "We are given:\n\n- 5 vowels\n- 20 consonants\n- A 3-letter code with the following conditions:\n  1. The **middle letter must be a vowel**.\n  2. The **first and third letters must be consonants**.\n  3. The **first and third letters must be different**.\n\n---\n\n### Step 1: Choose the middle letter (vowel)\nThere are **5 vowels**, so:\n\n- Number of choices for the middle letter = **5**\n\n---\n\n### Step 2: Choose the first letter (consonant)\nThere are **20 consonants**, so:\n\n- Number of choices for the first letter = **20**\n\n---\n\n### Step 3: Choose the third letter (consonant, different from the first)\nAfter choosing the first letter, we must choose a **different consonant** for the third letter.\n\n- So, number of choices for the third letter = **20 - 1 = 19**\n\n---\n\n### Step 4: Multiply all choices\nTotal number of different codes =  \n$$\n5 \\times 20 \\times 19 = 1900\n$$\n\n---\n\n### Final Answer:\n**A) 1,900**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 264
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given:\n\n- 5 vowels\n- 20 consonants\n- A 3-letter code with the following conditions:\n  - The **middle letter must be a vowel**.\n  - The **first and third letters must be consonants**.\n  - The **first and third letters must be different**.\n\n---\n\n### Step-by-step:\n\n1. **Middle letter (position 2):** Must be a vowel.  \n   - There are **5** choices.\n\n2. **First letter (position 1):** Must be a consonant.  \n   - There are **20** choices.\n\n3. **Third letter (position 3):** Must be a consonant **different** from the first letter.  \n   - After choosing the first consonant, there are **19** remaining consonants.\n\n---\n\n### Total number of codes:\n\n$$\n\\text{Total} = 5 \\times 20 \\times 19 = 1900\n$$\n\n---\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 695,
+          "completion_tokens": 213
+        }
+      },
+      {
+        "content": "We are given:\n\n- 5 vowels\n- 20 consonants\n- A 3-letter code with the following conditions:\n  1. The **middle letter must be a vowel**.\n  2. The **first and third letters must be consonants**.\n  3. The **first and third letters must be different**.\n\n---\n\n### Step-by-step:\n\n1. **Middle letter (position 2):** Must be a vowel.  \n   - There are **5** choices.\n\n2. **First letter (position 1):** Must be a consonant.  \n   - There are **20** choices.\n\n3. **Third letter (position 3):** Must be a consonant **different** from the first letter.  \n   - After choosing the first letter, there are **19** remaining consonants.\n\n---\n\n### Total number of codes:\n\n$$\n\\text{Total} = 5 \\times 20 \\times 19 = 1900\n$$\n\n---\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 696,
+          "completion_tokens": 218
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the number of valid 3-letter codes as follows:\n\n- **Middle letter**: Must be a vowel → 5 choices.\n- **First letter**: Must be a consonant → 20 choices.\n- **Third letter**: Must be a consonant **different** from the first → 19 choices.\n\n$$\n\\text{Total} = 5 \\times 20 \\times 19 = 1900\n$$\n\nThis matches **Option E**.\n\n---\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 695,
+          "completion_tokens": 114
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 26,
+  "question": "At 6% per annum simple interest, Rahul borrowed Rs. 500. What amount will he pay to clear the debt after 4 years\nA)750\nB)700\nC)620\nD)600\nE)None of these",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To calculate the amount Rahul will pay after 4 years at 6% per annum simple interest:\n\n**Simple Interest (SI) = P × R × T**  \nWhere:  \n- P = Principal = Rs. 500  \n- R = Rate = 6% = 0.06  \n- T = Time = 4 years  \n\nSI = 500 × 0.06 × 4 = 120  \n\n**Total amount = Principal + Interest = 500 + 120 = 620**\n\nSo, Rahul will pay **Rs. 620**.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 102,
+          "completion_tokens": 137
+        }
+      },
+      {
+        "content": "To calculate the amount Rahul will pay after 4 years with simple interest, we use the formula:\n\n$$\n\\text{Simple Interest (SI)} = \\frac{P \\times R \\times T}{100}\n$$\n\nWhere:\n- $ P = 500 $ (Principal)\n- $ R = 6\\% $ (Rate of interest per annum)\n- $ T = 4 $ years (Time)\n\n$$\n\\text{SI} = \\frac{500 \\times 6 \\times 4}{100} = \\frac{12000}{100} = 120\n$$\n\nSo, the total amount to be paid is:\n\n$$\n\\text{Amount} = P + \\text{SI} = 500 + 120 = 620\n$$\n\nThis matches option **C**.\n\n**Check units and assumptions:**\n- Units are consistent (Rs. and percentage per annum).\n- Simple interest formula is correctly applied.\n- Time is in years, rate is annual, so no conversion is needed.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 237
+        }
+      },
+      {
+        "content": "To calculate the amount Rahul will pay after 4 years with simple interest:\n\n**Simple Interest (SI) = P × R × T**  \nWhere:  \n- P = Principal = Rs. 500  \n- R = Rate = 6% per annum = 0.06  \n- T = Time = 4 years  \n\n**SI = 500 × 0.06 × 4 = 120**\n\n**Total amount to be paid = Principal + Interest = 500 + 120 = 620**\n\nSo, the correct answer is **C) 620**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 137
+        }
+      }
+    ],
+    [
+      {
+        "content": "The calculation of simple interest is correct:  \n**SI = 500 × 0.06 × 4 = 120**  \n**Total amount = 500 + 120 = 620**  \n\nThis matches option **C**.  \n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 594,
+          "completion_tokens": 66
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly apply the simple interest formula:\n\n$$\n\\text{SI} = P \\times R \\times T\n$$\n\nWhere:\n- $ P = 500 $\n- $ R = 6\\% = 0.06 $\n- $ T = 4 $\n\n$$\n\\text{SI} = 500 \\times 0.06 \\times 4 = 120\n$$\n\n$$\n\\text{Total amount} = 500 + 120 = 620\n$$\n\nThis matches option **C**.\n\n**Check units and assumptions:**\n- Units are consistent (Rs. and percentage per annum).\n- Time is in years, rate is annual, so no conversion is needed.\n- Simple interest formula is correctly applied.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 595,
+          "completion_tokens": 179
+        }
+      },
+      {
+        "content": "Both peers correctly apply the simple interest formula and arrive at the total amount of **Rs. 620**, which corresponds to **Option C**. The calculations are accurate, the formula is properly used, and the assumptions are valid.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 594,
+          "completion_tokens": 52
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

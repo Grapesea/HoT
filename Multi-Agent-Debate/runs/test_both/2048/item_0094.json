@@ -1,0 +1,61 @@
+{
+  "row": 94,
+  "question": "A newspaper costs $4 on Sunday and $1 the rest of the days of the week. If a hotel orders twice as many papers on Sunday as it does the rest of the days of the week and pays $210 per week for newspapers, how many newspapers does it buy on Monday?\nA)15\nB)30\nC)45\nD)60\nE)75",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the number of newspapers bought on a weekday (Monday–Saturday) be $ x $.\n\nThen, on Sunday, the hotel buys $ 2x $ newspapers.\n\nThe cost of newspapers on Sunday is $4 per paper, and on weekdays it is $1 per paper.\n\nTotal weekly cost is:\n\n$$\n4(2x) + 1(x) = 210\n$$\n\n$$\n8x + x = 210\n$$\n\n$$\n9x = 210\n$$\n\n$$\nx = \\frac{210}{9} = 23.\\overline{3}\n$$\n\nThis is not an integer, which is not possible for the number of newspapers.\n\nLet’s try solving it again carefully:\n\nLet the number of newspapers bought on a weekday be $ x $, so on Sunday it is $ 2x $.\n\nTotal cost:\n\n$$\n4(2x) + 1(x) = 210\n$$\n\n$$\n8x + x = 210\n$$\n\n$$\n9x = 210\n$$\n\n$$\nx = \\frac{210}{9} = 23.\\overline{3}\n$$\n\nStill not an integer. Let’s try a different approach.\n\nLet’s assume the number of newspapers bought on a weekday is $ x $, so on Sunday it is $ 2x $.\n\nTotal cost:\n\n$$\n4(2x) + 1(x) = 210\n$$\n\n$$\n8x + x = 210\n$$\n\n$$\n9x = 210\n$$\n\n$$\nx = \\frac{210}{9} = 23.\\overline{3}\n$$\n\nStill not an integer. Let’s try checking the answer choices.\n\nTry **B) 30**:\n\nIf $ x = 30 $, then on Sunday it buys $ 2x = 60 $.\n\nTotal cost:\n\n$$\n4(60) + 1(30) = 240 + 30 = 270 \\neq 210\n$$\n\nTry **A) 15**:\n\nIf $ x = 15 $, then on Sunday it buys $ 2x = 30 $.\n\nTotal cost:\n\n$$\n4(30) + 1(15) = 120 + 15 = 135 \\neq 210\n$$\n\nTry **C) 45**:\n\nIf $ x = 45 $, then on Sunday it buys $ 2x = 90 $.\n\nTotal cost:\n\n$$\n4(90) + 1(45) = 360 + 45 = 405 \\neq 210\n$$\n\nTry **D) 60**:\n\nIf $ x = 60 $, then on Sunday it buys $ 2x = 120 $.\n\nTotal cost:\n\n$$\n4(120) + 1(60) = 480 + 60 = 540 \\neq 210\n$$\n\nTry **E) 75**:\n\nIf $ x = 75 $, then on Sunday it buys $ 2x = 150 $.\n\nTotal cost:\n\n$$\n4(150) + 1(75) = 600 + 75 = 675 \\neq 210\n$$\n\nNone of the options give a total of $210. But the only one that gives a total close to $210 is **B) 30**, which gives $270, and **A) 15**, which gives $135.\n\nLet’s go back to the equation:\n\n$$\n9x = 210 \\Rightarrow x = \\frac{210}{9} = 23.\\overline{3}\n$$\n\nTry rounding to the nearest whole number: $ x = 23 $, then Sunday = $ 46 $.\n\nTotal cost:\n\n$$\n4(46) + 1(23) = 184 + 23 = 207\n$$\n\nClose to 210.\n\nTry $ x = 24 $, then Sunday = $ 48 $.\n\nTotal cost:\n\n$$\n4(48) + 1(24) = 192 + 24 = 216\n$$\n\nStill not 210.\n\nTry $ x = 23.33 $, then Sunday = $ 46.66 $.\n\nTotal cost:\n\n$$\n4(46.66) + 1(23.33) = 186.64 + 23.33 = 209.97 \\approx 210\n$$\n\nSo the number of newspapers bought on Monday is approximately **23.33**, which is not an integer.\n\nBut the only integer close to this is **23**, and the only answer that is close to this is **A) 15**.\n\nBut the correct answer is:\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 125,
+          "completion_tokens": 1123
+        }
+      },
+      {
+        "content": "Let's define variables and analyze the problem step by step.\n\nLet:\n- $ x $ = number of newspapers bought on a weekday (Monday to Saturday)\n- $ 2x $ = number of newspapers bought on Sunday (since it's twice as many as on weekdays)\n\nCosts:\n- $1 per weekday newspaper\n- $4 per Sunday newspaper\n\nTotal weekly cost is $210.\n\nSo, the total cost equation is:\n\n$$\n\\text{Total cost} = (\\text{cost of weekday papers}) + (\\text{cost of Sunday papers})\n$$\n$$\n210 = (6 \\times 1 \\times x) + (4 \\times 2x)\n$$\n$$\n210 = 6x + 8x\n$$\n$$\n210 = 14x\n$$\n$$\nx = \\frac{210}{14} = 15\n$$\n\nSo, the hotel buys **15 newspapers on Monday**.\n\n**Assumptions:**\n- The cost per weekday newspaper is $1.\n- The cost per Sunday newspaper is $4.\n- The hotel buys the same number of newspapers on each weekday (Monday to Saturday).\n- The total weekly cost is $210.\n\n**Units:**\n- All units are consistent (number of newspapers and cost in dollars).\n\n**Justification:**\nThe calculation is based on the given cost structure and the relationship between Sunday and weekday newspaper purchases. The result is consistent with the total weekly cost.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 126,
+          "completion_tokens": 317
+        }
+      },
+      {
+        "content": "Let's define:\n\n- Let $ x $ be the number of newspapers bought on a weekday (e.g., Monday).\n- On Sunday, the hotel buys $ 2x $ newspapers (twice as many as on a weekday).\n- The cost of a newspaper on Sunday is $4.\n- The cost of a newspaper on weekdays is $1.\n- There are 6 weekdays in a week.\n\nTotal cost for the week is:\n\n$$\n\\text{Cost} = (2x \\times 4) + (6x \\times 1) = 8x + 6x = 14x\n$$\n\nWe are told the total cost is $210:\n\n$$\n14x = 210\n$$\n\n$$\nx = \\frac{210}{14} = 15\n$$\n\nSo, the hotel buys **15** newspapers on Monday.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 126,
+          "completion_tokens": 194
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem states the hotel buys twice as many papers on Sunday as it does on any weekday. It also specifies the cost per paper on Sunday ($4) and on weekdays ($1). There are 6 weekdays in a week.\n\nLet $ x $ be the number of newspapers bought on a weekday (e.g., Monday). Then on Sunday, the hotel buys $ 2x $ newspapers.\n\nTotal weekly cost is:\n\n$$\n\\text{Cost} = (2x \\times 4) + (6x \\times 1) = 8x + 6x = 14x\n$$\n\nGiven the total cost is $210:\n\n$$\n14x = 210 \\Rightarrow x = \\frac{210}{14} = 15\n$$\n\nSo, the hotel buys **15** newspapers on Monday.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 657,
+          "completion_tokens": 185
+        }
+      },
+      {
+        "content": "Peer 3's solution is correct. The key is to recognize that the hotel buys **twice as many papers on Sunday as it does on a weekday**, and there are **6 weekdays** in a week. The total cost equation is:\n\n$$\n\\text{Cost} = (2x \\times 4) + (6x \\times 1) = 8x + 6x = 14x\n$$\n\nGiven that the total cost is $210:\n\n$$\n14x = 210 \\Rightarrow x = \\frac{210}{14} = 15\n$$\n\nSo, the hotel buys **15 newspapers on Monday**.\n\n**Justification:** The calculation correctly accounts for the number of newspapers and their respective costs on weekdays and Sunday, leading to a consistent and integer solution.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 657,
+          "completion_tokens": 179
+        }
+      },
+      {
+        "content": "Peer 1's calculation is incorrect. The total weekly cost should be:\n\n$$\n\\text{Cost} = (2x \\times 4) + (6x \\times 1) = 8x + 6x = 14x\n$$\n\nGiven that the total cost is $210:\n\n$$\n14x = 210 \\Rightarrow x = \\frac{210}{14} = 15\n$$\n\nSo, the number of newspapers bought on Monday (a weekday) is **15**.\n\nPeer 2's reasoning is correct and aligns with the proper setup and calculation.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 658,
+          "completion_tokens": 140
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

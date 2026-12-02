@@ -1,0 +1,61 @@
+{
+  "row": 42,
+  "question": "If 120 is reduced to 96, what is the reduction percent?\nA)30%\nB)40%\nC)20%\nD)10%\nE)5%",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To find the reduction percent, use the formula:\n\n$$\n\\text{Reduction Percent} = \\left( \\frac{\\text{Original Value} - \\text{New Value}}{\\text{Original Value}} \\right) \\times 100\n$$\n\n$$\n= \\left( \\frac{120 - 96}{120} \\right) \\times 100 = \\left( \\frac{24}{120} \\right) \\times 100 = 0.2 \\times 100 = 20\\%\n$$\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 83,
+          "completion_tokens": 132
+        }
+      },
+      {
+        "content": "To find the reduction percent, we calculate the percentage decrease from the original value (120) to the new value (96).\n\n**Step 1:** Find the amount of reduction:  \n$ 120 - 96 = 24 $\n\n**Step 2:** Calculate the percentage reduction:  \n$ \\frac{24}{120} \\times 100 = 20\\% $\n\n**Justification:** The reduction is 24 out of the original 120, which is 20% of the original value.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 84,
+          "completion_tokens": 123
+        }
+      },
+      {
+        "content": "To find the reduction percent, we calculate the percentage decrease from 120 to 96.\n\n1. Find the amount of reduction:  \n   $ 120 - 96 = 24 $\n\n2. Calculate the percentage reduction:  \n   $ \\frac{24}{120} \\times 100 = 20\\% $\n\n**Justification:** The reduction is 24 out of the original 120, which is 20%.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 84,
+          "completion_tokens": 107
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculate the reduction percent by finding the difference between the original and new values, then expressing that difference as a percentage of the original value.\n\n**Justification:**  \nThe reduction is $ 120 - 96 = 24 $. The percentage reduction is $ \\frac{24}{120} \\times 100 = 20\\% $.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 492,
+          "completion_tokens": 86
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly apply the formula for percentage reduction. The reduction amount is 24, and the original value is 120. The percentage reduction is calculated as:\n\n$$\n\\frac{24}{120} \\times 100 = 20\\%\n$$\n\nThis confirms that the reduction is **20%**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 83
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the formula for percentage reduction. The reduction is $ 120 - 96 = 24 $, and the percentage reduction is $ \\frac{24}{120} \\times 100 = 20\\% $.\n\n**Justification:** The reduction is 24 out of the original 120, which is 20% of the original value.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 98
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

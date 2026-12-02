@@ -1,0 +1,61 @@
+{
+  "row": 150,
+  "question": "Janice bikes at 10 miles per hour, while Jennie bikes at 20. How long until they have collectively biked 1 mile?\nA)1 minute\nB)2 minutes\nC)3 minutes\nD)4 minutes\nE)5 minutes",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Janice bikes at 10 mph, and Jennie bikes at 20 mph. Together, they bike at a combined speed of:\n\n10 + 20 = 30 miles per hour.\n\nTo bike 1 mile collectively, the time required is:\n\nTime = Distance / Speed = 1 / 30 hours.\n\nConvert to minutes:  \n(1 / 30) hours × 60 minutes/hour = 2 minutes.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 97,
+          "completion_tokens": 98
+        }
+      },
+      {
+        "content": "Janice bikes at 10 miles per hour, and Jennie bikes at 20 miles per hour. Together, their combined speed is:\n\n10 mph + 20 mph = 30 mph.\n\nTo find the time it takes for them to collectively bike 1 mile, use the formula:\n\n$$\n\\text{time} = \\frac{\\text{distance}}{\\text{speed}} = \\frac{1 \\text{ mile}}{30 \\text{ mph}} = \\frac{1}{30} \\text{ hours}\n$$\n\nConvert hours to minutes:\n\n$$\n\\frac{1}{30} \\text{ hours} \\times 60 \\text{ minutes/hour} = 2 \\text{ minutes}\n$$\n\n**Justification:** The combined speed is 30 mph, so they cover 1 mile in 2 minutes.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 98,
+          "completion_tokens": 187
+        }
+      },
+      {
+        "content": "Janice bikes at 10 mph and Jennie at 20 mph. Together, they bike at a combined speed of 10 + 20 = 30 mph.\n\nTo bike 1 mile collectively, time = distance / speed = 1 / 30 hours.\n\nConvert to minutes: (1 / 30) * 60 = 2 minutes.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 98,
+          "completion_tokens": 84
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly calculate the combined speed as 30 mph and determine the time to bike 1 mile as 2 minutes. The logic is sound: time = distance / speed, and converting hours to minutes is done correctly.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 512,
+          "completion_tokens": 56
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate the combined speed as 30 mph and determine the time to bike 1 mile as 2 minutes. The logic is sound: adding their speeds gives the combined rate, and dividing the distance by the combined speed gives the time in hours, which is then converted to minutes.\n\n**Justification:** The combined speed is 30 mph, so time = 1 / 30 hours = 2 minutes.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 513,
+          "completion_tokens": 98
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the combined speed as 30 mph and determine that it takes 1/30 hours to bike 1 mile. Converting that to minutes gives 2 minutes.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 513,
+          "completion_tokens": 43
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

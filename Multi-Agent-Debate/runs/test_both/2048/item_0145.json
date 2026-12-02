@@ -1,0 +1,61 @@
+{
+  "row": 145,
+  "question": "My wall contains 8 red colour ties, 13 violet colour ties,10 blue colour ties, 5 pink colour ties, 4 green colour ties. If electricity is gone and I want at least two ties of same colour then how many ties I should take out from my rack?\nA)2\nB)3\nC)4\nD)5\nE)6",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "To determine the minimum number of ties you must take out to ensure at least two of the same color, we use the **Pigeonhole Principle**.\n\nThere are **5 different colors** of ties: red, violet, blue, pink, and green.\n\nIn the worst-case scenario, you could pick **one tie of each color** before getting a second of any color. That means you could take out **5 ties**, one of each color.\n\nThe next tie (the 6th) will **guarantee** that you have at least two ties of the same color.\n\n**Answer: 6**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 129
+        }
+      },
+      {
+        "content": "To determine the minimum number of ties you need to take out to ensure at least two of the same color, we use the **Pigeonhole Principle**.\n\nThere are **5 different colors** of ties: red, violet, blue, pink, and green.\n\nIn the worst-case scenario, you could pick **one tie of each color** before getting a second of any color. That means you could pick **5 ties** (one of each color) and still not have two of the same color.\n\nSo, the next tie you pick (the **6th tie**) will **guarantee** that you have at least two ties of the same color.\n\n**Justification**: The worst-case scenario is picking one of each color first, and the next pick ensures a duplicate.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 163
+        }
+      },
+      {
+        "content": "To determine the minimum number of ties you need to take out to ensure at least two of the same color, we use the **Pigeonhole Principle**.\n\nThere are **5 different colors** of ties: red, violet, blue, pink, and green.\n\nIf you take out **one tie of each color**, that's **5 ties**. At this point, you have one of each color.\n\nThe next tie you take (the **6th tie**) will **necessarily be of a color you already have**, ensuring at least two ties of the same color.\n\nSo, the minimum number of ties you need to take out to guarantee at least two of the same color is **6**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 147
+        }
+      }
+    ],
+    [
+      {
+        "content": "The question asks for the **minimum number of ties** you must take out to **guarantee** at least **two of the same color**, given **5 different colors** of ties.\n\nUsing the **Pigeonhole Principle**, in the **worst-case scenario**, you could pick **one tie of each color** (5 ties), and the **next tie** (the 6th) will **necessarily match one of the colors already picked**.\n\nThus, you need to take out **6 ties** to ensure at least two of the same color.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 572,
+          "completion_tokens": 120
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly apply the **Pigeonhole Principle**. There are **5 colors**, so in the worst case, you could pick **1 tie of each color** (5 ties). The **6th tie** will necessarily match one of the existing colors.\n\nThis guarantees at least **two ties of the same color**.\n\n**Justification**: The worst-case scenario involves picking one of each color first, and the next tie will create a duplicate.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 573,
+          "completion_tokens": 102
+        }
+      },
+      {
+        "content": "Both peers correctly apply the **Pigeonhole Principle**. There are **5 colors**, so in the **worst-case scenario**, you could pick **1 tie of each color** (5 ties total). The **next tie** (the **6th**) will **guarantee** that you have **at least two ties of the same color**.\n\nThus, the correct answer is **6**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 573,
+          "completion_tokens": 88
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

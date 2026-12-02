@@ -1,0 +1,61 @@
+{
+  "row": 245,
+  "question": "There is a 90% chance that a registered voter in Burghtown voted in the last election. If five registered voters are chosen at random, what is the approximate likelihood that exactly four of them voted in the last election?\nA)26.2%\nB)32.8%\nC)43.7%\nD)59.0%\nE)65.6%",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "To solve this, we use the **binomial probability formula**:\n\n$$\nP(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}\n$$\n\nWhere:\n- $ n = 5 $ (number of trials)\n- $ k = 4 $ (number of successes)\n- $ p = 0.9 $ (probability of success)\n- $ 1 - p = 0.1 $ (probability of failure)\n\nNow plug in the values:\n\n$$\nP(X = 4) = \\binom{5}{4} (0.9)^4 (0.1)^1\n$$\n\n$$\n= 5 \\times (0.6561) \\times (0.1) = 5 \\times 0.06561 = 0.32805\n$$\n\nSo the probability is approximately **32.8%**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 201
+        }
+      },
+      {
+        "content": "To solve this problem, we use the **binomial probability formula**:\n\n$$\nP(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}\n$$\n\nWhere:\n- $ n = 5 $ (number of trials/voters),\n- $ k = 4 $ (number of successes/voters who voted),\n- $ p = 0.9 $ (probability of success/voter voting),\n- $ 1 - p = 0.1 $ (probability of failure/voter not voting).\n\nNow plug in the values:\n\n$$\nP(X = 4) = \\binom{5}{4} (0.9)^4 (0.1)^1\n$$\n\n$$\n= 5 \\times (0.6561) \\times (0.1) = 5 \\times 0.06561 = 0.32805\n$$\n\nSo the probability is approximately **32.8%**.\n\n**Check units and assumptions:**\n- All probabilities are unitless and between 0 and 1.\n- The trials are independent (voters are chosen at random).\n- The probability of success is constant (90% for each voter).\n- The number of trials is fixed (5 voters).\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 277
+        }
+      },
+      {
+        "content": "To solve this, we use the **binomial probability formula**:\n\n$$\nP(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}\n$$\n\nWhere:\n- $ n = 5 $ (number of trials)\n- $ k = 4 $ (number of successes)\n- $ p = 0.9 $ (probability of success)\n- $ 1 - p = 0.1 $ (probability of failure)\n\nNow plug in the values:\n\n$$\nP(X = 4) = \\binom{5}{4} (0.9)^4 (0.1)^1\n$$\n\n$$\n= 5 \\times 0.6561 \\times 0.1 = 5 \\times 0.06561 = 0.32805\n$$\n\nSo the probability is approximately **32.8%**.\n\n**Justification**: The binomial formula calculates the probability of exactly 4 successes in 5 trials with a 90% success rate. The calculation gives approximately 32.8%.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 238
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem asks for the probability that **exactly 4 out of 5** randomly chosen voters voted in the last election, given a **90%** chance that any one voter voted.\n\nThis is a classic **binomial probability** scenario, where:\n- $ n = 5 $ (number of trials),\n- $ k = 4 $ (number of successes),\n- $ p = 0.9 $ (probability of success),\n- $ 1 - p = 0.1 $ (probability of failure).\n\nUsing the binomial formula:\n\n$$\nP(X = 4) = \\binom{5}{4} (0.9)^4 (0.1)^1 = 5 \\times 0.6561 \\times 0.1 = 0.32805\n$$\n\nThis is approximately **32.8%**, which matches **option B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 194
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly applied the binomial probability formula. The calculation is:\n\n$$\nP(X = 4) = \\binom{5}{4} (0.9)^4 (0.1)^1 = 5 \\times 0.6561 \\times 0.1 = 0.32805\n$$\n\nThis is approximately **32.8%**, which matches option **B**.\n\n**Justification**: The binomial formula is appropriate here because we are dealing with a fixed number of independent trials (5 voters), each with two possible outcomes (voted or not), and a constant probability of success (90%).\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 147
+        }
+      },
+      {
+        "content": "Both peers correctly applied the binomial probability formula. The calculation is:\n\n$$\nP(X = 4) = \\binom{5}{4} (0.9)^4 (0.1)^1 = 5 \\times 0.6561 \\times 0.1 = 0.32805\n$$\n\nThis is approximately **32.8%**, which matches option **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 727,
+          "completion_tokens": 94
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 160,
+  "question": "In a row of children Neha is 12th from left end and Radha is 6th from right end. When Radha is shifted to left by 2 places and Neha is shifted to right by 2 places there 6 children between Radha and Neha. How many children are there in the row?\nA)23\nB)27\nC)26\nD)28\nE)29",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- Neha is **12th from the left**.\n- Radha is **6th from the right**.\n- After shifting:\n  - Radha moves **2 places to the left**.\n  - Neha moves **2 places to the right**.\n  - There are **6 children between Radha and Neha**.\n\nLet the total number of children be **N**.\n\n### Step 1: Express positions\n- Neha's original position: **12**\n- Radha's original position: **N - 6 + 1 = N - 5**\n\n### Step 2: After shifting\n- Radha's new position: **(N - 5) - 2 = N - 7**\n- Neha's new position: **12 + 2 = 14**\n\n### Step 3: Distance between them\nThere are **6 children between them**, so the total number of positions between them is **6 + 1 = 7**.\n\nSo the difference between their new positions is **7**:\n\n$$\n|N - 7 - 14| = 7\n$$\n\n$$\n|N - 21| = 7\n$$\n\nThis gives two cases:\n\n1. $ N - 21 = 7 \\Rightarrow N = 28 $\n2. $ N - 21 = -7 \\Rightarrow N = 14 $\n\nBut if $ N = 14 $, then Radha's original position is $ N - 5 = 9 $, and after shifting left by 2, she would be at position 7. Neha is at 14, and the distance between 7 and 14 is 7, which is correct. But this would mean the total number of children is only 14, which contradicts the fact that Neha is 12th from the left (which is valid in a row of 14).\n\nSo the only valid solution is:\n\n$$\n\\boxed{N = 28}\n$$\n\n### FINAL: D",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 133,
+          "completion_tokens": 435
+        }
+      },
+      {
+        "content": "We are given:\n\n- Neha is **12th from the left end**.\n- Radha is **6th from the right end**.\n- After shifting:\n  - Radha moves **2 places to the left**.\n  - Neha moves **2 places to the right**.\n  - There are **6 children between Radha and Neha**.\n\nLet’s denote the total number of children in the row as **N**.\n\n---\n\n### Step 1: Initial positions\n\n- Neha is at position **12** (from the left).\n- Radha is at position **N - 6 + 1 = N - 5** (since she is 6th from the right).\n\n---\n\n### Step 2: After shifting\n\n- Radha moves **2 places to the left** → new position = **(N - 5) - 2 = N - 7**\n- Neha moves **2 places to the right** → new position = **12 + 2 = 14**\n\nNow, there are **6 children between Radha and Neha**, so the **distance between them is 6 + 1 = 7** (since the children between them are 6, and the positions are inclusive).\n\nSo, the absolute difference between their new positions is 7:\n\n$$\n|14 - (N - 7)| = 7\n$$\n\n$$\n|14 - N + 7| = 7\n$$\n\n$$\n|21 - N| = 7\n$$\n\nThis gives two cases:\n\n1. $21 - N = 7 \\Rightarrow N = 14$\n2. $21 - N = -7 \\Rightarrow N = 28$\n\nNow, we must check which value of **N** is valid.\n\n---\n\n### Step 3: Check validity\n\nLet’s test **N = 28**:\n\n- Radha is 6th from the right → position = $28 - 6 + 1 = 23$\n- Neha is 12th from the left → position = 12\n\nAfter shifting:\n- Radha moves 2 places left → position = 21\n- Neha moves 2 places right → position = 14\n\nNow, the distance between them is:\n\n$$\n|14 - 21| = 7\n$$\n\nThere are **6 children between them**, which matches the condition.\n\nNow check **N = 14**:\n\n- Radha is 6th from the right → position = $14 - 6 + 1 = 9$\n- Neha is 12th from the left → position = 12\n\nAfter shifting:\n- Radha moves 2 places left → position = 7\n- Neha moves 2 places right → position = 14\n\nNow, the distance between them is:\n\n$$\n|14 - 7| = 7\n$$\n\nAlso matches the condition.\n\nSo both **N = 14** and **N = 28** satisfy the condition.\n\nBut we must check if **Radha is 6th from the right** in both cases.\n\n- For **N = 14**, Radha is at position 9 → 6th from the right → valid.\n- For **N = 28**, Radha is at position 23 → 6th from the right → valid.\n\nSo both are valid.\n\nBut the question asks: **How many children are there in the row?**\n\nWe are to choose from the options:\n\nA) 23  \nB) 27  \nC) 26  \nD) 28  \nE) 29\n\nOnly **N = 28** is in the options.\n\n---\n\n### ✅ Final Answer:\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 804
+        }
+      },
+      {
+        "content": "We are given:\n\n- Neha is **12th from the left**.\n- Radha is **6th from the right**.\n- After shifting:\n  - Radha moves **2 places to the left**.\n  - Neha moves **2 places to the right**.\n  - There are **6 children between Radha and Neha**.\n\nLet’s denote the total number of children as **N**.\n\n---\n\n### Step 1: Initial positions\n\n- Neha is at position **12** (from the left).\n- Radha is at position **N - 6 + 1 = N - 5** (from the left, since she is 6th from the right).\n\n---\n\n### Step 2: After shifting\n\n- Radha moves **2 places to the left** → new position = **(N - 5) - 2 = N - 7**\n- Neha moves **2 places to the right** → new position = **12 + 2 = 14**\n\nNow, there are **6 children between them**, so the **distance between them is 6 + 1 = 7**.\n\nSo, the absolute difference between their new positions is 7:\n\n$$\n|14 - (N - 7)| = 7\n$$\n\n$$\n|14 - N + 7| = 7\n$$\n\n$$\n|21 - N| = 7\n$$\n\nThis gives two cases:\n\n1. $21 - N = 7 \\Rightarrow N = 14$\n2. $21 - N = -7 \\Rightarrow N = 28$\n\nNow, check which value of **N** is valid.\n\n---\n\n### Step 3: Check both values\n\n#### Case 1: N = 14\n\n- Radha is 6th from the right → position = 14 - 6 + 1 = 9\n- Neha is 12th from the left → position = 12\n\nAfter shifting:\n- Radha moves left by 2 → position = 7\n- Neha moves right by 2 → position = 14\n\nDistance between them = |14 - 7| = 7 → 6 children between them ✅\n\nSo, **N = 14** is valid.\n\n#### Case 2: N = 28\n\n- Radha is 6th from the right → position = 28 - 6 + 1 = 23\n- Neha is 12th from the left → position = 12\n\nAfter shifting:\n- Radha moves left by 2 → position = 21\n- Neha moves right by 2 → position = 14\n\nDistance between them = |21 - 14| = 7 → 6 children between them ✅\n\nSo, **N = 28** is also valid.\n\n---\n\n### Step 4: Which one is correct?\n\nWe are told that **Radha is 6th from the right**. That means the total number of children must be **at least 6**. Both 14 and 28 satisfy this.\n\nBut we are also told that **Neha is 12th from the left**. That means the total number of children must be **at least 12**. Both 14 and 28 satisfy this.\n\nSo both values are mathematically valid.\n\nBut the question asks: **\"How many children are there in the row?\"** — implying a **unique** answer.\n\nLet’s recheck the **original positions** for both values.\n\n#### N = 14\n\n- Radha is 6th from the right → position = 9\n- Neha is 12th from the left → position = 12\n\nAfter shifting:\n- Radha moves left by 2 → position = 7\n- Neha moves right by 2 → position = 14\n\nDistance = |14 - 7| = 7 → 6 children between them ✅\n\n#### N = 28\n\n- Radha is 6th from the right → position = 23\n- Neha is 12th from the left → position = 12\n\nAfter shifting:\n- Radha moves left by 2 → position = 21\n- Neha moves right by 2 → position = 14\n\nDistance = |21 - 14| = 7 → 6 children between them ✅\n\nSo both are valid.\n\nBut the question is likely expecting **one** answer. Let’s look at the options:\n\n- A) 23\n- B) 27\n- C) 26\n- D) 28\n- E) 29\n\nOnly **D) 28** is among the options.\n\nSo",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 1024
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let’s denote the total number of children as $ N $.\n\n- Neha is 12th from the left → her position is $ 12 $.\n- Radha is 6th from the right → her position is $ N - 6 + 1 = N - 5 $.\n\nAfter shifting:\n- Radha moves 2 places to the left → new position = $ (N - 5) - 2 = N - 7 $\n- Neha moves 2 places to the right → new position = $ 12 + 2 = 14 $\n\nNow, there are 6 children between them, so the distance between them is $ 6 + 1 = 7 $.\n\nSo, the absolute difference between their new positions is 7:\n\n$$\n|N - 7 - 14| = 7\n$$\n\n$$\n|N - 21| = 7\n$$\n\nThis gives two cases:\n\n1. $ N - 21 = 7 \\Rightarrow N = 28 $\n2. $ N - 21 = -7 \\Rightarrow N = 14 $\n\nNow check validity:\n\n- If $ N = 14 $, then Radha is 6th from the right → position = $ 14 - 5 = 9 $, which is valid.\n- After shifting, Radha is at $ 9 - 2 = 7 $, Neha is at $ 12 + 2 = 14 $, and the distance is $ |14 - 7| = 7 $, which is correct.\n\nSo both $ N = 14 $ and $ N = 28 $ satisfy the conditions.\n\nBut the question asks: **How many children are there in the row?** and gives options:\n\n- A) 23  \n- B) 27  \n- C) 26  \n- D) 28  \n- E) 29\n\nOnly **D) 28** is among the options.\n\n---\n\n### ✅ Final Answer:\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 717,
+          "completion_tokens": 440
+        }
+      },
+      {
+        "content": "Let’s denote the total number of children in the row as $ N $.\n\n- Neha is **12th from the left**, so her position is $ 12 $.\n- Radha is **6th from the right**, so her position is $ N - 6 + 1 = N - 5 $.\n\nAfter shifting:\n- Radha moves **2 places to the left**, so her new position is $ (N - 5) - 2 = N - 7 $.\n- Neha moves **2 places to the right**, so her new position is $ 12 + 2 = 14 $.\n\nWe are told there are **6 children between Radha and Neha**, so the distance between them is $ 6 + 1 = 7 $ (including both ends).\n\nSo the absolute difference between their new positions is 7:\n\n$$\n|N - 7 - 14| = 7\n$$\n\n$$\n|N - 21| = 7\n$$\n\nThis gives two cases:\n\n1. $ N - 21 = 7 \\Rightarrow N = 28 $\n2. $ N - 21 = -7 \\Rightarrow N = 14 $\n\nNow check validity:\n\n- If $ N = 14 $, then Radha is $ 14 - 5 = 9 $, which is valid.\n- Neha is 12th from the left, which is also valid in a row of 14.\n- After shifting, Radha is at $ 9 - 2 = 7 $, Neha is at $ 12 + 2 = 14 $, and the distance is $ |14 - 7| = 7 $, which is correct.\n\nSo both $ N = 14 $ and $ N = 28 $ are mathematically valid.\n\nHowever, the question provides **options**, and only **N = 28** is among the choices.\n\nThus, the correct answer is:\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 719,
+          "completion_tokens": 428
+        }
+      },
+      {
+        "content": "Let’s analyze the problem step by step:\n\n- **Neha is 12th from the left** → her position = 12  \n- **Radha is 6th from the right** → her position = $ N - 6 + 1 = N - 5 $, where $ N $ is the total number of children.\n\nAfter shifting:\n- **Radha moves 2 places to the left** → new position = $ (N - 5) - 2 = N - 7 $\n- **Neha moves 2 places to the right** → new position = $ 12 + 2 = 14 $\n\nNow, there are **6 children between Radha and Neha**, so the distance between them is $ 6 + 1 = 7 $.\n\nSo, the absolute difference between their new positions is 7:\n\n$$\n|N - 7 - 14| = 7\n$$\n\n$$\n|N - 21| = 7\n$$\n\nThis gives two possible values for $ N $:\n\n- $ N - 21 = 7 $ → $ N = 28 $\n- $ N - 21 = -7 $ → $ N = 14 $\n\nNow, check if both are valid:\n\n- If $ N = 14 $, then Radha is 6th from the right → position = $ 14 - 6 + 1 = 9 $, which is valid.\n- After shifting, Radha is at $ 9 - 2 = 7 $, Neha is at $ 12 + 2 = 14 $, and the distance between them is $ |14 - 7| = 7 $, which is correct.\n\nSo both $ N = 14 $ and $ N = 28 $ satisfy the conditions.\n\nBut the question asks: **How many children are there in the row?**  \nAnd the options are:\n\nA) 23  \nB) 27  \nC) 26  \nD) 28  \nE) 29\n\nOnly **N = 28** is among the options.\n\n---\n\n### FINAL: D",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 718,
+          "completion_tokens": 463
+        }
+      }
+    ]
+  ],
+  "first_vote": null,
+  "final_vote": "D"
+}

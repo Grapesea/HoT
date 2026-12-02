@@ -1,0 +1,61 @@
+{
+  "row": 60,
+  "question": "In a class, 8% of total students are interested in Football. 4/5 of total students are interested in Cricket. 10% of total students are interested in Basketball and remaining 20 students are not interested in any games. How many students are there in the class?\nA)850\nB)800\nC)900\nD)950\nE)1000",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let the total number of students be $ x $.\n\n- Students interested in **Football**: $ 8\\% \\text{ of } x = 0.08x $\n- Students interested in **Cricket**: $ \\frac{4}{5}x = 0.8x $\n- Students interested in **Basketball**: $ 10\\% \\text{ of } x = 0.10x $\n- Students **not interested** in any games: 20\n\nSo, the total number of students is the sum of all these groups:\n\n$$\n0.08x + 0.8x + 0.10x + 20 = x\n$$\n\nSimplify the left-hand side:\n\n$$\n(0.08 + 0.8 + 0.10)x + 20 = x \\\\\n0.98x + 20 = x\n$$\n\nSubtract $ 0.98x $ from both sides:\n\n$$\n20 = x - 0.98x = 0.02x\n$$\n\nNow solve for $ x $:\n\n$$\nx = \\frac{20}{0.02} = 1000\n$$\n\n**Answer: E) 1000**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 131,
+          "completion_tokens": 277
+        }
+      },
+      {
+        "content": "Let the total number of students be $ x $.\n\nWe are given:\n\n- 8% are interested in Football: $ 0.08x $\n- $ \\frac{4}{5} $ are interested in Cricket: $ \\frac{4}{5}x = 0.8x $\n- 10% are interested in Basketball: $ 0.10x $\n- 20 students are not interested in any games.\n\nSo, the total number of students is the sum of those interested in games and those not interested:\n\n$$\n0.08x + 0.8x + 0.10x + 20 = x\n$$\n\nSimplify the left-hand side:\n\n$$\n(0.08 + 0.8 + 0.10)x + 20 = x \\\\\n0.98x + 20 = x\n$$\n\nSubtract $ 0.98x $ from both sides:\n\n$$\n20 = x - 0.98x = 0.02x\n$$\n\nNow solve for $ x $:\n\n$$\nx = \\frac{20}{0.02} = 1000\n$$\n\n**Check units and assumptions:**\n- All percentages are of the total number of students.\n- The remaining 20 students are not interested in any games, which is consistent with the total.\n- The sum of percentages (8% + 80% + 10% = 98%) leaves 2% unaccounted for, which matches the 20 students.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 132,
+          "completion_tokens": 342
+        }
+      },
+      {
+        "content": "Let the total number of students be $ x $.\n\n- Students interested in Football: $ 8\\% \\text{ of } x = 0.08x $\n- Students interested in Cricket: $ \\frac{4}{5}x = 0.8x $\n- Students interested in Basketball: $ 10\\% \\text{ of } x = 0.10x $\n- Students not interested in any games: 20\n\nSo, the total number of students is the sum of all these groups:\n\n$$\n0.08x + 0.8x + 0.10x + 20 = x\n$$\n\nSimplify the left side:\n\n$$\n(0.08 + 0.8 + 0.10)x + 20 = x \\\\\n0.98x + 20 = x\n$$\n\nSubtract $ 0.98x $ from both sides:\n\n$$\n20 = x - 0.98x = 0.02x\n$$\n\nNow solve for $ x $:\n\n$$\nx = \\frac{20}{0.02} = 1000\n$$\n\n**Answer: E) 1000**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 132,
+          "completion_tokens": 269
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly set up the equation and solved it step by step. The key steps are:\n\n- Total students = $ x $\n- Football: $ 0.08x $\n- Cricket: $ 0.8x $\n- Basketball: $ 0.10x $\n- Not interested: 20 students\n\nSo, the equation is:\n\n$$\n0.08x + 0.8x + 0.10x + 20 = x\n$$\n\nSimplify:\n\n$$\n0.98x + 20 = x\n$$\n\n$$\n20 = x - 0.98x = 0.02x\n$$\n\n$$\nx = \\frac{20}{0.02} = 1000\n$$\n\n**Answer: E) 1000**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 184
+        }
+      },
+      {
+        "content": "All the percentages are of the total number of students, and the equation correctly accounts for all students: those interested in Football, Cricket, Basketball, and those not interested in any games. The equation:\n\n$$\n0.08x + 0.8x + 0.10x + 20 = x\n$$\n\nis valid, and solving it gives:\n\n$$\n0.98x + 20 = x \\Rightarrow 20 = 0.02x \\Rightarrow x = \\frac{20}{0.02} = 1000\n$$\n\nThis matches the given answer **E) 1000**.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 863,
+          "completion_tokens": 147
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the total number of students by summing the percentages of students interested in Football, Cricket, and Basketball, and then using the remaining students (not interested in any games) to solve for the total.\n\n- Football: 8% = 0.08x  \n- Cricket: 4/5 = 0.8x  \n- Basketball: 10% = 0.10x  \n- Not interested: 20 students  \n\nTotal:  \n$$\n0.08x + 0.8x + 0.10x + 20 = x  \n$$  \n$$\n0.98x + 20 = x  \n$$  \n$$\n20 = 0.02x  \n$$  \n$$\nx = \\frac{20}{0.02} = 1000  \n$$\n\nThis confirms the total number of students is **1000**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 862,
+          "completion_tokens": 207
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

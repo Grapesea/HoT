@@ -1,0 +1,61 @@
+{
+  "row": 103,
+  "question": "At what price should the Karan mark a sewing machine that costs him Rs. 1200/- so that even after offering a 20% discount, he makes 20% profit?\nA)1,879\nB)1,875\nC)1,876\nD)1,872\nE)1,800",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "To find the marked price (MP) that allows Karan to make a 20% profit after giving a 20% discount, we proceed as follows:\n\n1. **Cost Price (CP)** = Rs. 1200  \n2. **Desired Profit** = 20% of CP = 0.2 × 1200 = Rs. 240  \n3. **Selling Price (SP)** = CP + Profit = 1200 + 240 = Rs. 1440  \n\nLet the **Marked Price (MP)** be the price before discount.  \nHe offers a **20% discount**, so the selling price is 80% of MP:\n\n$$\nSP = 0.8 \\times MP\n$$\n\n$$\n1440 = 0.8 \\times MP\n$$\n\n$$\nMP = \\frac{1440}{0.8} = 1800\n$$\n\nSo, the marked price should be **Rs. 1800**.\n\n**But wait!** The options do not include 1800. Let's recheck the logic.\n\nActually, the **selling price** must be **Rs. 1440**, and that is 80% of the marked price. So:\n\n$$\nMP = \\frac{1440}{0.8} = 1800\n$$\n\nSo the correct answer is **Rs. 1800**, which is **Option E**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 332
+        }
+      },
+      {
+        "content": "To determine the marked price, we need to calculate the selling price that gives a 20% profit on the cost price of Rs. 1200, and then find the marked price that allows for a 20% discount to reach that selling price.\n\n### Step 1: Calculate the desired selling price (SP) for 20% profit\n$$\n\\text{SP} = \\text{CP} \\times (1 + \\text{Profit \\%}) = 1200 \\times (1 + 0.20) = 1200 \\times 1.20 = 1440\n$$\n\n### Step 2: Calculate the marked price (MP) that allows a 20% discount to reach SP\nIf the marked price is reduced by 20%, the selling price becomes 80% of the marked price:\n$$\n\\text{SP} = \\text{MP} \\times (1 - 0.20) = \\text{MP} \\times 0.80\n$$\n$$\n1440 = \\text{MP} \\times 0.80 \\Rightarrow \\text{MP} = \\frac{1440}{0.80} = 1800\n$$\n\n### Final Answer:\nThe marked price should be **Rs. 1800**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 298
+        }
+      },
+      {
+        "content": "To determine the marked price, we need to calculate the price at which Karan should mark the sewing machine so that after giving a 20% discount, he still makes a 20% profit on his cost price of Rs. 1200.\n\n### Step 1: Calculate the desired selling price (after discount)\nHe wants a **20% profit** on the cost price of Rs. 1200.\n\n$$\n\\text{Desired Selling Price} = 1200 + (20\\% \\text{ of } 1200) = 1200 + 240 = 1440\n$$\n\n### Step 2: Determine the marked price\nLet the marked price be $ x $. He offers a **20% discount**, so the selling price is 80% of the marked price.\n\n$$\n0.8x = 1440\n$$\n\n$$\nx = \\frac{1440}{0.8} = 1800\n$$\n\n### Step 3: Check the options\nThe correct marked price is **Rs. 1800**, which matches **Option E**.\n\n### FINAL: E",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 259
+        }
+      }
+    ],
+    [
+      {
+        "content": "To find the marked price (MP), we first calculate the selling price (SP) that gives a 20% profit on the cost price (CP) of Rs. 1200:\n\n$$\n\\text{Profit} = 0.2 \\times 1200 = 240\n$$\n$$\n\\text{SP} = 1200 + 240 = 1440\n$$\n\nSince the selling price is after a 20% discount, it represents 80% of the marked price:\n\n$$\n0.8 \\times \\text{MP} = 1440\n$$\n$$\n\\text{MP} = \\frac{1440}{0.8} = 1800\n$$\n\nThus, the marked price should be **Rs. 1800**, which corresponds to **Option E**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 755,
+          "completion_tokens": 197
+        }
+      },
+      {
+        "content": "To find the marked price (MP), we start with the cost price (CP) of Rs. 1200. Karan wants a 20% profit, so the selling price (SP) should be:\n\n$$\nSP = 1200 + (0.2 \\times 1200) = 1200 + 240 = 1440\n$$\n\nThis selling price is after a 20% discount on the marked price, meaning the marked price is:\n\n$$\nMP = \\frac{SP}{0.8} = \\frac{1440}{0.8} = 1800\n$$\n\nThe correct marked price is **Rs. 1800**, which corresponds to **Option E**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 756,
+          "completion_tokens": 171
+        }
+      },
+      {
+        "content": "Both peers correctly calculate that the **selling price (SP)** must be **Rs. 1440** to achieve a **20% profit** on the **cost price (CP)** of **Rs. 1200**. Since the **selling price** is **80% of the marked price (MP)**, we solve:\n\n$$\n0.8 \\times MP = 1440 \\Rightarrow MP = \\frac{1440}{0.8} = 1800\n$$\n\nThis matches **Option E**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 756,
+          "completion_tokens": 123
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

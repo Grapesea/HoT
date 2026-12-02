@@ -1,0 +1,61 @@
+{
+  "row": 49,
+  "question": "The price of a product is reduced by 30% . By what percentage should it be increased to make it 100%\nA)41.86%\nB)42.86%\nC)43.86%\nD)44.86%\nE)45.86%",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the original price be $ P $.\n\nAfter a 30% reduction, the new price is:\n\n$$\nP \\times (1 - 0.30) = P \\times 0.70\n$$\n\nLet the required percentage increase be $ x $. To return to the original price $ P $, we need:\n\n$$\nP \\times 0.70 \\times (1 + x) = P\n$$\n\nDivide both sides by $ P $:\n\n$$\n0.70 \\times (1 + x) = 1\n$$\n\n$$\n1 + x = \\frac{1}{0.70} \\approx 1.4286\n$$\n\n$$\nx \\approx 1.4286 - 1 = 0.4286\n$$\n\nSo, the required percentage increase is approximately **42.86%**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 109,
+          "completion_tokens": 195
+        }
+      },
+      {
+        "content": "Let the original price of the product be $ P $.\n\nAfter a 30% reduction, the new price is:\n\n$$\nP_{\\text{new}} = P \\times (1 - 0.30) = P \\times 0.70\n$$\n\nTo return to the original price $ P $, we need to find the percentage increase $ x $ such that:\n\n$$\nP_{\\text{new}} \\times (1 + x) = P\n$$\n\nSubstitute $ P_{\\text{new}} = 0.70P $:\n\n$$\n0.70P \\times (1 + x) = P\n$$\n\nDivide both sides by $ P $:\n\n$$\n0.70(1 + x) = 1\n$$\n\nSolve for $ x $:\n\n$$\n1 + x = \\frac{1}{0.70} \\approx 1.4286\n$$\n\n$$\nx \\approx 1.4286 - 1 = 0.4286\n$$\n\nConvert to percentage:\n\n$$\nx \\approx 42.86\\%\n$$\n\n**Check units and assumptions:**  \n- Units are consistent (percentage).  \n- Assumption: The percentage increase is based on the reduced price, not the original.  \n- The calculation is correct and consistent with the question.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 110,
+          "completion_tokens": 296
+        }
+      },
+      {
+        "content": "Let the original price be $ P $.\n\nAfter a 30% reduction, the new price is:\n$$\nP \\times (1 - 0.30) = P \\times 0.70\n$$\n\nLet the required percentage increase be $ x $. To return to the original price $ P $, we have:\n$$\nP \\times 0.70 \\times (1 + x) = P\n$$\n\nDivide both sides by $ P $:\n$$\n0.70 \\times (1 + x) = 1\n$$\n\nSolve for $ x $:\n$$\n1 + x = \\frac{1}{0.70} \\approx 1.4286\n$$\n$$\nx \\approx 1.4286 - 1 = 0.4286\n$$\n\nConvert to percentage:\n$$\nx \\approx 42.86\\%\n$$\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 110,
+          "completion_tokens": 204
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have correctly solved the problem using the same logical steps. The key idea is that after a 30% reduction, the price becomes 70% of the original. To return to the original price, the percentage increase must be calculated based on the reduced price.\n\nThe formula used is:\n\n$$\n\\text{Percentage Increase} = \\frac{\\text{Original Price} - \\text{Reduced Price}}{\\text{Reduced Price}} \\times 100\n$$\n\n$$\n= \\frac{P - 0.7P}{0.7P} \\times 100 = \\frac{0.3P}{0.7P} \\times 100 = \\frac{0.3}{0.7} \\times 100 \\approx 42.86\\%\n$$\n\nThis confirms the correct answer is **42.86%**, corresponding to **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 718,
+          "completion_tokens": 202
+        }
+      },
+      {
+        "content": "The reasoning provided by both peers is correct. They correctly set up the equation, solved for the percentage increase, and arrived at **42.86%**, which corresponds to option **B**.\n\n**Check units and assumptions:**  \n- Units are consistent (percentage).  \n- Assumption: The percentage increase is based on the reduced price, not the original.  \n- The calculation is correct and consistent with the question.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 719,
+          "completion_tokens": 90
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the required percentage increase to return to the original price after a 30% reduction. The key steps involve:\n\n1. Calculating the reduced price: $ P \\times 0.70 $.\n2. Setting up the equation to return to the original price: $ P \\times 0.70 \\times (1 + x) = P $.\n3. Solving for $ x $: $ x = \\frac{1}{0.70} - 1 \\approx 0.4286 $, or **42.86%**.\n\nAll assumptions and calculations are valid and consistent.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 719,
+          "completion_tokens": 138
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

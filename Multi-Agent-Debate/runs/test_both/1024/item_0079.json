@@ -1,0 +1,61 @@
+{
+  "row": 79,
+  "question": "Boomtown urban planners expect the city’s population to increase by 10% per year over the next two years. If that projection were to come true, the population two years from now would be exactly double the population of one year ago. Which of the following is closest to the percent population increase in Boomtown over the last year?\nA)20%\nB)40%\nC)50%\nD)65%\nE)75%",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Let the current population be $ P $.\n\nLet the population one year ago be $ P_{-1} $, and the population two years from now be $ P_{+2} $.\n\nWe are told:\n\n- Population increases by 10% per year for the next two years.\n- $ P_{+2} = 2 \\times P_{-1} $\n\n### Step 1: Express $ P_{+2} $ in terms of $ P $\nSince the population increases by 10% per year, we have:\n\n$$\nP_{+1} = P \\times 1.10\n$$\n$$\nP_{+2} = P_{+1} \\times 1.10 = P \\times 1.10^2 = P \\times 1.21\n$$\n\n### Step 2: Use the given relationship\nWe are told:\n\n$$\nP_{+2} = 2 \\times P_{-1}\n$$\n\nSubstitute $ P_{+2} = 1.21P $:\n\n$$\n1.21P = 2 \\times P_{-1}\n$$\n\nSolve for $ P_{-1} $:\n\n$$\nP_{-1} = \\frac{1.21P}{2} = 0.605P\n$$\n\n### Step 3: Find the percent increase from one year ago to now\nThe population increased from $ P_{-1} = 0.605P $ to $ P $, so the increase is:\n\n$$\nP - 0.605P = 0.395P\n$$\n\nPercent increase:\n\n$$\n\\frac{0.395P}{0.605P} \\times 100 = \\frac{0.395}{0.605} \\times 100 \\approx 65.3\\%\n$$\n\n### Final Answer:\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 422
+        }
+      },
+      {
+        "content": "Let’s denote the population one year ago as $ P $.\n\nAccording to the problem, the population **two years from now** will be **double** the population **one year ago**.\n\nLet’s define the current population as $ C $, and the population two years from now as $ F $.\n\nWe are told:\n- The population increases by **10% per year** for the next two years.\n- $ F = 2P $\n\n### Step 1: Express future population in terms of current population\nSince the population increases by 10% per year, the population in one year will be:\n$$\nC \\times 1.10\n$$\nIn two years, it will be:\n$$\nC \\times 1.10^2 = C \\times 1.21\n$$\n\nSo:\n$$\nF = C \\times 1.21\n$$\n\nBut we are also told:\n$$\nF = 2P\n$$\n\nSo:\n$$\nC \\times 1.21 = 2P\n$$\n\n### Step 2: Express current population in terms of population one year ago\nLet’s assume the population one year ago was $ P $, and the population now is $ C $. Then:\n$$\nC = P \\times 1.10\n$$\n\nSubstitute into the previous equation:\n$$\n(P \\times 1.10) \\times 1.21 = 2P\n$$\n\nSimplify:\n$$\nP \\times (1.10 \\times 1.21) = 2P\n$$\n\n$$\nP \\times 1.331 = 2P\n$$\n\nDivide both sides by $ P $ (assuming $ P \\neq 0 $):\n$$\n1.331 = 2\n$$\n\nThis is not true, so we must have made a wrong assumption.\n\nLet’s instead **solve for the growth rate** over the last year.\n\nLet’s define:\n- $ P $: population one year ago\n- $ C $: current population\n- $ F $: population two years from now\n\nWe are told:\n- $ F = 2P $\n- $ F = C \\times 1.10^2 = C \\times 1.21 $\n- $ C = P \\times (1 + r) $, where $ r $ is the growth rate over the last year\n\nSo:\n$$\nC = P \\times (1 + r)\n$$\n$$\nF = C \\times 1.21 = P \\times (1 + r) \\times 1.21\n$$\n$$\nF = 2P\n$$\n\nSo:\n$$\nP \\times (1 + r) \\times 1.21 = 2P\n$$\n\nDivide both sides by $ P $:\n$$\n(1 + r) \\times 1.21 = 2\n$$\n\nSolve for $ r $:\n$$\n1 + r = \\frac{2}{1.21} \\approx 1.6529\n$$\n$$\nr \\approx 0.6529\n$$\n\nSo the population increased by approximately **65.29%** over the last year.\n\n### Final Answer:\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 703
+        }
+      },
+      {
+        "content": "Let’s denote the population one year ago as $ P $.\n\nAccording to the problem, the population **two years from now** will be **double** the population **one year ago**.\n\nLet’s define the current population as $ C $.\n\nWe are told the population increases by **10% per year** over the next two years. So:\n\n- In one year from now, the population will be:  \n  $ C \\times 1.10 $\n\n- In two years from now, the population will be:  \n  $ C \\times 1.10 \\times 1.10 = C \\times 1.21 $\n\nWe are also told that this future population (in two years) is **double** the population one year ago:\n\n$$\nC \\times 1.21 = 2P\n$$\n\nWe also know that the current population $ C $ is the population **one year from now**, which is:\n\n$$\nC = P \\times 1.10\n$$\n\nSubstitute $ C = P \\times 1.10 $ into the earlier equation:\n\n$$\n(P \\times 1.10) \\times 1.21 = 2P\n$$\n\n$$\nP \\times 1.331 = 2P\n$$\n\nDivide both sides by $ P $ (assuming $ P \\neq 0 $):\n\n$$\n1.331 = 2\n$$\n\nThis is not true, so we must instead solve for the **increase in population over the last year**.\n\nLet’s define the population **last year** as $ P $, and the **current population** as $ C $.\n\nWe are told that in two years, the population will be double the population one year ago:\n\n$$\nC \\times 1.10 \\times 1.10 = 2P\n$$\n\n$$\nC \\times 1.21 = 2P\n$$\n\nWe also know that the current population $ C $ is the population **one year from now**, which is:\n\n$$\nC = P \\times (1 + r)\n$$\n\nWhere $ r $ is the **annual growth rate** over the last year.\n\nSubstitute into the equation:\n\n$$\n(P \\times (1 + r)) \\times 1.21 = 2P\n$$\n\nDivide both sides by $ P $:\n\n$$\n(1 + r) \\times 1.21 = 2\n$$\n\n$$\n1 + r = \\frac{2}{1.21} \\approx 1.6529\n$$\n\n$$\nr \\approx 0.6529 \\text{ or } 65.29\\%\n$$\n\nSo the population increased by approximately **65.29%** over the last year.\n\n**Closest answer is: D) 65%**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 616
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the population one year ago be $ P $.\n\nThe population increases by 10% per year, so:\n\n- Current population = $ P \\times 1.1 $\n- Population two years from now = $ P \\times 1.1 \\times 1.1 = P \\times 1.21 $\n\nWe are told that the population two years from now is **double** the population one year ago:\n\n$$\nP \\times 1.21 = 2P\n$$\n\nDivide both sides by $ P $:\n\n$$\n1.21 = 2\n$$\n\nThis is not correct, so we must instead consider the **increase from one year ago to now**.\n\nLet the population one year ago be $ P $, and the current population be $ C $. We are told:\n\n$$\nC \\times 1.21 = 2P\n$$\n\nSolve for $ C $:\n\n$$\nC = \\frac{2P}{1.21}\n$$\n\nNow, the population increased from $ P $ to $ C $, so the increase is:\n\n$$\nC - P = \\frac{2P}{1.21} - P = P\\left(\\frac{2}{1.21} - 1\\right) = P\\left(\\frac{0.79}{1.21}\\right)\n$$\n\nPercent increase:\n\n$$\n\\frac{P\\left(\\frac{0.79}{1.21}\\right)}{P} \\times 100 = \\frac{0.79}{1.21} \\times 100 \\approx 65.29\\%\n$$\n\n**Closest answer is: D) 65%**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 374
+        }
+      },
+      {
+        "content": "Let’s denote the population one year ago as $ P $.\n\nWe are told that the population increases by 10% per year for the next two years, and that the population **two years from now** will be **double** the population **one year ago**.\n\nLet’s define:\n- $ P $: population one year ago\n- $ C $: current population\n- $ F $: population two years from now\n\nFrom the 10% annual growth:\n- $ C = P \\times 1.1 $ (current population)\n- $ F = C \\times 1.1 = P \\times 1.1^2 = P \\times 1.21 $\n\nWe are told $ F = 2P $, so:\n$$\nP \\times 1.21 = 2P\n$$\n\nDivide both sides by $ P $:\n$$\n1.21 = 2\n$$\n\nThis is not possible unless we consider the growth rate from **one year ago to now** is different. Let’s denote the growth rate from one year ago to now as $ r $, so:\n$$\nC = P \\times (1 + r)\n$$\n\nThen, the population two years from now is:\n$$\nF = C \\times 1.1 = P \\times (1 + r) \\times 1.1\n$$\n\nWe are told $ F = 2P $, so:\n$$\nP \\times (1 + r) \\times 1.1 = 2P\n$$\n\nDivide both sides by $ P $:\n$$\n(1 + r) \\times 1.1 = 2\n$$\n\nSolve for $ r $:\n$$\n1 + r = \\frac{2}{1.1} \\approx 1.8182\n$$\n$$\nr \\approx 0.8182 \\text{ or } 81.82\\%\n$$\n\nThis is the growth rate from one year ago to now. But the question asks for the **percent increase over the last year**, which is the same as $ r $, so the increase is approximately **81.82%**.\n\nThe closest answer is **E) 75%**.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 482
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly model the problem and arrive at the same conclusion: the population increased by approximately **65.29%** over the last year, making **D) 65%** the closest answer.\n\n**Justification:**  \nLet the population one year ago be $ P $.  \nLet the current population be $ C $.  \nLet the population two years from now be $ F $.  \n\nGiven:  \n- Population increases by 10% per year for the next two years → $ F = C \\times 1.1 \\times 1.1 = C \\times 1.21 $  \n- $ F = 2P $  \n\nSo:  \n$$\nC \\times 1.21 = 2P \\Rightarrow C = \\frac{2P}{1.21}\n$$\n\nNow, find the percent increase from one year ago ($ P $) to now ($ C $):  \n$$\n\\text{Percent Increase} = \\frac{C - P}{P} \\times 100 = \\left( \\frac{\\frac{2P}{1.21} - P}{P} \\right) \\times 100 = \\left( \\frac{2}{1.21} - 1 \\right) \\times 100 \\approx 65.29\\%\n$$\n\n**Final Answer:**  \nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 299
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

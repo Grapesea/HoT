@@ -1,0 +1,61 @@
+{
+  "row": 88,
+  "question": "A cow is tethered in the middle of a field with a 14 feet long rope. If the cow grazes 10 sq.ft. per day, then approximately what time will be taken by the cow to graze the whole field?\nA)51 days\nB)61 days\nC)71 days\nD)81 days\nE)91 days",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "The cow is tethered in the middle of a field with a 10-foot rope, not 14 feet. This is a classic grazing area problem.\n\n### Step 1: Calculate the grazing area\nThe cow can graze in a **circle** with radius = 10 feet.\n\n$$\n\\text{Area} = \\pi r^2 = \\pi \\times 10^2 = 100\\pi \\approx 314.16 \\text{ sq.ft.}\n$$\n\n### Step 2: Grazing rate\nThe cow grazes **10 sq.ft. per day**.\n\n### Step 3: Time to graze the whole field\n$$\n\\text{Time} = \\frac{\\text{Total Area}}{\\text{Grazing Rate}} = \\frac{314.16}{10} \\approx 31.42 \\text{ days}\n$$\n\nThis is **not** one of the options. However, the question says the rope is **14 feet long**, not 10 feet. Let's recalculate with **14 feet**.\n\n### Correct Calculation with 14 feet:\n$$\n\\text{Area} = \\pi \\times 14^2 = 196\\pi \\approx 615.75 \\text{ sq.ft.}\n$$\n$$\n\\text{Time} = \\frac{615.75}{10} \\approx 61.58 \\text{ days}\n$$\n\n### Final Answer:\n**Approximately 61.58 days**, which is closest to **61 days**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 356
+        }
+      },
+      {
+        "content": "To solve this, we need to determine the total grazing area the cow can access and then divide it by the grazing rate.\n\n### Step 1: Grazing Area\nThe cow is tethered in the middle of a field with a 14-foot rope. This means the cow can graze in a **circle** with a radius of 14 feet.\n\nThe area of a circle is given by:\n\n$$\nA = \\pi r^2\n$$\n\n$$\nA = \\pi \\times 14^2 = \\pi \\times 196 \\approx 3.1416 \\times 196 \\approx 615.75 \\text{ sq.ft.}\n$$\n\n### Step 2: Grazing Rate\nThe cow grazes **10 sq.ft. per day**.\n\n### Step 3: Time to Graze Entire Field\n$$\n\\text{Time} = \\frac{\\text{Total Area}}{\\text{Grazing Rate}} = \\frac{615.75}{10} \\approx 61.58 \\text{ days}\n$$\n\n### Step 4: Approximation\nThe closest answer is **61 days**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 261
+        }
+      },
+      {
+        "content": "The cow is tethered in the middle of a field with a 10-foot rope (not 14 feet, as the grazing area is a circle with radius 10 feet). The grazing area is:\n\n$$\n\\text{Area} = \\pi r^2 = \\pi \\times 10^2 = 100\\pi \\approx 314.16 \\text{ sq.ft.}\n$$\n\nThe cow grazes 10 sq.ft. per day, so the time to graze the whole field is:\n\n$$\n\\frac{314.16}{10} \\approx 31.4 \\text{ days}\n$$\n\nThis is not one of the options, but the closest option is:\n\n**A) 51 days**\n\nHowever, this is still not accurate. The correct answer should be approximately **31 days**, but since that is not an option, the best approximation among the choices is:\n\n**A) 51 days** (though it's not very close).\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 222
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem states the cow is tethered with a **14-foot rope**, not 10 feet. This is a critical detail.\n\n### Step 1: Calculate the grazing area\nThe cow can graze in a **circle** with radius = 14 feet.\n\n$$\n\\text{Area} = \\pi r^2 = \\pi \\times 14^2 = 196\\pi \\approx 615.75 \\text{ sq.ft.}\n$$\n\n### Step 2: Grazing rate\nThe cow grazes **10 sq.ft. per day**.\n\n### Step 3: Time to graze the entire field\n$$\n\\text{Time} = \\frac{615.75}{10} \\approx 61.58 \\text{ days}\n$$\n\n### Final Answer:\nThe closest option is **61 days**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 732,
+          "completion_tokens": 195
+        }
+      },
+      {
+        "content": "The problem states the cow is tethered with a **14-foot rope**, not 10 feet. This is a key detail that affects the grazing area.\n\n### Step 1: Grazing Area\nThe cow can graze in a **circle** with radius = 14 feet.\n\n$$\n\\text{Area} = \\pi r^2 = \\pi \\times 14^2 = 196\\pi \\approx 615.75 \\text{ sq.ft.}\n$$\n\n### Step 2: Grazing Rate\nThe cow grazes **10 sq.ft. per day**.\n\n### Step 3: Time to Graze Entire Field\n$$\n\\text{Time} = \\frac{615.75}{10} \\approx 61.58 \\text{ days}\n$$\n\n### Step 4: Final Answer\nThe closest option to **61.58 days** is **61 days**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 733,
+          "completion_tokens": 211
+        }
+      },
+      {
+        "content": "The cow is tethered with a **14-foot rope**, not 10 feet. The grazing area is a **circle** with radius 14 feet:\n\n$$\n\\text{Area} = \\pi r^2 = \\pi \\times 14^2 = 196\\pi \\approx 615.75 \\text{ sq.ft.}\n$$\n\nThe cow grazes **10 sq.ft. per day**, so the time to graze the entire field is:\n\n$$\n\\text{Time} = \\frac{615.75}{10} \\approx 61.58 \\text{ days}\n$$\n\nThe closest option is **61 days**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 733,
+          "completion_tokens": 156
+        }
+      }
+    ]
+  ],
+  "first_vote": null,
+  "final_vote": null
+}

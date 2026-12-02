@@ -1,0 +1,61 @@
+{
+  "row": 13,
+  "question": "Add: +45 and -30\nA)-30\nB)+30\nC)0\nD)15\nE)-15",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "To add +45 and -30, subtract 30 from 45:  \n45 - 30 = 15  \n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 74,
+          "completion_tokens": 35
+        }
+      },
+      {
+        "content": "To add +45 and -30, we perform the operation:  \n+45 + (-30) = 45 - 30 = 15  \n\nThe result is +15.  \n\nCheck units and assumptions: The numbers are in the same unit (no conversion needed), and the operation is straightforward addition of integers.  \n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 75,
+          "completion_tokens": 76
+        }
+      },
+      {
+        "content": "Adding +45 and -30 is the same as subtracting 30 from 45.\n\n45 - 30 = 15\n\nSo the correct answer is D)15.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 75,
+          "completion_tokens": 47
+        }
+      }
+    ],
+    [
+      {
+        "content": "Adding +45 and -30 is equivalent to subtracting 30 from 45, which gives 15.  \n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 279,
+          "completion_tokens": 32
+        }
+      },
+      {
+        "content": "Both peers correctly explain that adding +45 and -30 is equivalent to subtracting 30 from 45, resulting in 15. This is a valid mathematical operation.  \n\nCheck units and assumptions: The numbers are in the same unit and the operation is straightforward.  \n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 280,
+          "completion_tokens": 63
+        }
+      },
+      {
+        "content": "Both peers correctly explain that adding +45 and -30 is equivalent to subtracting 30 from 45, resulting in 15. The justification is sound, and the final answer is consistent.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 280,
+          "completion_tokens": 48
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

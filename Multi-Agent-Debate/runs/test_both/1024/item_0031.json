@@ -1,0 +1,61 @@
+{
+  "row": 31,
+  "question": "On a map, the length of the road from Town F to Town G is measured to be 20 inches. On this map, 1/4 inch represents an actual distance of 10 miles. What is the actual distance, in miles, from Town F to Town G along this road?\nA)800\nB)720\nC)960\nD)1140\nE)1160",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- Map distance from F to G = 20 inches  \n- 1/4 inch on the map = 10 miles in real life\n\nSo, 1 inch = 10 ÷ (1/4) = 10 × 4 = 40 miles\n\nTherefore, 20 inches = 20 × 40 = 800 miles\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 91
+        }
+      },
+      {
+        "content": "To find the actual distance, we use the scale provided:\n\n- **1/4 inch** on the map = **10 miles** in real life.\n\nFirst, determine how many **1/4 inch** segments are in **20 inches**:\n\n$$\n20 \\div \\frac{1}{4} = 20 \\times 4 = 80\n$$\n\nSo, **20 inches** on the map corresponds to **80 segments** of **1/4 inch**.\n\nNow, multiply the number of segments by the actual distance per segment:\n\n$$\n80 \\times 10 = 800 \\text{ miles}\n$$\n\n**Justification:** The calculation uses the given scale to convert map distance to actual distance by finding how many scale units fit into the measured distance and multiplying by the real-world equivalent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 180
+        }
+      },
+      {
+        "content": "To find the actual distance, we use the scale given:\n\n- 1/4 inch on the map = 10 miles in real life  \n- So, 1 inch = 10 ÷ (1/4) = 40 miles  \n- The road is 20 inches long on the map  \n- Therefore, actual distance = 20 × 40 = 800 miles  \n\n**Justification:** The scale is converted to miles per inch, and then multiplied by the map distance to get the actual distance.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 135,
+          "completion_tokens": 116
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly apply the scale to calculate the actual distance. Peer 2 calculates how many 1/4 inch segments are in 20 inches and multiplies by the real-world equivalent (10 miles). Peer 3 converts the scale to miles per inch and multiplies by the map distance. Both methods lead to the same result: **800 miles**.\n\n**Justification:** The scale is used appropriately to convert map distance to real-world distance using proportional reasoning.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 547,
+          "completion_tokens": 107
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly convert the scale to miles per inch and then multiply by the map distance. The calculation is accurate:  \n- 1/4 inch = 10 miles → 1 inch = 40 miles  \n- 20 inches × 40 miles/inch = 800 miles  \n\n**Justification:** The scale is properly converted, and the multiplication gives the correct actual distance.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 547,
+          "completion_tokens": 93
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the actual distance using the given scale. Peer 1 converts the scale to miles per inch, while Peer 2 calculates how many 1/4 inch segments are in 20 inches and multiplies by the real-world equivalent. Both methods lead to the same result: **800 miles**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 547,
+          "completion_tokens": 76
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

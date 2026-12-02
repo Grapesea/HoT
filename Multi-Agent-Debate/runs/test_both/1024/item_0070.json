@@ -1,0 +1,61 @@
+{
+  "row": 70,
+  "question": "A shopkeeper in order to promote his new shop put a discount of 20% on all the items for one day. Now he must sell the items at original price the other day. By what percentage must he increase the price to original?\nA)21%\nB)20%\nC)25%\nD)33%\nE)18%",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To return to the original price after a 20% discount, the shopkeeper must increase the discounted price by a percentage that compensates for the 20% reduction.\n\nLet the original price be $ P $.\n\nAfter a 20% discount, the new price is:\n$$\nP - 0.2P = 0.8P\n$$\n\nTo return to the original price $ P $, the shopkeeper must increase $ 0.8P $ by some percentage $ x $, such that:\n$$\n0.8P \\times (1 + x) = P\n$$\n\nSolving for $ x $:\n$$\n1 + x = \\frac{P}{0.8P} = \\frac{1}{0.8} = 1.25\n$$\n$$\nx = 0.25 = 25\\%\n$$\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 191
+        }
+      },
+      {
+        "content": "To determine the percentage increase needed to return to the original price after a 20% discount, we can use the following reasoning:\n\nLet the original price be $ P $.\n\nAfter a 20% discount, the new price becomes:\n$$\nP - 0.20P = 0.80P\n$$\n\nTo return to the original price $ P $, the shopkeeper must increase the discounted price $ 0.80P $ by some percentage $ x $, such that:\n$$\n0.80P \\times (1 + x) = P\n$$\n\nSolving for $ x $:\n$$\n1 + x = \\frac{P}{0.80P} = \\frac{1}{0.80} = 1.25\n$$\n$$\nx = 1.25 - 1 = 0.25 = 25\\%\n$$\n\n**Justification:** A 20% discount reduces the price to 80% of the original. To return to 100%, the price must be increased by 25%.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 238
+        }
+      },
+      {
+        "content": "To return to the original price after a 20% discount, the shopkeeper must increase the discounted price by a percentage that compensates for the 20% reduction.\n\nLet the original price be $100.  \nAfter a 20% discount, the price becomes:  \n$100 - 20\\% \\times 100 = 80$\n\nTo return to $100 from $80, the increase needed is:  \n$100 - 80 = 20$\n\nThe percentage increase is:  \n$\\frac{20}{80} \\times 100 = 25\\%$\n\n**Justification:** The shopkeeper must increase the price by 25% to return to the original price.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 167
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three arguments correctly calculate the required percentage increase to return to the original price after a 20% discount. The key idea is that a 20% discount reduces the price to 80% of the original, and to return to 100%, the price must be increased by 25%.\n\n**Justification:** A 20% discount means the price is 80% of the original. To get back to 100%, the increase is calculated as $ \\frac{20}{80} = 0.25 $ or 25%.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 129
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate the required percentage increase to return to the original price after a 20% discount. They use algebraic and numerical methods to show that a 25% increase on the discounted price (which is 80% of the original) brings it back to the original price.\n\n**Justification:** A 20% discount reduces the price to 80% of the original. To return to 100%, the price must be increased by 25%.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 111
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the required percentage increase to return to the original price after a 20% discount. The key idea is that a 20% discount reduces the price to 80% of the original, and to return to 100%, the price must be increased by 25%.\n\n**Justification:** A 20% discount means the new price is 80% of the original. To get back to 100%, the increase needed is $ \\frac{20}{80} = 25\\% $.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 128
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

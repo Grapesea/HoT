@@ -1,0 +1,61 @@
+{
+  "row": 89,
+  "question": "A book was sold for Rs 27.50 with a profit of 10%. If it were sold for Rs. 25.75, then would have been percentage of profit and loss ?\nA)2% Profit\nB)3% Profit\nC)2% Loss\nD)3% Loss\nE)4% Loss",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "To solve this, we first find the **cost price (CP)** of the book using the given selling price (SP) and profit percentage.\n\nGiven:\n- SP = Rs 27.50\n- Profit = 10%\n\nUsing the formula:  \n$$\n\\text{SP} = \\text{CP} \\times (1 + \\text{Profit \\%})\n$$\n$$\n27.50 = \\text{CP} \\times 1.10\n$$\n$$\n\\text{CP} = \\frac{27.50}{1.10} = 25\n$$\n\nSo, the **cost price is Rs 25**.\n\nNow, if the book were sold for **Rs 25.75**, we calculate the **profit or loss**:\n\n$$\n\\text{Profit} = \\text{SP} - \\text{CP} = 25.75 - 25 = 0.75\n$$\n\nNow, calculate the **profit percentage**:\n\n$$\n\\text{Profit \\%} = \\left( \\frac{0.75}{25} \\right) \\times 100 = 3\\%\n$$\n\n**Conclusion:** A profit of **3%** would have been made.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 114,
+          "completion_tokens": 277
+        }
+      },
+      {
+        "content": "To solve this, we first need to determine the **cost price (CP)** of the book using the given selling price (SP) and profit percentage.\n\nGiven:\n- Selling Price (SP) = Rs 27.50\n- Profit = 10%\n\nUsing the formula for profit percentage:\n\n$$\n\\text{Profit \\%} = \\frac{\\text{SP} - \\text{CP}}{\\text{CP}} \\times 100\n$$\n\nLet CP = x\n\n$$\n10 = \\frac{27.50 - x}{x} \\times 100\n$$\n\n$$\n\\frac{27.50 - x}{x} = 0.10\n$$\n\n$$\n27.50 - x = 0.10x\n$$\n\n$$\n27.50 = 1.10x\n$$\n\n$$\nx = \\frac{27.50}{1.10} = 25\n$$\n\nSo, the **cost price (CP)** is **Rs 25**.\n\nNow, if the book were sold for **Rs 25.75**, we calculate the **profit or loss**:\n\n$$\n\\text{Profit} = \\text{SP} - \\text{CP} = 25.75 - 25 = 0.75\n$$\n\n$$\n\\text{Profit \\%} = \\frac{0.75}{25} \\times 100 = 3\\%\n$$\n\nSo, there is a **3% profit**.\n\n**Justification**: The cost price was calculated using the given profit percentage and selling price. Then, using the new selling price, we found a profit of 3%.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 115,
+          "completion_tokens": 379
+        }
+      },
+      {
+        "content": "To solve this, we first find the **cost price (CP)** of the book.\n\nGiven:\n- Selling Price (SP) = Rs 27.50\n- Profit = 10%\n\nUsing the formula for profit:\n$$\n\\text{Profit} = \\frac{\\text{SP} - \\text{CP}}{\\text{CP}} \\times 100\n$$\n$$\n10 = \\frac{27.50 - \\text{CP}}{\\text{CP}} \\times 100\n$$\n$$\n\\frac{27.50 - \\text{CP}}{\\text{CP}} = 0.10\n$$\n$$\n27.50 - \\text{CP} = 0.10 \\times \\text{CP}\n$$\n$$\n27.50 = 1.10 \\times \\text{CP}\n$$\n$$\n\\text{CP} = \\frac{27.50}{1.10} = 25\n$$\n\nSo, the **cost price** is **Rs 25**.\n\nNow, if the book were sold for **Rs 25.75**, the profit or loss is:\n$$\n\\text{Profit or Loss} = \\text{SP} - \\text{CP} = 25.75 - 25 = 0.75\n$$\n\nNow calculate the **percentage of profit**:\n$$\n\\text{Profit \\%} = \\frac{0.75}{25} \\times 100 = 3\\%\n$$\n\n**Answer: 3% Profit**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 115,
+          "completion_tokens": 358
+        }
+      }
+    ],
+    [
+      {
+        "content": "To solve, first calculate the **cost price (CP)** using the given selling price (SP) and profit percentage:\n\n$$\n\\text{SP} = \\text{CP} \\times (1 + \\text{Profit \\%})\n$$\n$$\n27.50 = \\text{CP} \\times 1.10 \\Rightarrow \\text{CP} = \\frac{27.50}{1.10} = 25\n$$\n\nNow, if the book were sold for **Rs 25.75**, the profit is:\n\n$$\n\\text{Profit} = 25.75 - 25 = 0.75\n$$\n\nCalculate the **profit percentage**:\n\n$$\n\\text{Profit \\%} = \\left( \\frac{0.75}{25} \\right) \\times 100 = 3\\%\n$$\n\n**Conclusion:** A **3% profit** is made.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 769,
+          "completion_tokens": 209
+        }
+      },
+      {
+        "content": "All the peers correctly calculated the cost price (CP) using the initial selling price (SP) and profit percentage. The formula used is:\n\n$$\n\\text{SP} = \\text{CP} \\times (1 + \\text{Profit \\%})\n$$\n\nGiven:\n- SP = Rs 27.50\n- Profit = 10% = 0.10\n\n$$\n27.50 = \\text{CP} \\times 1.10 \\Rightarrow \\text{CP} = \\frac{27.50}{1.10} = 25\n$$\n\nNow, if the book were sold for Rs 25.75:\n- Profit = SP - CP = 25.75 - 25 = 0.75\n- Profit % = $\\frac{0.75}{25} \\times 100 = 3\\%$\n\nThus, the correct answer is **3% Profit**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 213
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the cost price (CP) using the formula:\n\n$$\n\\text{SP} = \\text{CP} \\times (1 + \\text{Profit \\%})\n$$\n\nGiven:\n- SP = Rs 27.50\n- Profit = 10% = 0.10\n\n$$\n27.50 = \\text{CP} \\times 1.10 \\Rightarrow \\text{CP} = \\frac{27.50}{1.10} = 25\n$$\n\nNow, if the book were sold for Rs 25.75:\n\n$$\n\\text{Profit} = 25.75 - 25 = 0.75\n$$\n\n$$\n\\text{Profit \\%} = \\left( \\frac{0.75}{25} \\right) \\times 100 = 3\\%\n$$\n\nThus, there is a **3% profit**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 213
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

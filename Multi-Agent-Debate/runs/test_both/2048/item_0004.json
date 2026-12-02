@@ -1,0 +1,61 @@
+{
+  "row": 4,
+  "question": "A trader sold an article at a profit of 20% for Rs.360. What is the cost price of the article?\nA)270\nB)300\nC)280\nD)320\nE)315",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the cost price (CP) of the article be $ x $.\n\nThe trader sold it at a profit of 20%, so the selling price (SP) is:\n\n$$\nSP = x + 0.2x = 1.2x\n$$\n\nWe are given that the selling price is Rs. 360:\n\n$$\n1.2x = 360\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{360}{1.2} = 300\n$$\n\n**Therefore, the cost price is Rs. 300.**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 99,
+          "completion_tokens": 134
+        }
+      },
+      {
+        "content": "To find the cost price (CP) of the article, we use the formula for profit percentage:\n\n$$\n\\text{Profit \\%} = \\frac{\\text{Selling Price (SP)} - \\text{Cost Price (CP)}}{\\text{Cost Price (CP)}} \\times 100\n$$\n\nGiven:\n- Profit % = 20%\n- Selling Price (SP) = Rs. 360\n\nLet the cost price be $ x $.\n\n$$\n20 = \\frac{360 - x}{x} \\times 100\n$$\n\n$$\n\\frac{360 - x}{x} = \\frac{20}{100} = 0.2\n$$\n\n$$\n360 - x = 0.2x\n$$\n\n$$\n360 = 1.2x\n$$\n\n$$\nx = \\frac{360}{1.2} = 300\n$$\n\nSo, the cost price is Rs. 300.\n\n**Justification:** The calculation correctly uses the profit percentage formula and solves for the cost price based on the given selling price and profit percentage.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 254
+        }
+      },
+      {
+        "content": "The trader sold the article at a profit of 20%, and the selling price is Rs. 360.\n\nLet the cost price be $ x $.\n\nThen,  \n$$\n\\text{Selling Price} = x + 20\\% \\text{ of } x = x + 0.2x = 1.2x\n$$\n\nGiven that $ 1.2x = 360 $,  \n$$\nx = \\frac{360}{1.2} = 300\n$$\n\nSo, the cost price is Rs. 300.\n\n**Justification:** The selling price is 120% of the cost price, so dividing the selling price by 1.2 gives the cost price.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 166
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three arguments correctly apply the profit percentage formula and solve for the cost price. The key steps are:\n\n- Selling Price (SP) = Cost Price (CP) + 20% of CP = 1.2 × CP  \n- Given SP = 360, so 1.2 × CP = 360  \n- Solving for CP: CP = 360 ÷ 1.2 = 300  \n\nThis matches option **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 633,
+          "completion_tokens": 105
+        }
+      },
+      {
+        "content": "All the arguments are consistent and correctly apply the profit percentage formula. The selling price is 120% of the cost price, so dividing the selling price by 1.2 gives the cost price. The calculation is accurate and leads to the correct answer.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 634,
+          "completion_tokens": 57
+        }
+      },
+      {
+        "content": "Both peers correctly apply the profit percentage formula and solve for the cost price. The selling price is 120% of the cost price, so dividing 360 by 1.2 gives the cost price as Rs. 300.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 634,
+          "completion_tokens": 56
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

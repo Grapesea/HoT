@@ -1,0 +1,61 @@
+{
+  "row": 102,
+  "question": "M men agree to purchase a gift for Rs. D. If 3 men drop out how much more will each have to contribute towards the purchase of the gift?\nA)D/(M-3)\nB)MD/3\nC)M/(D-3)\nD)3D/(M2-3M)\nE)None of these",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Initially, each of the M men contributes $ \\frac{D}{M} $.\n\nAfter 3 men drop out, the number of men becomes $ M - 3 $, and each man now contributes $ \\frac{D}{M - 3} $.\n\nThe additional amount each man has to contribute is:\n\n$$\n\\frac{D}{M - 3} - \\frac{D}{M}\n$$\n\nThis simplifies to:\n\n$$\nD \\left( \\frac{1}{M - 3} - \\frac{1}{M} \\right) = D \\left( \\frac{M - (M - 3)}{M(M - 3)} \\right) = D \\left( \\frac{3}{M(M - 3)} \\right) = \\frac{3D}{M(M - 3)}\n$$\n\nThis matches option **D**: $ \\frac{3D}{M^2 - 3M} $.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 112,
+          "completion_tokens": 206
+        }
+      },
+      {
+        "content": "To determine how much more each man will have to contribute if 3 men drop out, we need to compare the original contribution per man with the new contribution per man after the drop-out.\n\n### Step-by-step:\n\n1. **Original number of men:** M  \n   **Total cost of the gift:** D  \n   **Original contribution per man:** $ \\frac{D}{M} $\n\n2. **After 3 men drop out:**  \n   **New number of men:** $ M - 3 $  \n   **New contribution per man:** $ \\frac{D}{M - 3} $\n\n3. **Increase in contribution per man:**  \n   $ \\frac{D}{M - 3} - \\frac{D}{M} $\n\n   Simplify:\n   $$\n   \\frac{D}{M - 3} - \\frac{D}{M} = D\\left(\\frac{1}{M - 3} - \\frac{1}{M}\\right) = D\\left(\\frac{M - (M - 3)}{M(M - 3)}\\right) = D\\left(\\frac{3}{M(M - 3)}\\right) = \\frac{3D}{M(M - 3)}\n   $$\n\n4. **Compare with the answer choices:**\n\n   - A) $ \\frac{D}{M - 3} $ → This is the new contribution per man, not the *increase*.\n   - B) $ \\frac{MD}{3} $ → Incorrect.\n   - C) $ \\frac{M}{D - 3} $ → Incorrect.\n   - D) $ \\frac{3D}{M^2 - 3M} $ → This is the same as $ \\frac{3D}{M(M - 3)} $, which is the correct increase.\n   - E) None of these → Not correct, since D is correct.\n\n### FINAL: D",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 113,
+          "completion_tokens": 407
+        }
+      },
+      {
+        "content": "To determine how much more each man will have to contribute if 3 men drop out, we need to compare the original contribution per man with the new contribution per man.\n\n- Originally, each of the M men contributes **D/M**.\n- After 3 men drop out, there are **M - 3** men left, so each contributes **D/(M - 3)**.\n- The additional amount each man has to contribute is the difference between the new and original contributions:\n\n$$\n\\text{Additional contribution} = \\frac{D}{M - 3} - \\frac{D}{M}\n$$\n\nThis expression is not listed as one of the options. Therefore, the correct answer is:\n\n**E) None of these**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 113,
+          "completion_tokens": 156
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let’s re-evaluate the problem carefully.\n\n### Step-by-step:\n\n- **Original number of men:** M  \n- **Total cost of the gift:** D  \n- **Original contribution per man:** $ \\frac{D}{M} $\n\n- **After 3 men drop out:**  \n  - New number of men: $ M - 3 $  \n  - New contribution per man: $ \\frac{D}{M - 3} $\n\n- **Additional contribution per man:**  \n  $$\n  \\frac{D}{M - 3} - \\frac{D}{M} = D \\left( \\frac{1}{M - 3} - \\frac{1}{M} \\right)\n  $$\n\n- Simplify the expression:  \n  $$\n  D \\left( \\frac{M - (M - 3)}{M(M - 3)} \\right) = D \\left( \\frac{3}{M(M - 3)} \\right) = \\frac{3D}{M(M - 3)}\n  $$\n\n- This simplifies to:  \n  $$\n  \\frac{3D}{M^2 - 3M}\n  $$\n\nThis matches **Option D**.\n\n### Conclusion:  \nThe correct answer is **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 676,
+          "completion_tokens": 273
+        }
+      },
+      {
+        "content": "Let's recheck the calculation:\n\n- Original contribution per man: $ \\frac{D}{M} $\n- New contribution per man after 3 men drop out: $ \\frac{D}{M - 3} $\n- Additional contribution per man:  \n  $$\n  \\frac{D}{M - 3} - \\frac{D}{M} = D \\left( \\frac{1}{M - 3} - \\frac{1}{M} \\right)\n  $$\n\nSimplify the expression:\n\n$$\nD \\left( \\frac{M - (M - 3)}{M(M - 3)} \\right) = D \\left( \\frac{3}{M(M - 3)} \\right) = \\frac{3D}{M(M - 3)}\n$$\n\nThis simplifies to $ \\frac{3D}{M^2 - 3M} $, which matches **option D**.\n\nThus, the correct answer is:\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 677,
+          "completion_tokens": 209
+        }
+      },
+      {
+        "content": "The original contribution per man is $ \\frac{D}{M} $. After 3 men drop out, the new contribution per man is $ \\frac{D}{M - 3} $. The additional amount each man must contribute is:\n\n$$\n\\frac{D}{M - 3} - \\frac{D}{M} = D \\left( \\frac{1}{M - 3} - \\frac{1}{M} \\right) = D \\left( \\frac{M - (M - 3)}{M(M - 3)} \\right) = D \\left( \\frac{3}{M(M - 3)} \\right) = \\frac{3D}{M(M - 3)}\n$$\n\nThis simplifies to $ \\frac{3D}{M^2 - 3M} $, which matches option **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 677,
+          "completion_tokens": 187
+        }
+      }
+    ]
+  ],
+  "first_vote": null,
+  "final_vote": "D"
+}

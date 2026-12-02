@@ -1,0 +1,61 @@
+{
+  "row": 25,
+  "question": "A retailer sold an appliance for 40 percent above cost, which represented a gross profit of $20.00. For what price did the retailer sell the appliance?\nA)$27.30\nB)$51.00\nC)$63.00\nD)$70.00\nE)$91.00",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Let the cost price of the appliance be $ C $.\n\nThe retailer sold it for 40% above cost, so the selling price is:\n$$\nS = C + 0.4C = 1.4C\n$$\n\nThe gross profit is the difference between the selling price and the cost price:\n$$\nS - C = 0.4C = 20\n$$\n\nSolving for $ C $:\n$$\n0.4C = 20 \\Rightarrow C = \\frac{20}{0.4} = 50\n$$\n\nNow, the selling price is:\n$$\nS = 1.4C = 1.4 \\times 50 = 70\n$$\n\n**Answer: D) $70.00**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 170
+        }
+      },
+      {
+        "content": "The problem states that the retailer sold the appliance for **40% above cost**, and this resulted in a **gross profit of $20.00**.\n\nLet’s define:\n- Let **C** be the cost price of the appliance.\n- The selling price is **C + 0.40C = 1.40C**.\n- The gross profit is **1.40C - C = 0.40C**.\n- We are told that the gross profit is **$20.00**, so:\n\n$$\n0.40C = 20\n$$\n\nSolving for **C**:\n\n$$\nC = \\frac{20}{0.40} = 50\n$$\n\nNow, the selling price is:\n\n$$\n1.40 \\times 50 = 70\n$$\n\nSo, the retailer sold the appliance for **$70.00**.\n\n**Check units and assumptions:**\n- All values are in dollars.\n- The 40% is a percentage of cost, not selling price.\n- The gross profit is correctly calculated as the difference between selling price and cost.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 252
+        }
+      },
+      {
+        "content": "The retailer sold the appliance for 40% above cost, and this 40% equals a gross profit of $20.00.\n\nLet the cost price be $ C $.\n\nThen:\n$$\n0.40 \\times C = 20\n$$\n$$\nC = \\frac{20}{0.40} = 50\n$$\n\nThe selling price is:\n$$\nC + 20 = 50 + 20 = 70\n$$\n\n**Answer: D) $70.00**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 123
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem states that the retailer sold the appliance for **40% above cost**, which resulted in a **gross profit of $20.00**. This means the **40% of the cost price equals $20.00**.\n\nLet the cost price be $ C $. Then:\n\n$$\n0.40C = 20 \\Rightarrow C = \\frac{20}{0.40} = 50\n$$\n\nThe selling price is the cost price plus the gross profit:\n\n$$\nS = C + 20 = 50 + 20 = 70\n$$\n\n**Answer: D) $70.00**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 610,
+          "completion_tokens": 148
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly identify that the gross profit of $20 represents 40% of the cost price. They solve for the cost price and then calculate the selling price by adding the profit to the cost, or by applying the 40% markup.\n\n- $ 0.40 \\times C = 20 \\Rightarrow C = 50 $\n- Selling price = $ 50 + 20 = 70 $ or $ 1.4 \\times 50 = 70 $\n\nAll steps are logically consistent, and the final selling price is $70.00.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 612,
+          "completion_tokens": 138
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the cost price and selling price using the given 40% markup and $20 gross profit. The calculations are consistent and lead to the selling price of **$70.00**.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 611,
+          "completion_tokens": 57
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

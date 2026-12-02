@@ -1,0 +1,61 @@
+{
+  "row": 240,
+  "question": "At the of his one-year investment, Charles received $54,080, including interest and principal from a certain investment. If the investment paid an annual interest of 8 percent compounded semi-annually, which of the following is the amount of money that Charles originally invested?\nA)$45,000\nB)$50,000\nC)$54,000\nD)$59,000\nE)$62,000",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- Final amount after 1 year: $54,080  \n- Annual interest rate: 8% compounded semi-annually  \n- Time: 1 year  \n\nSince the interest is compounded **semi-annually**, the interest is applied **twice a year**.\n\n### Step 1: Use the compound interest formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A = 54,080 $ (final amount)\n- $ r = 0.08 $ (annual interest rate)\n- $ n = 2 $ (compounded semi-annually)\n- $ t = 1 $ (year)\n\nSubstitute the values:\n\n$$\n54,080 = P \\left(1 + \\frac{0.08}{2}\\right)^{2 \\cdot 1}\n$$\n$$\n54,080 = P \\left(1 + 0.04\\right)^2\n$$\n$$\n54,080 = P \\cdot (1.04)^2\n$$\n$$\n54,080 = P \\cdot 1.0816\n$$\n\n### Step 2: Solve for $ P $:\n\n$$\nP = \\frac{54,080}{1.0816} \\approx 50,000\n$$\n\n### Final Answer:\n**B) $50,000**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 143,
+          "completion_tokens": 331
+        }
+      },
+      {
+        "content": "To find the original investment (principal), we use the formula for compound interest:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A $ = final amount = $54,080\n- $ P $ = principal (original investment) = ?\n- $ r $ = annual interest rate = 8% = 0.08\n- $ n $ = number of times interest is compounded per year = 2 (semi-annually)\n- $ t $ = time in years = 1\n\nSubstitute the known values:\n\n$$\n54,080 = P \\left(1 + \\frac{0.08}{2}\\right)^{2 \\times 1}\n$$\n$$\n54,080 = P (1.04)^2\n$$\n$$\n54,080 = P \\times 1.0816\n$$\n\nNow solve for $ P $:\n\n$$\nP = \\frac{54,080}{1.0816} \\approx 50,000\n$$\n\n**Check units and assumptions:**\n- The formula is correctly applied for compound interest.\n- The time period is 1 year, and the interest is compounded semi-annually, so $ n = 2 $.\n- The final amount includes both principal and interest, so the formula is appropriate.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 144,
+          "completion_tokens": 313
+        }
+      },
+      {
+        "content": "To find the original investment (principal), we use the formula for compound interest:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A = 54,080 $ (final amount)\n- $ r = 0.08 $ (annual interest rate)\n- $ n = 2 $ (compounded semi-annually)\n- $ t = 1 $ (1 year)\n\nWe need to solve for $ P $:\n\n$$\nP = \\frac{A}{\\left(1 + \\frac{r}{n}\\right)^{nt}} = \\frac{54,080}{\\left(1 + \\frac{0.08}{2}\\right)^{2 \\times 1}} = \\frac{54,080}{(1.04)^2}\n$$\n\n$$\n(1.04)^2 = 1.0816\n$$\n\n$$\nP = \\frac{54,080}{1.0816} \\approx 50,000\n$$\n\n**Justification:** The calculation shows that the original investment was approximately $50,000.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 144,
+          "completion_tokens": 268
+        }
+      }
+    ],
+    [
+      {
+        "content": "The calculation is correct. Using the compound interest formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nGiven:\n- $ A = 54,080 $\n- $ r = 0.08 $\n- $ n = 2 $ (semi-annual compounding)\n- $ t = 1 $\n\n$$\n54,080 = P \\left(1 + \\frac{0.08}{2}\\right)^{2 \\cdot 1} = P \\cdot (1.04)^2 = P \\cdot 1.0816\n$$\n\n$$\nP = \\frac{54,080}{1.0816} \\approx 50,000\n$$\n\nThus, the original investment was **$50,000**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 192
+        }
+      },
+      {
+        "content": "The given final amount is $54,080 after 1 year with an 8% annual interest rate compounded semi-annually. Using the compound interest formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A = 54,080 $\n- $ r = 0.08 $\n- $ n = 2 $ (semi-annual compounding)\n- $ t = 1 $\n\n$$\n54,080 = P \\left(1 + \\frac{0.08}{2}\\right)^{2 \\cdot 1}\n$$\n$$\n54,080 = P \\cdot (1.04)^2\n$$\n$$\n54,080 = P \\cdot 1.0816\n$$\n$$\nP = \\frac{54,080}{1.0816} \\approx 50,000\n$$\n\nThis confirms that the original investment was $50,000.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 823,
+          "completion_tokens": 237
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the compound interest formula and arrive at the same conclusion: the original investment was $50,000. The calculation is accurate, and the reasoning is sound.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 822,
+          "completion_tokens": 48
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

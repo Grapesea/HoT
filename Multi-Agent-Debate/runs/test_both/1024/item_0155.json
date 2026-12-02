@@ -1,0 +1,61 @@
+{
+  "row": 155,
+  "question": "The sum of k consecutive integers is 51. If the least integer is -50, then k =\nA)40\nB)62\nC)82\nD)92\nE)102",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "We are given that the **sum of $ k $ consecutive integers** is **51**, and the **least integer is -50**. We are to find the value of $ k $.\n\n---\n\n### Step 1: Use the formula for the sum of an arithmetic sequence\n\nThe sum $ S $ of $ k $ consecutive integers starting from $ a $ is:\n\n$$\nS = \\frac{k}{2} \\cdot (2a + (k - 1)d)\n$$\n\nIn this case:\n- $ a = -50 $ (the first term)\n- $ d = 1 $ (since the integers are consecutive)\n- $ S = 51 $\n\nSubstitute into the formula:\n\n$$\n51 = \\frac{k}{2} \\cdot (2(-50) + (k - 1)(1)) = \\frac{k}{2} \\cdot (-100 + k - 1) = \\frac{k}{2} \\cdot (k - 101)\n$$\n\nMultiply both sides by 2:\n\n$$\n102 = k(k - 101)\n$$\n\nNow expand and rearrange:\n\n$$\nk^2 - 101k - 102 = 0\n$$\n\n---\n\n### Step 2: Solve the quadratic equation\n\n$$\nk^2 - 101k - 102 = 0\n$$\n\nUse the quadratic formula:\n\n$$\nk = \\frac{101 \\pm \\sqrt{(-101)^2 - 4(1)(-102)}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm \\sqrt{10201 + 408}}{2} = \\frac{101 \\pm \\sqrt{10609}}{2}\n$$\n\n$$\n\\sqrt{10609} = 103\n$$\n\n$$\nk = \\frac{101 \\pm 103}{2}\n$$\n\nSo:\n\n- $ k = \\frac{101 + 103}{2} = \\frac{204}{2} = 102 $\n- $ k = \\frac{101 - 103}{2} = \\frac{-2}{2} = -1 $ (discard, since $ k > 0 $)\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{102}\n$$\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 529
+        }
+      },
+      {
+        "content": "We are given that the sum of $ k $ consecutive integers is 51, and the least of these integers is -50. We are to find $ k $.\n\n---\n\n### Step 1: Understand the sequence\nLet the least integer be $ a = -50 $. Then the $ k $ consecutive integers are:\n\n$$\n-50, -49, -48, \\dots, (-50 + k - 1)\n$$\n\nThis is an arithmetic sequence with:\n\n- First term $ a = -50 $\n- Common difference $ d = 1 $\n- Number of terms $ k $\n\n---\n\n### Step 2: Use the formula for the sum of an arithmetic sequence\n\n$$\nS_k = \\frac{k}{2} \\left[2a + (k - 1)d\\right]\n$$\n\nSubstitute the known values:\n\n$$\n51 = \\frac{k}{2} \\left[2(-50) + (k - 1)(1)\\right]\n$$\n\n$$\n51 = \\frac{k}{2} \\left[-100 + k - 1\\right]\n$$\n\n$$\n51 = \\frac{k}{2} (k - 101)\n$$\n\nMultiply both sides by 2:\n\n$$\n102 = k(k - 101)\n$$\n\n$$\nk^2 - 101k - 102 = 0\n$$\n\n---\n\n### Step 3: Solve the quadratic equation\n\n$$\nk^2 - 101k - 102 = 0\n$$\n\nUse the quadratic formula:\n\n$$\nk = \\frac{101 \\pm \\sqrt{(-101)^2 - 4(1)(-102)}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm \\sqrt{10201 + 408}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm \\sqrt{10609}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm 103}{2}\n$$\n\nSo:\n\n- $ k = \\frac{101 + 103}{2} = \\frac{204}{2} = 102 $\n- $ k = \\frac{101 - 103}{2} = \\frac{-2}{2} = -1 $ (discard, since $ k > 0 $)\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{102}\n$$\n\n**Justification:** The quadratic equation derived from the sum of the arithmetic sequence gives $ k = 102 $ as the only valid solution. The sequence starts at -50 and includes 102 terms, summing to 51.\n\n---\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 90,
+          "completion_tokens": 607
+        }
+      },
+      {
+        "content": "We are given that the sum of $ k $ consecutive integers is 51, and the least integer is -50. We are to find $ k $.\n\nLet the $ k $ consecutive integers be:\n$$\n-50, -49, -48, \\dots, (-50 + k - 1)\n$$\n\nThis is an arithmetic sequence with:\n- First term $ a = -50 $\n- Common difference $ d = 1 $\n- Number of terms $ k $\n\nThe sum $ S $ of the first $ k $ terms of an arithmetic sequence is given by:\n$$\nS = \\frac{k}{2} \\left[2a + (k - 1)d\\right]\n$$\n\nSubstitute the known values:\n$$\n51 = \\frac{k}{2} \\left[2(-50) + (k - 1)(1)\\right]\n$$\n$$\n51 = \\frac{k}{2} \\left[-100 + k - 1\\right]\n$$\n$$\n51 = \\frac{k}{2} (k - 101)\n$$\n$$\n102 = k(k - 101)\n$$\n$$\nk^2 - 101k - 102 = 0\n$$\n\nSolve the quadratic equation:\n$$\nk = \\frac{101 \\pm \\sqrt{101^2 + 4 \\cdot 102}}{2}\n$$\n$$\nk = \\frac{101 \\pm \\sqrt{10201 + 408}}{2}\n$$\n$$\nk = \\frac{101 \\pm \\sqrt{10609}}{2}\n$$\n$$\nk = \\frac{101 \\pm 103}{2}\n$$\n\nSo:\n$$\nk = \\frac{101 + 103}{2} = \\frac{204}{2} = 102\n$$\n$$\nk = \\frac{101 - 103}{2} = \\frac{-2}{2} = -1 \\quad \\text{(discard, since $ k > 0 $)}\n$$\n\nThus, $ k = 102 $\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 90,
+          "completion_tokens": 494
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given that the sum of $ k $ consecutive integers is 51, and the least integer is -50. We are to find $ k $.\n\n---\n\n### Step 1: Use the formula for the sum of an arithmetic sequence\n\nLet the least integer be $ a = -50 $. The $ k $ consecutive integers are:\n\n$$\n-50, -49, -48, \\dots, (-50 + k - 1)\n$$\n\nThis is an arithmetic sequence with:\n- First term $ a = -50 $\n- Last term $ l = -50 + k - 1 = k - 51 $\n- Number of terms $ k $\n\nThe sum of an arithmetic sequence is:\n\n$$\nS = \\frac{k}{2}(a + l)\n$$\n\nSubstitute the known values:\n\n$$\n51 = \\frac{k}{2}(-50 + (k - 51)) = \\frac{k}{2}(k - 101)\n$$\n\nMultiply both sides by 2:\n\n$$\n102 = k(k - 101)\n$$\n\n$$\nk^2 - 101k - 102 = 0\n$$\n\nSolve the quadratic equation:\n\n$$\nk = \\frac{101 \\pm \\sqrt{101^2 + 4 \\cdot 102}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm \\sqrt{10201 + 408}}{2} = \\frac{101 \\pm \\sqrt{10609}}{2}\n$$\n\n$$\n\\sqrt{10609} = 103\n$$\n\n$$\nk = \\frac{101 + 103}{2} = \\frac{204}{2} = 102\n$$\n\n$$\nk = \\frac{101 - 103}{2} = \\frac{-2}{2} = -1 \\quad \\text{(discard, since $ k > 0 $)}\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{102}\n$$\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 785,
+          "completion_tokens": 473
+        }
+      },
+      {
+        "content": "We are given that the sum of $ k $ consecutive integers is 51, and the least integer is -50. Let the sequence be:\n\n$$\n-50, -49, -48, \\dots, (-50 + k - 1)\n$$\n\nThis is an arithmetic sequence with:\n- First term $ a = -50 $\n- Common difference $ d = 1 $\n- Number of terms $ k $\n\nThe sum of an arithmetic sequence is given by:\n\n$$\nS = \\frac{k}{2} \\left[2a + (k - 1)d\\right]\n$$\n\nSubstitute the known values:\n\n$$\n51 = \\frac{k}{2} \\left[2(-50) + (k - 1)(1)\\right]\n$$\n\n$$\n51 = \\frac{k}{2} \\left[-100 + k - 1\\right]\n$$\n\n$$\n51 = \\frac{k}{2} (k - 101)\n$$\n\nMultiply both sides by 2:\n\n$$\n102 = k(k - 101)\n$$\n\n$$\nk^2 - 101k - 102 = 0\n$$\n\nSolve the quadratic equation:\n\n$$\nk = \\frac{101 \\pm \\sqrt{101^2 + 4 \\cdot 102}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm \\sqrt{10201 + 408}}{2}\n$$\n\n$$\nk = \\frac{101 \\pm \\sqrt{10609}}{2}\n$$\n\n$$\n\\sqrt{10609} = 103\n$$\n\n$$\nk = \\frac{101 + 103}{2} = \\frac{204}{2} = 102\n$$\n\n$$\nk = \\frac{101 - 103}{2} = \\frac{-2}{2} = -1 \\quad \\text{(discard, since $ k > 0 $)}\n$$\n\nThus, $ k = 102 $\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 785,
+          "completion_tokens": 475
+        }
+      },
+      {
+        "content": "The sum of $ k $ consecutive integers starting from -50 is given as 51. Using the formula for the sum of an arithmetic sequence:\n\n$$\nS = \\frac{k}{2} \\times [2a + (k - 1)d]\n$$\n\nHere:\n- $ a = -50 $ (first term)\n- $ d = 1 $ (common difference)\n- $ S = 51 $\n\nSubstitute into the formula:\n\n$$\n51 = \\frac{k}{2} \\times [2(-50) + (k - 1)(1)]\n$$\n$$\n51 = \\frac{k}{2} \\times [-100 + k - 1]\n$$\n$$\n51 = \\frac{k}{2} \\times (k - 101)\n$$\n$$\n102 = k(k - 101)\n$$\n$$\nk^2 - 101k - 102 = 0\n$$\n\nSolve the quadratic:\n\n$$\nk = \\frac{101 \\pm \\sqrt{101^2 + 4 \\cdot 102}}{2}\n$$\n$$\nk = \\frac{101 \\pm \\sqrt{10201 + 408}}{2}\n$$\n$$\nk = \\frac{101 \\pm \\sqrt{10609}}{2}\n$$\n$$\nk = \\frac{101 \\pm 103}{2}\n$$\n\nSo:\n- $ k = \\frac{101 + 103}{2} = 102 $\n- $ k = \\frac{101 - 103}{2} = -1 $ (discard)\n\nThus, $ k = 102 $ is the only valid solution.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 786,
+          "completion_tokens": 402
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

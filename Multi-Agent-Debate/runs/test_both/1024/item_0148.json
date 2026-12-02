@@ -1,0 +1,61 @@
+{
+  "row": 148,
+  "question": "Calculate the percentage gain of a merchant who purchased 90 kg of oranges for Rs. 450 and sold the whole lot at the rate of Rs. 7.50 per kg.\nA)50 %\nB)60 %\nC)55 %\nD)70 %\nE)58%",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Cost price for 90 kg of oranges = Rs. 450  \nSelling price per kg = Rs. 7.50  \nTotal selling price = 90 × 7.50 = Rs. 675  \n\nProfit = Selling price − Cost price = 675 − 450 = Rs. 225  \n\nPercentage gain = (Profit / Cost price) × 100 = (225 / 450) × 100 = 50%  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 117
+        }
+      },
+      {
+        "content": "To calculate the percentage gain, we need to determine the cost price (CP), selling price (SP), and then use the formula:\n\n$$\n\\text{Percentage Gain} = \\left( \\frac{\\text{SP} - \\text{CP}}{\\text{CP}} \\right) \\times 100\n$$\n\n**Step 1: Calculate the cost price (CP)**  \nThe merchant bought 90 kg of oranges for Rs. 450.  \nSo,  \n$$\n\\text{CP} = \\text{Rs. } 450\n$$\n\n**Step 2: Calculate the selling price (SP)**  \nThe oranges were sold at Rs. 7.50 per kg.  \n$$\n\\text{SP} = 90 \\times 7.50 = \\text{Rs. } 675\n$$\n\n**Step 3: Calculate the gain**  \n$$\n\\text{Gain} = \\text{SP} - \\text{CP} = 675 - 450 = \\text{Rs. } 225\n$$\n\n**Step 4: Calculate the percentage gain**  \n$$\n\\text{Percentage Gain} = \\left( \\frac{225}{450} \\right) \\times 100 = 50\\%\n$$\n\n**Assumptions and Units Check:**  \n- All values are in consistent units (Rs. and kg).  \n- No additional costs or discounts are mentioned.  \n- The entire quantity was sold at the given rate.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 339
+        }
+      },
+      {
+        "content": "To calculate the percentage gain:\n\n**Cost Price (CP)** = Rs. 450  \n**Selling Price (SP)** = 90 kg × Rs. 7.50/kg = Rs. 675  \n**Profit** = SP - CP = 675 - 450 = Rs. 225  \n**Percentage Gain** = (Profit / CP) × 100 = (225 / 450) × 100 = 50%\n\n**Justification:** The merchant made a profit of Rs. 225 on a cost of Rs. 450, resulting in a 50% gain.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 150
+        }
+      }
+    ],
+    [
+      {
+        "content": "The cost price for 90 kg of oranges is Rs. 450, and the selling price is 90 × Rs. 7.50 = Rs. 675. The profit is Rs. 675 - Rs. 450 = Rs. 225. The percentage gain is (225 / 450) × 100 = 50%.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 594,
+          "completion_tokens": 94
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculated the percentage gain by determining the total selling price, subtracting the cost price to find the profit, and then applying the percentage gain formula. The calculations are consistent and accurate.\n\n**Justification:** The cost price is Rs. 450, the selling price is Rs. 675, leading to a profit of Rs. 225. The percentage gain is (225 / 450) × 100 = 50%.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 596,
+          "completion_tokens": 111
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the percentage gain using the formula:\n\n$$\n\\text{Percentage Gain} = \\left( \\frac{\\text{SP} - \\text{CP}}{\\text{CP}} \\right) \\times 100\n$$\n\n- **Cost Price (CP)** = Rs. 450  \n- **Selling Price (SP)** = 90 kg × Rs. 7.50/kg = Rs. 675  \n- **Profit** = SP - CP = 675 - 450 = Rs. 225  \n- **Percentage Gain** = (225 / 450) × 100 = 50%\n\nAll calculations are consistent and assumptions are valid.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 595,
+          "completion_tokens": 169
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

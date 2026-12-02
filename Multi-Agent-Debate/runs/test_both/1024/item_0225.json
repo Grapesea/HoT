@@ -1,0 +1,61 @@
+{
+  "row": 225,
+  "question": "Peter wants to find 10 additional people to form a scavenger hunt team with him. If he has 10 friends who would like to participate, how many choices does he have for forming his team?\nA)0\nB)1\nC)2\nD)3\nE)4",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Peter wants to form a team of 10 people with himself, so he needs **10 additional people**. He has **10 friends** who are willing to participate.\n\nThis means he can choose **all 10 friends** to join him.\n\nThe number of ways to choose 10 people out of 10 is:\n\n$$\n\\binom{10}{10} = 1\n$$\n\nSo, there is **only 1 way** to form the team.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 107
+        }
+      },
+      {
+        "content": "Peter wants to form a team of 10 people, including himself. He already has 10 friends who are willing to participate. That means he has exactly the number of people needed to form the team (10 friends + himself = 11 people, but he only needs 10).\n\nSince he needs to choose **10 people** out of the **10 friends** (and he is already part of the team), there is **only one way** to form the team — by including all 10 friends and himself.\n\n**Justification:** The number of ways to choose 10 people from 10 is $ \\binom{10}{10} = 1 $.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 151
+        }
+      },
+      {
+        "content": "Peter wants to form a team of 10 people, and he already has 10 friends who are willing to participate. Since he needs exactly 10 people and he already has 10 friends, there is only **one** way to form the team — by including all 10 friends.\n\n**Justification:** There is only one combination of 10 people when selecting all 10 available friends.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 90
+        }
+      }
+    ],
+    [
+      {
+        "content": "The question states Peter wants to form a team of **10 people**, **including himself**. He has **10 friends** who are willing to participate.\n\nThis means he needs to select **9 more people** (since he is already part of the team) from his **10 friends**.\n\nThe number of ways to choose **9 people** from **10 friends** is:\n\n$$\n\\binom{10}{9} = 10\n$$\n\nSo, Peter has **10 choices** for forming his team.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 503,
+          "completion_tokens": 116
+        }
+      },
+      {
+        "content": "The question states that Peter wants to form a team of **10 people**, and he **already has 10 friends** who are willing to participate. Since he needs **10 additional people** to form the team (including himself), and he has **exactly 10 friends** available, the only way to form the team is to include **all 10 friends**.\n\nThe number of ways to choose 10 people from 10 is:\n\n$$\n\\binom{10}{10} = 1\n$$\n\nThus, there is **only one way** to form the team.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 504,
+          "completion_tokens": 132
+        }
+      },
+      {
+        "content": "Both peer arguments correctly point out that Peter needs to choose **10 people** from his **10 friends** to form the team (since he is already part of the team). The number of ways to choose all 10 friends is:\n\n$$\n\\binom{10}{10} = 1\n$$\n\nSo, there is **only one way** to form the team.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 504,
+          "completion_tokens": 86
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

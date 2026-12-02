@@ -1,0 +1,61 @@
+{
+  "row": 202,
+  "question": "A father wants to divide Rs. 5100 between his two sons, Mohan and Sohan who are 23 and 24 at present. He divides the amount in such a way that if their shares are invested at compound interest at 4% p.a. they will receive equal amount on attaining the age of 26 years. Find Mohan's share.\nA)2400\nB)2500\nC)2600\nD)2700\nE)None of these",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let's denote:\n\n- Mohan's share = $ M $\n- Sohan's share = $ S $\n\nGiven:\n- Total amount = Rs. 5100 → $ M + S = 5100 $\n- Both shares are invested at 4% compound interest annually.\n- They will receive equal amounts when they turn 26.\n- Mohan is 23 now, so he will invest for 3 years.\n- Sohan is 24 now, so he will invest for 2 years.\n\nLet’s write the compound interest formula:\n\n$$\nA = P(1 + r)^t\n$$\n\nWhere:\n- $ A $ = amount after interest\n- $ P $ = principal\n- $ r $ = annual interest rate (4% = 0.04)\n- $ t $ = time in years\n\nSo, for Mohan:\n$$\nA_M = M(1 + 0.04)^3 = M(1.04)^3\n$$\n\nFor Sohan:\n$$\nA_S = S(1 + 0.04)^2 = S(1.04)^2\n$$\n\nSince the final amounts are equal:\n$$\nM(1.04)^3 = S(1.04)^2\n$$\n\nDivide both sides by $ (1.04)^2 $:\n$$\nM(1.04) = S\n$$\n\nSo:\n$$\nS = 1.04M\n$$\n\nNow substitute into the total amount equation:\n$$\nM + S = 5100 \\\\\nM + 1.04M = 5100 \\\\\n2.04M = 5100 \\\\\nM = \\frac{5100}{2.04} = 2500\n$$\n\n**Mohan's share is Rs. 2500.**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 154,
+          "completion_tokens": 405
+        }
+      },
+      {
+        "content": "To solve this, we need to ensure that both Mohan and Sohan receive amounts such that, when invested at 4% compound interest, they will have equal amounts when they turn 26.\n\n### Step 1: Time Period\n- Mohan is 23 now, so he will have the money for **3 years** until he turns 26.\n- Sohan is 24 now, so he will have the money for **2 years** until he turns 26.\n\n### Step 2: Let Mohan's share be **M**, then Sohan's share is **5100 - M**.\n\n### Step 3: Compound Interest Formula\n$$ A = P(1 + r)^t $$\n\nWhere:\n- $ A $ = amount after interest\n- $ P $ = principal (initial amount)\n- $ r $ = annual interest rate (4% = 0.04)\n- $ t $ = time in years\n\n### Step 4: Set the final amounts equal\n$$ M(1 + 0.04)^3 = (5100 - M)(1 + 0.04)^2 $$\n\n### Step 5: Simplify\n$$ M(1.04)^3 = (5100 - M)(1.04)^2 $$\n\nDivide both sides by $ (1.04)^2 $:\n$$ M(1.04) = 5100 - M $$\n\n$$ 1.04M + M = 5100 $$\n\n$$ 2.04M = 5100 $$\n\n$$ M = \\frac{5100}{2.04} = 2500 $$\n\n### Final Answer:\n**Mohan's share is Rs. 2500.**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 155,
+          "completion_tokens": 390
+        }
+      },
+      {
+        "content": "To solve this, we need to ensure that both Mohan and Sohan receive equal amounts at the age of 26, even though they are investing their shares at different times.\n\n### Given:\n- Total amount = Rs. 5100\n- Mohan is 23 years old now, so he will invest for **3 years** (until he is 26).\n- Sohan is 24 years old now, so he will invest for **2 years** (until he is 26).\n- Rate of interest = 4% per annum (compounded annually).\n- Final amounts for both should be equal.\n\nLet Mohan's share = **M**, and Sohan's share = **S**.\n\nWe know:\n$$\nM + S = 5100 \\tag{1}\n$$\n\nThe amount after 3 years for Mohan:\n$$\nM(1 + 0.04)^3 = M(1.04)^3\n$$\n\nThe amount after 2 years for Sohan:\n$$\nS(1 + 0.04)^2 = S(1.04)^2\n$$\n\nSince the final amounts are equal:\n$$\nM(1.04)^3 = S(1.04)^2 \\tag{2}\n$$\n\nDivide both sides of (2) by $ (1.04)^2 $:\n$$\nM(1.04) = S\n$$\n$$\nS = 1.04M \\tag{3}\n$$\n\nSubstitute (3) into (1):\n$$\nM + 1.04M = 5100\n$$\n$$\n2.04M = 5100\n$$\n$$\nM = \\frac{5100}{2.04} = 2500\n$$\n\n### Final Answer:\n**Mohan's share = Rs. 2500**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 155,
+          "completion_tokens": 417
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have correctly analyzed the problem and arrived at the same solution: **Mohan's share is Rs. 2500**. The logic is sound — the key is to equate the future values of both shares after their respective investment periods, using the compound interest formula, and solving the resulting equation.\n\nThe calculations are consistent and correct.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 907,
+          "completion_tokens": 76
+        }
+      },
+      {
+        "content": "All the peer solutions correctly model the problem and arrive at the same conclusion: Mohan's share is Rs. 2500. The logic is sound — the time difference between Mohan and Sohan's investments (3 years vs. 2 years) is properly accounted for using compound interest, and the equations are solved correctly.\n\n**Justification:** The key is recognizing that Mohan's money is invested for 3 years and Sohan's for 2 years, so their amounts must be adjusted accordingly to yield equal final amounts. The algebra correctly reflects this, and the final calculation is accurate.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 908,
+          "completion_tokens": 126
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up the problem and solve it step-by-step. The key idea is that Mohan's money will be invested for 3 years, while Sohan's will be invested for 2 years. To ensure they have equal amounts at age 26, their shares must be adjusted accordingly using the compound interest formula.\n\nThe correct calculation is:\n\n$$\nM(1.04)^3 = S(1.04)^2\n$$\n\n$$\n\\frac{M}{S} = \\frac{(1.04)^2}{(1.04)^3} = \\frac{1}{1.04}\n$$\n\n$$\nS = 1.04M\n$$\n\n$$\nM + S = 5100 \\Rightarrow M + 1.04M = 5100 \\Rightarrow 2.04M = 5100 \\Rightarrow M = \\frac{5100}{2.04} = 2500\n$$\n\nThus, Mohan's share is **Rs. 2500**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 908,
+          "completion_tokens": 242
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 30,
+  "question": "The original retail price of an appliance was 60 percent more than its wholesale cost. If the appliance was actually sold for 20 percent less than the original retail price, then it was sold for what percent more than its wholesale cost?\nA)20%\nB)28%\nC)36%\nD)40%\nE)42%",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the **wholesale cost** be $ W $.\n\nThe **original retail price** is 60% more than the wholesale cost:\n$$\n\\text{Original retail price} = W + 0.6W = 1.6W\n$$\n\nThe appliance was sold for 20% less than the original retail price:\n$$\n\\text{Selling price} = 1.6W - 0.2(1.6W) = 1.6W \\times 0.8 = 1.28W\n$$\n\nSo, the selling price is $ 1.28W $, which is **28% more** than the wholesale cost.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 115,
+          "completion_tokens": 153
+        }
+      },
+      {
+        "content": "Let the **wholesale cost** be $ W $.\n\nThe **original retail price** is 60% more than the wholesale cost:\n$$\n\\text{Original retail price} = W + 0.6W = 1.6W\n$$\n\nThe appliance was sold for 20% less than the original retail price:\n$$\n\\text{Selling price} = 1.6W - 0.2(1.6W) = 1.6W \\times 0.8 = 1.28W\n$$\n\nSo, the selling price is $ 1.28W $, which is **28% more** than the wholesale cost.\n\n**Check units and assumptions:**  \n- All percentages are based on the wholesale cost.  \n- No additional taxes or discounts are mentioned.  \n- The calculations are consistent with percentage changes.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 190
+        }
+      },
+      {
+        "content": "Let the wholesale cost be $ W $.\n\nThe original retail price is 60% more than the wholesale cost:\n$$\n\\text{Retail Price} = W + 0.6W = 1.6W\n$$\n\nThe appliance was sold for 20% less than the original retail price:\n$$\n\\text{Selling Price} = 1.6W - 0.2(1.6W) = 1.6W \\times 0.8 = 1.28W\n$$\n\nSo, the selling price is $ 1.28W $, which is 28% more than the wholesale cost.\n\n**Justification:** The selling price is 1.28 times the wholesale cost, which is a 28% increase.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 171
+        }
+      }
+    ],
+    [
+      {
+        "content": "All the arguments are consistent and correctly calculate the selling price as 1.28 times the wholesale cost, which represents a 28% increase.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 650,
+          "completion_tokens": 37
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate the selling price as $ 1.28W $, which is 28% more than the wholesale cost $ W $. The logic is sound:  \n- Original retail price = $ 1.6W $  \n- Selling price = $ 1.6W \\times 0.8 = 1.28W $  \n- $ 1.28W $ is 28% more than $ W $, since $ 1.28W - W = 0.28W $, and $ \\frac{0.28W}{W} = 0.28 = 28\\% $.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 651,
+          "completion_tokens": 153
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the selling price as 1.28 times the wholesale cost, which represents a 28% increase over the wholesale cost. The logic is sound, and the final answer is consistent.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 650,
+          "completion_tokens": 47
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 110,
+  "question": "If 75 percent of the employees of a certain company take a winter vacation, 40 percent take a winter and a summer vacation, and 20 percent take neither a winter nor a summer vacation, what Q percent of the employees take a summer vacation but not a winter vacation?\nA)5%\nB)15%\nC)25%\nD)35%\nE)45%",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let’s define the total number of employees as 100 (for simplicity).\n\n- 75% take a **winter vacation** → 75 people  \n- 40% take both **winter and summer vacations** → 40 people  \n- 20% take **neither** → 20 people  \n\nSo, the number of people who take **at least one** vacation is:  \n100 − 20 = 80 people\n\nLet’s denote:\n- $ W $ = number of people who take a **winter vacation** = 75  \n- $ S $ = number of people who take a **summer vacation** = ?  \n- $ W \\cap S $ = number of people who take **both** = 40  \n- $ W \\cup S $ = number of people who take **at least one** = 80\n\nUsing the principle of inclusion-exclusion:\n\n$$\nW \\cup S = W + S - W \\cap S\n$$\n\n$$\n80 = 75 + S - 40\n$$\n\n$$\n80 = 35 + S\n$$\n\n$$\nS = 45\n$$\n\nSo, 45% of employees take a **summer vacation**.\n\nNow, the number of people who take a **summer vacation but not a winter vacation** is:\n\n$$\nS - (W \\cap S) = 45 - 40 = 5\n$$\n\nSo, **5%** of employees take a summer vacation but not a winter vacation.\n\n**Answer: A) 5%**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 341
+        }
+      },
+      {
+        "content": "Let's define the following:\n\n- Total employees = 100% (for simplicity)\n- Let $ W $ be the percentage of employees who take a **winter vacation**.\n- Let $ S $ be the percentage of employees who take a **summer vacation**.\n- Let $ W \\cap S $ be the percentage who take **both** a winter and a summer vacation.\n- Let $ \\text{Neither} $ be the percentage who take **neither** vacation.\n\nFrom the problem:\n\n- $ W = 75\\% $\n- $ W \\cap S = 40\\% $\n- $ \\text{Neither} = 20\\% $\n\nWe are asked to find the percentage of employees who take a **summer vacation but not a winter vacation**, which is:\n\n$$\nS - (W \\cap S)\n$$\n\nWe can find $ S $ using the principle of inclusion-exclusion:\n\n$$\nW + S - (W \\cap S) + \\text{Neither} = 100\\%\n$$\n\nSubstitute the known values:\n\n$$\n75 + S - 40 + 20 = 100\n$$\n\n$$\n55 + S = 100\n$$\n\n$$\nS = 45\\%\n$$\n\nNow, the percentage who take a **summer vacation but not a winter vacation** is:\n\n$$\nS - (W \\cap S) = 45 - 40 = 5\\%\n$$\n\n**Justification:** We used the inclusion-exclusion principle to find the percentage of employees who take a summer vacation, then subtracted those who take both to find those who take only summer.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 125,
+          "completion_tokens": 354
+        }
+      },
+      {
+        "content": "Let's define the total number of employees as 100 (for simplicity).\n\n- 75% take a **winter vacation** → 75 employees  \n- 40% take both **winter and summer vacations** → 40 employees  \n- 20% take **neither** → 20 employees  \n\nFrom this, the number of employees who take **at least one** vacation is:  \n100% - 20% = **80%**\n\nLet’s denote:\n- $ W $ = number of employees who take a **winter vacation** = 75  \n- $ S $ = number of employees who take a **summer vacation** = ?  \n- $ W \\cap S $ = number of employees who take **both** = 40  \n- $ W \\cup S $ = number of employees who take **at least one** = 80  \n\nUsing the formula for union of two sets:  \n$$\nW \\cup S = W + S - W \\cap S\n$$  \n$$\n80 = 75 + S - 40\n$$  \n$$\n80 = 35 + S\n$$  \n$$\nS = 45\n$$\n\nSo, **45%** of employees take a **summer vacation**.\n\nNow, the number of employees who take a **summer vacation but not a winter vacation** is:  \n$$\nS - (W \\cap S) = 45 - 40 = 5\n$$\n\nSo, **5%** of employees take a **summer vacation but not a winter vacation**.\n\n**Answer: A) 5%**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 125,
+          "completion_tokens": 350
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let’s analyze the problem step by step:\n\n- Total employees = 100% (assumed for simplicity).\n- 75% take a **winter vacation** → $ W = 75\\% $\n- 40% take **both** winter and summer vacations → $ W \\cap S = 40\\% $\n- 20% take **neither** → 20%  \n  → Therefore, the percentage of employees who take **at least one** vacation = $ 100\\% - 20\\% = 80\\% $\n\nUsing the inclusion-exclusion principle:\n\n$$\nW + S - (W \\cap S) = 80\\%\n$$\n\nSubstitute known values:\n\n$$\n75 + S - 40 = 80 \\Rightarrow S = 45\\%\n$$\n\nSo, 45% take a **summer vacation**.  \nTo find those who take **only summer vacation**, subtract those who take both:\n\n$$\nS - (W \\cap S) = 45 - 40 = 5\\%\n$$\n\n**Answer: A) 5%**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 656,
+          "completion_tokens": 249
+        }
+      },
+      {
+        "content": "Let’s analyze the problem step by step:\n\n- Total employees = 100% (assumed for simplicity).\n- 75% take a **winter vacation** → $ W = 75\\% $\n- 40% take **both** winter and summer vacations → $ W \\cap S = 40\\% $\n- 20% take **neither** → 20% take neither, so 80% take **at least one** vacation.\n\nUsing the principle of inclusion-exclusion:\n\n$$\nW \\cup S = W + S - (W \\cap S)\n$$\n\nWe know $ W \\cup S = 80\\% $, $ W = 75\\% $, and $ W \\cap S = 40\\% $, so:\n\n$$\n80 = 75 + S - 40 \\Rightarrow S = 45\\%\n$$\n\nNow, the number of employees who take **summer vacation but not winter vacation** is:\n\n$$\nS - (W \\cap S) = 45 - 40 = 5\\%\n$$\n\n**Justification:** We used the inclusion-exclusion principle to find the percentage of employees who take a summer vacation, then subtracted those who take both to find those who take only summer.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 657,
+          "completion_tokens": 280
+        }
+      },
+      {
+        "content": "Let’s analyze the problem again:\n\n- 75% take a **winter vacation**  \n- 40% take **both** winter and summer vacations  \n- 20% take **neither** vacation  \n\nFrom this, the percentage of employees who take **at least one** vacation is:  \n$$\n100\\% - 20\\% = 80\\%\n$$\n\nUsing the inclusion-exclusion principle:  \n$$\nW + S - (W \\cap S) = 80\\%\n$$  \n$$\n75 + S - 40 = 80  \n$$  \n$$\nS = 45\\%\n$$\n\nSo, **45%** take a **summer vacation**.  \nTo find those who take **only summer vacation**, subtract those who take both:  \n$$\n45\\% - 40\\% = 5\\%\n$$\n\n**Answer: A) 5%**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 657,
+          "completion_tokens": 204
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 44,
+  "question": "At Daifu university, 24% of all students are members of both a chess club and a swim team. If 20% of members of the swim team are not members of the chess club, what percentage of all Daifu students are members of the swim team?\nA)20%\nB)30%\nC)40%\nD)50%\nE)60%",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let’s define:\n\n- Let $ S $ be the percentage of students who are members of the **swim team**.\n- Let $ C $ be the percentage of students who are members of the **chess club**.\n- Let $ S \\cap C $ be the percentage of students who are members of **both** the swim team and the chess club.\n\nWe are given:\n\n- $ S \\cap C = 24\\% $\n- $ 20\\% $ of the **swim team members** are **not** in the chess club.\n\nThis means that $ 80\\% $ of the swim team members **are** in the chess club. So:\n\n$$\n0.80 \\times S = S \\cap C = 24\\%\n$$\n\nNow solve for $ S $:\n\n$$\nS = \\frac{24}{0.80} = 30\\%\n$$\n\n**Justification:** Since 80% of the swim team is also in the chess club, and that group is 24%, the total swim team must be 30%.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 235
+        }
+      },
+      {
+        "content": "Let’s define the following:\n\n- Let $ S $ be the set of students who are members of the **swim team**.\n- Let $ C $ be the set of students who are members of the **chess club**.\n- Let $ |S \\cap C| = 24\\% $ (given).\n- Let $ x $ be the percentage of all students who are members of the **swim team** (this is what we are solving for).\n\nWe are told that **20% of members of the swim team are not members of the chess club**. That means:\n\n$$\n\\text{Percentage of } S \\text{ that is not in } C = 20\\% \\Rightarrow \\text{Percentage of } S \\text{ that is in } C = 80\\%\n$$\n\nSo, 80% of the swim team members are also in the chess club. Therefore:\n\n$$\n0.8x = 24\\%\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{24}{0.8} = 30\\%\n$$\n\n**Justification:** We used the given percentage of students in both clubs and the fact that 80% of the swim team is also in the chess club to find the total percentage of students in the swim team.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 283
+        }
+      },
+      {
+        "content": "Let’s define:\n\n- Let $ S $ be the percentage of students who are members of the **swim team**.\n- Let $ C $ be the percentage of students who are members of the **chess club**.\n- We are told that **24%** of all students are members of **both** the chess club and the swim team, i.e., $ C \\cap S = 24\\% $.\n- We are also told that **20% of members of the swim team are not members of the chess club**, i.e., $ S - (C \\cap S) = 0.2S $.\n\nSo:\n\n$$\nS - 24 = 0.2S\n$$\n\nSolve for $ S $:\n\n$$\nS - 0.2S = 24 \\\\\n0.8S = 24 \\\\\nS = \\frac{24}{0.8} = 30\n$$\n\nSo, **30%** of all Daifu students are members of the swim team.\n\n**Answer: B) 30%**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 233
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly solve the problem using different but equivalent approaches. Each uses the key relationship: 24% of students are in both the swim team and chess club, and 20% of the swim team is **not** in the chess club, meaning 80% of the swim team **is** in the chess club. Therefore, 80% of the swim team equals 24%, leading to:\n\n$$\nS = \\frac{24}{0.8} = 30\\%\n$$\n\n**Justification:** The percentage of students in the swim team is calculated by dividing the percentage in both clubs by the portion of the swim team that is also in the chess club.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 721,
+          "completion_tokens": 150
+        }
+      },
+      {
+        "content": "All three arguments correctly apply the given information:\n\n- 24% of all students are in both the swim team and chess club.\n- 20% of the swim team are **not** in the chess club, meaning 80% of the swim team **are** in the chess club.\n- Therefore, 80% of the swim team equals 24% of all students.\n\nThis leads to the equation:  \n$$\n0.8S = 24 \\Rightarrow S = \\frac{24}{0.8} = 30\n$$\n\n**Justification:** The percentage of students in the swim team is calculated by recognizing that 80% of the swim team corresponds to the 24% who are also in the chess club.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 164
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly identify that 24% of students are in both the swim team and chess club, and that 20% of the swim team is **not** in the chess club. This means that **80% of the swim team is in the chess club**. Therefore, 80% of the swim team equals 24%, which allows us to solve for the total percentage of students in the swim team.\n\n$$\n0.8S = 24 \\Rightarrow S = \\frac{24}{0.8} = 30\n$$\n\n**Justification:** The 24% who are in both clubs represent 80% of the swim team, so the total swim team is 30%.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 164
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

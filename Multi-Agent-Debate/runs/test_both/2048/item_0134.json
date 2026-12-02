@@ -1,0 +1,61 @@
+{
+  "row": 134,
+  "question": "An organization decided to raise Rs. 6 lakh by collecting equal contribution from each of its employees. If each of them had contributed Rs. 60 extra, the contribution would have been Rs. 6.24 lakh. How many employees are there in that organization?\nA)300\nB)200\nC)400\nD)100\nE)500",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let the number of employees be $ x $.\n\nOriginal contribution per employee: $ \\frac{600000}{x} $\n\nIf each contributed Rs. 60 more, the total contribution would be:\n\n$$\nx \\left( \\frac{600000}{x} + 60 \\right) = 624000\n$$\n\nSimplify:\n\n$$\n600000 + 60x = 624000\n$$\n\n$$\n60x = 24000\n$$\n\n$$\nx = \\frac{24000}{60} = 400\n$$\n\n**Answer: C) 400**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 126,
+          "completion_tokens": 161
+        }
+      },
+      {
+        "content": "Let the number of employees be $ x $.\n\n- Original contribution per employee: $ \\frac{600000}{x} $\n- New contribution per employee: $ \\frac{600000}{x} + 60 $\n- Total new contribution: $ x \\left( \\frac{600000}{x} + 60 \\right) = 624000 $\n\nSimplify the equation:\n\n$$\nx \\left( \\frac{600000}{x} + 60 \\right) = 624000 \\\\\n600000 + 60x = 624000 \\\\\n60x = 24000 \\\\\nx = 400\n$$\n\n**Justification:** The calculation shows that the number of employees is 400. The assumption is that all employees contributed the same amount, and the total amount raised is directly proportional to the number of employees and their contributions.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 127,
+          "completion_tokens": 221
+        }
+      },
+      {
+        "content": "Let the number of employees be $ x $.\n\nOriginal contribution per employee = $ \\frac{600000}{x} $\n\nIf each contributed Rs. 60 more, the total contribution would be:\n\n$$\nx \\left( \\frac{600000}{x} + 60 \\right) = 624000\n$$\n\nSimplify:\n\n$$\n600000 + 60x = 624000\n$$\n\n$$\n60x = 24000\n$$\n\n$$\nx = \\frac{24000}{60} = 400\n$$\n\n**Justification:** The number of employees is 400.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 127,
+          "completion_tokens": 165
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have correctly set up the equation and solved it step by step. The key steps are:\n\n- Let the number of employees be $ x $.\n- Original contribution per employee: $ \\frac{600000}{x} $.\n- With an additional Rs. 60 per employee, the new total is $ x \\left( \\frac{600000}{x} + 60 \\right) = 624000 $.\n- Simplifying gives $ 600000 + 60x = 624000 $, leading to $ x = 400 $.\n\nThis is logically sound and mathematically correct.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 664,
+          "completion_tokens": 155
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the equation and solve it step by step. The logic is sound: the total amount raised increases by $ 60x $ when each employee contributes Rs. 60 more, and this increase equals Rs. 24,000. Solving for $ x $ gives 400 employees.\n\n**Justification:** The calculation is correct, and the assumptions (equal contributions, no other variables) are valid.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 665,
+          "completion_tokens": 102
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 arrive at the same correct solution using the same logical steps. The key steps involve setting up the equation based on the total amount raised and solving for the number of employees. The calculations are consistent and correct.\n\n**Justification:** The equation is set up properly, and the algebraic manipulation leads to the correct answer of 400 employees.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 665,
+          "completion_tokens": 81
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

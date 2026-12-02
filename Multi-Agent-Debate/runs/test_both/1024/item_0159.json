@@ -1,0 +1,61 @@
+{
+  "row": 159,
+  "question": "Anna is able to buy 5 more articles for $300 after the price of each article decreased by 15%. What is the new selling price of each article?\nA)$8\nB)$10\nC)$13.6\nD)$22.9\nE)$40",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let the original price of each article be $ x $.\n\nAfter a 15% decrease, the new price is:\n$$\nx - 0.15x = 0.85x\n$$\n\nAnna can now buy 5 more articles for $300, so the number of articles she can buy at the original price is:\n$$\n\\frac{300}{x}\n$$\n\nAt the new price, she can buy:\n$$\n\\frac{300}{0.85x}\n$$\n\nAccording to the problem, the difference in the number of articles is 5:\n$$\n\\frac{300}{0.85x} - \\frac{300}{x} = 5\n$$\n\nSimplify the left-hand side:\n$$\n\\frac{300}{0.85x} - \\frac{300}{x} = \\frac{300}{x} \\left( \\frac{1}{0.85} - 1 \\right)\n$$\n\n$$\n= \\frac{300}{x} \\left( \\frac{1 - 0.85}{0.85} \\right) = \\frac{300}{x} \\cdot \\frac{0.15}{0.85}\n$$\n\n$$\n= \\frac{300 \\cdot 0.15}{0.85x} = \\frac{45}{0.85x}\n$$\n\nSet this equal to 5:\n$$\n\\frac{45}{0.85x} = 5\n$$\n\nSolve for $ x $:\n$$\n45 = 5 \\cdot 0.85x = 4.25x\n$$\n\n$$\nx = \\frac{45}{4.25} = 10.588...\n$$\n\nSo the original price is approximately $10.59.\n\nNow, the new price is:\n$$\n0.85x = 0.85 \\cdot 10.59 \\approx 9\n$$\n\nBut let's check the answer choices. Try $ x = 20 $ (original price), then new price is $ 0.85 \\cdot 20 = 17 $, and number of articles at original price is $ 300 / 20 = 15 $, at new price is $ 300 / 17 \\approx 17.65 $, difference is about 2.65 — not 5.\n\nTry $ x = 10 $, new price = $ 8.5 $, articles at original price = 30, at new price = $ 300 / 8.5 \\approx 35.29 $, difference ≈ 5.29 — close to 5.\n\nTry $ x = 13.6 $, new price = $ 0.85 \\cdot 13.6 = 11.56 $, articles at original price = $ 300 / 13.6 \\approx 22 $, at new price = $ 300 / 11.56 \\approx 25.95 $, difference ≈ 3.95 — not 5.\n\nTry $ x = 22.9 $, new price = $ 0.85 \\cdot 22.9 = 19.465 $, articles at original price = $ 300 / 22.9 \\approx 13 $, at new price = $ 300 / 19.465 \\approx 15.42 $, difference ≈ 2.42 — not 5.\n\nTry $ x = 10 $, new price = $ 8.5 $, articles at original price = 30, at new price = $ 300 / 8.5 \\approx 35.29 $, difference ≈ 5.29 — close to 5.\n\nTry $ x = 10 $, new price = $ 8.5 $, and the difference is about 5.29 — very close to 5.\n\nSo the new price is approximately **$8.50**, which is **not** one of the choices. But the closest is **$8**.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 958
+        }
+      },
+      {
+        "content": "Let the original price of each article be $ x $.\n\nAfter a 15% decrease, the new price is:\n$$\nx - 0.15x = 0.85x\n$$\n\nAnna can now buy 5 more articles for $300, so the number of articles she can buy at the original price is:\n$$\n\\frac{300}{x}\n$$\n\nAt the new price, she can buy:\n$$\n\\frac{300}{0.85x}\n$$\n\nAccording to the problem, the difference in the number of articles is 5:\n$$\n\\frac{300}{0.85x} - \\frac{300}{x} = 5\n$$\n\nSimplify the left-hand side:\n$$\n\\frac{300}{0.85x} - \\frac{300}{x} = \\frac{300}{x} \\left( \\frac{1}{0.85} - 1 \\right)\n$$\n\n$$\n= \\frac{300}{x} \\left( \\frac{1 - 0.85}{0.85} \\right) = \\frac{300}{x} \\cdot \\frac{0.15}{0.85}\n$$\n\n$$\n= \\frac{300 \\cdot 0.15}{0.85x} = \\frac{45}{0.85x}\n$$\n\nSet this equal to 5:\n$$\n\\frac{45}{0.85x} = 5\n$$\n\nSolve for $ x $:\n$$\n45 = 5 \\cdot 0.85x = 4.25x\n$$\n\n$$\nx = \\frac{45}{4.25} = 10.588...\n$$\n\nSo the original price is approximately $10.59.\n\nNow, the new price is:\n$$\n0.85x = 0.85 \\cdot 10.59 \\approx 9\n$$\n\nThis is closest to **$10**.\n\n**Check units and assumptions:**\n- Units are consistent (all in dollars).\n- Assumption: The price decrease is applied uniformly to all articles.\n- The number of articles is directly proportional to the amount of money spent.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 515
+        }
+      },
+      {
+        "content": "Let the original price of each article be $ x $.\n\nAfter a 15% decrease, the new price is:\n$$\nx - 0.15x = 0.85x\n$$\n\nAnna can now buy 5 more articles for $300, so the number of articles she can buy at the original price is:\n$$\n\\frac{300}{x}\n$$\n\nAt the new price, she can buy:\n$$\n\\frac{300}{0.85x}\n$$\n\nThe difference in the number of articles is 5:\n$$\n\\frac{300}{0.85x} - \\frac{300}{x} = 5\n$$\n\nSimplify the left-hand side:\n$$\n\\frac{300}{0.85x} - \\frac{300}{x} = \\frac{300 - 300 \\cdot 0.85}{0.85x} = \\frac{300(1 - 0.85)}{0.85x} = \\frac{300 \\cdot 0.15}{0.85x}\n$$\n\nSo:\n$$\n\\frac{45}{0.85x} = 5\n$$\n\nSolve for $ x $:\n$$\n45 = 5 \\cdot 0.85x \\Rightarrow 45 = 4.25x \\Rightarrow x = \\frac{45}{4.25} \\approx 10.588\n$$\n\nNow find the new price:\n$$\n0.85x = 0.85 \\cdot 10.588 \\approx 9\n$$\n\nThe closest option is **B) $10**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 392
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the original price of each article be $ x $.\n\nAfter a 15% decrease, the new price is:\n$$\n0.85x\n$$\n\nLet the number of articles Anna can buy at the original price be $ n $. Then:\n$$\nn = \\frac{300}{x}\n$$\n\nAt the new price, she can buy $ n + 5 $ articles for $300:\n$$\nn + 5 = \\frac{300}{0.85x}\n$$\n\nSubstitute $ n = \\frac{300}{x} $ into the second equation:\n$$\n\\frac{300}{x} + 5 = \\frac{300}{0.85x}\n$$\n\nMultiply through by $ x $ to eliminate denominators:\n$$\n300 + 5x = \\frac{300}{0.85}\n$$\n\nCalculate $ \\frac{300}{0.85} $:\n$$\n\\frac{300}{0.85} \\approx 352.94\n$$\n\nNow solve:\n$$\n300 + 5x = 352.94 \\Rightarrow 5x = 52.94 \\Rightarrow x \\approx 10.59\n$$\n\nNew price:\n$$\n0.85x \\approx 0.85 \\cdot 10.59 \\approx 9\n$$\n\nThe closest option is **B) $10**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 750,
+          "completion_tokens": 334
+        }
+      },
+      {
+        "content": "Let the original price of each article be $ x $.\n\nAfter a 15% decrease, the new price is:\n$$\n0.85x\n$$\n\nLet the number of articles Anna can buy at the original price be $ n $. Then:\n$$\nn = \\frac{300}{x}\n$$\n\nAt the new price, she can buy $ n + 5 $ articles for $300:\n$$\nn + 5 = \\frac{300}{0.85x}\n$$\n\nSubstitute $ n = \\frac{300}{x} $ into the second equation:\n$$\n\\frac{300}{x} + 5 = \\frac{300}{0.85x}\n$$\n\nMultiply through by $ x $ to eliminate denominators:\n$$\n300 + 5x = \\frac{300}{0.85}\n$$\n\nCalculate $ \\frac{300}{0.85} $:\n$$\n\\frac{300}{0.85} \\approx 352.94\n$$\n\nNow solve for $ x $:\n$$\n300 + 5x = 352.94 \\Rightarrow 5x = 52.94 \\Rightarrow x \\approx 10.59\n$$\n\nNow find the new price:\n$$\n0.85x = 0.85 \\cdot 10.59 \\approx 9\n$$\n\nThe closest option is **B) $10**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 751,
+          "completion_tokens": 340
+        }
+      },
+      {
+        "content": "Let the original price of each article be $ x $.\n\nAfter a 15% decrease, the new price is:\n$$\n0.85x\n$$\n\nLet the number of articles Anna can buy at the original price be $ n $. Then:\n$$\nn = \\frac{300}{x}\n$$\n\nAt the new price, she can buy $ n + 5 $ articles:\n$$\nn + 5 = \\frac{300}{0.85x}\n$$\n\nSubstitute $ n = \\frac{300}{x} $ into the second equation:\n$$\n\\frac{300}{x} + 5 = \\frac{300}{0.85x}\n$$\n\nMultiply through by $ x $ to eliminate denominators:\n$$\n300 + 5x = \\frac{300}{0.85}\n$$\n\nCalculate $ \\frac{300}{0.85} $:\n$$\n\\frac{300}{0.85} \\approx 352.94\n$$\n\nNow solve:\n$$\n300 + 5x = 352.94 \\Rightarrow 5x = 52.94 \\Rightarrow x \\approx 10.59\n$$\n\nNew price:\n$$\n0.85x \\approx 0.85 \\times 10.59 \\approx 8.99\n$$\n\nThe closest option is **A) $8**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 750,
+          "completion_tokens": 329
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

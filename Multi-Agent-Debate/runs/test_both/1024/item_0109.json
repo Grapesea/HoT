@@ -1,0 +1,61 @@
+{
+  "row": 109,
+  "question": "Points A, B, C, D lie in this order on the circumference of a circle. Minor arc AC is 160°, and minor arc BD is 150°. If B bisects minor arc AC, then what is the measure of minor arc AD?\nA)80°\nB)130°\nC)140°\nD)160°\nE)220°",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- Points A, B, C, D lie in this order on the circumference of a circle.\n- Minor arc AC = 160°\n- Minor arc BD = 150°\n- B bisects minor arc AC\n\nWe are to find the measure of minor arc AD.\n\n---\n\n### Step 1: Use the fact that B bisects arc AC\n\nSince B bisects arc AC, and arc AC = 160°, then:\n\n- Arc AB = arc BC = 160° / 2 = **80°**\n\n---\n\n### Step 2: Use arc BD = 150°\n\nWe are told arc BD = 150°, and points are in order A, B, C, D.\n\nSo, arc BD = arc BC + arc CD = 150°\n\nWe already found arc BC = 80°, so:\n\n- arc CD = 150° - 80° = **70°**\n\n---\n\n### Step 3: Find arc AD\n\nArc AD = arc AB + arc BC + arc CD\n\nWe have:\n\n- arc AB = 80°\n- arc BC = 80°\n- arc CD = 70°\n\nSo:\n\n- arc AD = 80° + 80° + 70° = **230°**\n\nBut this is the **major arc** AD. We are asked for the **minor arc** AD.\n\nSince the total circumference is 360°, the minor arc AD is the smaller of the two arcs between A and D.\n\nSo:\n\n- minor arc AD = 360° - 230° = **130°**\n\n---\n\n### ✅ Final Answer:\n\n**B) 130°**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 133,
+          "completion_tokens": 387
+        }
+      },
+      {
+        "content": "We are given:\n\n- Points A, B, C, D lie in this order on the circumference of a circle.\n- Minor arc AC = 160°\n- Minor arc BD = 150°\n- B bisects minor arc AC\n\nWe are to find the measure of minor arc AD.\n\n---\n\n### Step 1: Understand the bisection\nSince B bisects minor arc AC, and minor arc AC = 160°, then:\n\n- Arc AB = arc BC = 160° / 2 = **80°**\n\n---\n\n### Step 2: Use the given arc BD = 150°\nWe now know:\n\n- Arc AB = 80°\n- Arc BD = 150°\n\nWe are to find arc AD.\n\nFrom the order of points A → B → C → D on the circle, we can write:\n\n- Arc AD = arc AB + arc BC + arc CD\n\nWe already know:\n\n- arc AB = 80°\n- arc BC = 80° (from bisection)\n- arc BD = 150°\n\nBut arc BD = arc BC + arc CD = 150°\n\nSo:\n\n- arc CD = arc BD − arc BC = 150° − 80° = **70°**\n\nNow compute arc AD:\n\n- arc AD = arc AB + arc BC + arc CD = 80° + 80° + 70° = **230°**\n\nBut this is the **major arc** AD. We are asked for the **minor arc** AD.\n\nSince the total circumference of a circle is 360°, the **minor arc AD** is the smaller of the two arcs between A and D.\n\nSo:\n\n- arc AD (minor) = 360° − arc AD (major) = 360° − 230° = **130°**\n\n---\n\n### Final Answer:\n**B) 130°**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 432
+        }
+      },
+      {
+        "content": "We are given:\n\n- Points A, B, C, D lie in this order on the circumference of a circle.\n- Minor arc **AC** = 160°\n- Minor arc **BD** = 150°\n- Point **B** bisects minor arc **AC**\n\nWe are to find the measure of **minor arc AD**.\n\n---\n\n### Step 1: Use the fact that B bisects arc AC\n\nSince B bisects arc AC, and arc AC = 160°, then:\n\n- Arc AB = arc BC = 160° / 2 = **80°**\n\n---\n\n### Step 2: Use arc BD = 150°\n\nArc BD = 150°, and since points are in order A, B, C, D, arc BD includes arc BC and arc CD.\n\nSo:\n\n- Arc BD = arc BC + arc CD  \n- 150° = 80° + arc CD  \n- Therefore, arc CD = 150° - 80° = **70°**\n\n---\n\n### Step 3: Find arc AD\n\nArc AD includes arc AB + arc BC + arc CD\n\n- arc AB = 80°  \n- arc BC = 80°  \n- arc CD = 70°  \n- So arc AD = 80° + 80° + 70° = **230°**\n\nBut we are asked for the **minor arc AD**.\n\nSince the total circumference of a circle is 360°, the **major arc AD** is 230°, so the **minor arc AD** is:\n\n- 360° - 230° = **130°**\n\n---\n\n### Final Answer:\n\n**B) 130°**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 391
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given:\n\n- Points A, B, C, D lie in this order on the circumference of a circle.\n- Minor arc AC = 160°\n- Minor arc BD = 150°\n- B bisects minor arc AC\n\nWe are to find the measure of **minor arc AD**.\n\n---\n\n### Step 1: Use the bisection\nSince B bisects arc AC, and arc AC = 160°, then:\n\n- arc AB = arc BC = 80°\n\n---\n\n### Step 2: Use arc BD = 150°\nSince points are in order A, B, C, D, arc BD spans from B to D, which includes arc BC and arc CD.\n\nSo:\n\n- arc BD = arc BC + arc CD = 150°\n- arc BC = 80° (from earlier)\n- So arc CD = 150° − 80° = **70°**\n\n---\n\n### Step 3: Find arc AD\nArc AD spans from A to D, which includes arc AB, arc BC, and arc CD:\n\n- arc AD = arc AB + arc BC + arc CD = 80° + 80° + 70° = **230°**\n\nThis is the **major arc AD**.\n\nSince we are asked for the **minor arc AD**, we subtract from 360°:\n\n- minor arc AD = 360° − 230° = **130°**\n\n---\n\n### ✅ Final Answer:\n\n**B) 130°**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 748,
+          "completion_tokens": 344
+        }
+      },
+      {
+        "content": "We are given:\n\n- Points A, B, C, D lie in this order on the circumference of a circle.\n- Minor arc AC = 160°\n- Minor arc BD = 150°\n- B bisects minor arc AC\n\nWe are to find the measure of **minor arc AD**.\n\n---\n\n### Step 1: Use the fact that B bisects arc AC\n\nSince B bisects arc AC, and arc AC = 160°, then:\n\n- arc AB = arc BC = 160° ÷ 2 = **80°**\n\n---\n\n### Step 2: Use arc BD = 150°\n\nArc BD = 150°, and since the points are in order A, B, C, D, arc BD spans from B to D, passing through C.\n\nSo, arc BC = 80°, arc CD = arc BD − arc BC = 150° − 80° = **70°**\n\n---\n\n### Step 3: Find arc AD\n\nArc AD spans from A to D, passing through B and C. So:\n\n- arc AD = arc AB + arc BC + arc CD = 80° + 80° + 70° = **230°**\n\nThis is the **major arc AD**.\n\nSince we are asked for the **minor arc AD**, we subtract from 360°:\n\n- minor arc AD = 360° − 230° = **130°**\n\n---\n\n### Final Answer:\n\n**B) 130°**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 749,
+          "completion_tokens": 344
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly identify that B bisects arc AC, so arc AB = arc BC = 80° (since arc AC = 160°). Then, arc BD = 150°, so arc AD = arc AB + arc BC + arc CD = 80° + 80° + 70° = 230°, which is the **major arc** AD. Therefore, the **minor arc AD** is 360° − 230° = **130°**.\n\n---\n\n### Final Answer:  \n**B) 130°**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 749,
+          "completion_tokens": 141
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

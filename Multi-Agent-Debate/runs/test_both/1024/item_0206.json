@@ -1,0 +1,61 @@
+{
+  "row": 206,
+  "question": "If 10 is subtracted from 2/3 of a number the result is equal to sum of 40 and 1/3 of the number. Find the number\nA)100\nB)160\nC)150\nD)210\nE)220",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let the number be $ x $.\n\nThe problem states:\n\n$$\n\\frac{2}{3}x - 10 = 40 + \\frac{1}{3}x\n$$\n\nSubtract $ \\frac{1}{3}x $ from both sides:\n\n$$\n\\frac{1}{3}x - 10 = 40\n$$\n\nAdd 10 to both sides:\n\n$$\n\\frac{1}{3}x = 50\n$$\n\nMultiply both sides by 3:\n\n$$\nx = 150\n$$\n\n**Answer: C) 150**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 136
+        }
+      },
+      {
+        "content": "Let the number be $ x $.\n\nThe problem states:\n\n> If 10 is subtracted from $ \\frac{2}{3} $ of a number, the result is equal to the sum of 40 and $ \\frac{1}{3} $ of the number.\n\nWe can write this as an equation:\n\n$$\n\\frac{2}{3}x - 10 = 40 + \\frac{1}{3}x\n$$\n\nNow solve for $ x $:\n\n$$\n\\frac{2}{3}x - \\frac{1}{3}x = 40 + 10\n$$\n$$\n\\frac{1}{3}x = 50\n$$\n$$\nx = 50 \\times 3 = 150\n$$\n\n**Check units and assumptions:**  \n- All terms are in consistent units (no unit conversion needed).  \n- The equation is set up correctly based on the problem statement.  \n- The solution is a real number, and the operations are valid.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 109,
+          "completion_tokens": 225
+        }
+      },
+      {
+        "content": "Let the number be $ x $.\n\nThe problem states:\n\n$$\n\\frac{2}{3}x - 10 = 40 + \\frac{1}{3}x\n$$\n\nSubtract $ \\frac{1}{3}x $ from both sides:\n\n$$\n\\frac{1}{3}x - 10 = 40\n$$\n\nAdd 10 to both sides:\n\n$$\n\\frac{1}{3}x = 50\n$$\n\nMultiply both sides by 3:\n\n$$\nx = 150\n$$\n\n**Answer: C) 150**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 109,
+          "completion_tokens": 136
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have correctly set up the equation and solved it step by step. The equation:\n\n$$\n\\frac{2}{3}x - 10 = 40 + \\frac{1}{3}x\n$$\n\nis properly derived from the problem statement. Solving it:\n\n1. Subtract $ \\frac{1}{3}x $ from both sides:  \n   $$\n   \\frac{1}{3}x - 10 = 40\n   $$\n\n2. Add 10 to both sides:  \n   $$\n   \\frac{1}{3}x = 50\n   $$\n\n3. Multiply both sides by 3:  \n   $$\n   x = 150\n   $$\n\nThis matches option **C**.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 600,
+          "completion_tokens": 171
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the equation and solve it step by step. The algebra is accurate:\n\n- Start with:  \n  $$\n  \\frac{2}{3}x - 10 = 40 + \\frac{1}{3}x\n  $$\n\n- Subtract $ \\frac{1}{3}x $ from both sides:  \n  $$\n  \\frac{1}{3}x - 10 = 40\n  $$\n\n- Add 10 to both sides:  \n  $$\n  \\frac{1}{3}x = 50\n  $$\n\n- Multiply both sides by 3:  \n  $$\n  x = 150\n  $$\n\nThis matches option **C**.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 602,
+          "completion_tokens": 170
+        }
+      },
+      {
+        "content": "Both peers correctly set up the equation and solve it step by step. The equation:\n\n$$\n\\frac{2}{3}x - 10 = 40 + \\frac{1}{3}x\n$$\n\nis properly derived from the problem statement. Subtracting $ \\frac{1}{3}x $ from both sides gives:\n\n$$\n\\frac{1}{3}x - 10 = 40\n$$\n\nAdding 10 to both sides:\n\n$$\n\\frac{1}{3}x = 50\n$$\n\nMultiplying both sides by 3:\n\n$$\nx = 150\n$$\n\nThis matches option **C**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 601,
+          "completion_tokens": 148
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 218,
+  "question": "On a test the passing students had an average of 83, while the failing students had an average\nof 55. If the overall class average was 76, what percent of the class passed?\nA)44%\nB)66%\nC)68%\nD)72%\nE)75%",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let $ p $ be the percentage of the class that passed, and $ (100 - p) $ be the percentage that failed.\n\nThe overall class average is a weighted average of the passing and failing averages:\n\n$$\n76 = \\frac{p}{100} \\cdot 83 + \\frac{100 - p}{100} \\cdot 55\n$$\n\nMultiply through by 100 to eliminate the denominator:\n\n$$\n7600 = p \\cdot 83 + (100 - p) \\cdot 55\n$$\n\nSimplify:\n\n$$\n7600 = 83p + 5500 - 55p\n$$\n\n$$\n7600 = 28p + 5500\n$$\n\n$$\n2100 = 28p\n$$\n\n$$\np = \\frac{2100}{28} = 75\n$$\n\nSo, **75%** of the class passed.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 110,
+          "completion_tokens": 226
+        }
+      },
+      {
+        "content": "Let $ x $ be the percentage of the class that passed, and $ (100 - x) $ be the percentage that failed.\n\nThe overall class average is a weighted average of the passing and failing averages:\n\n$$\n76 = \\frac{x}{100} \\cdot 83 + \\frac{(100 - x)}{100} \\cdot 55\n$$\n\nMultiply through by 100 to eliminate the denominator:\n\n$$\n7600 = 83x + 55(100 - x)\n$$\n\nSimplify:\n\n$$\n7600 = 83x + 5500 - 55x\n$$\n\n$$\n7600 = 28x + 5500\n$$\n\n$$\n2100 = 28x\n$$\n\n$$\nx = \\frac{2100}{28} = 75\n$$\n\nSo, **75%** of the class passed.\n\n**Check units and assumptions:**  \n- All averages are in the same unit (points).  \n- The percentages are assumed to be proportional to the number of students.  \n- No rounding or missing data is assumed.  \n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 265
+        }
+      },
+      {
+        "content": "Let $ x $ be the percentage of the class that passed, and $ (100 - x) $ be the percentage that failed.\n\nThe overall class average is given by the weighted average of the two groups:\n\n$$\n\\frac{x}{100} \\cdot 83 + \\frac{(100 - x)}{100} \\cdot 55 = 76\n$$\n\nMultiply through by 100 to eliminate the denominator:\n\n$$\nx \\cdot 83 + (100 - x) \\cdot 55 = 7600\n$$\n\nDistribute:\n\n$$\n83x + 5500 - 55x = 7600\n$$\n\nCombine like terms:\n\n$$\n28x + 5500 = 7600\n$$\n\nSubtract 5500 from both sides:\n\n$$\n28x = 2100\n$$\n\nDivide by 28:\n\n$$\nx = 75\n$$\n\nSo, **75%** of the class passed.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 238
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three approaches correctly set up and solve the weighted average equation, leading to the conclusion that **75%** of the class passed. The logic is sound, and the algebra is consistent.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 787,
+          "completion_tokens": 43
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up and solve the equation using the weighted average formula. They properly eliminate the denominator, simplify the equation, and solve for the percentage of students who passed. The algebra is consistent and the final answer of **75%** is correct.\n\n**Short justification:** The weighted average equation is set up correctly, and solving it leads to 75% of the class passing.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 788,
+          "completion_tokens": 89
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up and solve the weighted average equation. The key steps involve:\n\n- Defining $ x $ as the percentage of students who passed.\n- Using the formula for a weighted average:  \n  $$\n  \\text{Overall average} = \\frac{x}{100} \\cdot \\text{passing average} + \\frac{100 - x}{100} \\cdot \\text{failing average}\n  $$\n- Plugging in the values:  \n  $$\n  76 = \\frac{x}{100} \\cdot 83 + \\frac{100 - x}{100} \\cdot 55\n  $$\n- Solving the equation leads to $ x = 75 $, meaning **75% of the class passed**.\n\nThe logic is sound, and the answer is consistent across both peers.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 788,
+          "completion_tokens": 197
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

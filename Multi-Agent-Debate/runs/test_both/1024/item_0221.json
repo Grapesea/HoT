@@ -1,0 +1,61 @@
+{
+  "row": 221,
+  "question": "If 6 yrs are subtracted from the present age of Ajay and the remainder is divided by 18, then the present age of Rahul is obtained. If Rahul is 2 yrs younger to Denis whose age is 5 yrs, then what is Ajay's present age?\nA)40\nB)60\nC)70\nD)80\nE)90",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n1. If 6 years are subtracted from Ajay's present age and the result is divided by 18, we get Rahul's present age.\n2. Rahul is 2 years younger than Denis.\n3. Denis is 5 years old.\n\nLet's solve step by step.\n\n---\n\n### Step 1: Find Denis's age\n> Denis is 5 years old.\n\n### Step 2: Find Rahul's age\n> Rahul is 2 years younger than Denis.\n\n$$\n\\text{Rahul's age} = 5 - 2 = 3\n$$\n\n### Step 3: Use the formula to find Ajay's age\n\nWe are told:\n\n$$\n\\frac{\\text{Ajay's age} - 6}{18} = \\text{Rahul's age}\n$$\n\nSubstitute Rahul's age:\n\n$$\n\\frac{\\text{Ajay's age} - 6}{18} = 3\n$$\n\nMultiply both sides by 18:\n\n$$\n\\text{Ajay's age} - 6 = 54\n$$\n\nAdd 6 to both sides:\n\n$$\n\\text{Ajay's age} = 60\n$$\n\n---\n\n### Final Answer:\n**B) 60**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 274
+        }
+      },
+      {
+        "content": "Let's break down the problem step by step and check units and assumptions.\n\n---\n\n### Step 1: Determine Denis's age\n- Denis's age is given as **5 years**.\n\n### Step 2: Determine Rahul's age\n- Rahul is **2 years younger** than Denis.\n- So, Rahul's age = 5 - 2 = **3 years**.\n\n### Step 3: Use the relationship between Ajay and Rahul\n- The problem states:  \n  *\"If 6 years are subtracted from the present age of Ajay and the remainder is divided by 18, then the present age of Rahul is obtained.\"*\n\n  This can be written as an equation:\n\n  $$\n  \\frac{\\text{Ajay's age} - 6}{18} = \\text{Rahul's age}\n  $$\n\n  Substituting Rahul's age (3):\n\n  $$\n  \\frac{\\text{Ajay's age} - 6}{18} = 3\n  $$\n\n### Step 4: Solve for Ajay's age\nMultiply both sides by 18:\n\n$$\n\\text{Ajay's age} - 6 = 54\n$$\n\nAdd 6 to both sides:\n\n$$\n\\text{Ajay's age} = 60\n$$\n\n---\n\n### Final Answer:\n**Ajay's present age is 60.**\n\n---\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 302
+        }
+      },
+      {
+        "content": "Let's solve the problem step by step.\n\n### Step 1: Determine Denis's age\nDenis's age is given as **5 years**.\n\n### Step 2: Determine Rahul's age\nRahul is **2 years younger** than Denis.\n\nSo, Rahul's age = 5 - 2 = **3 years**.\n\n### Step 3: Use the relationship between Ajay and Rahul\nThe problem says:\n\n> If 6 years are subtracted from the present age of Ajay and the remainder is divided by 18, then the present age of Rahul is obtained.\n\nLet Ajay's age be **A**.\n\nSo, the equation becomes:\n\n$$\n\\frac{A - 6}{18} = 3\n$$\n\n### Step 4: Solve for A\n\nMultiply both sides by 18:\n\n$$\nA - 6 = 54\n$$\n\nAdd 6 to both sides:\n\n$$\nA = 60\n$$\n\n### Final Answer:\n**Ajay's present age is 60.**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 224
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let's recheck the logic and calculations.\n\n---\n\n### Step 1: Denis's age  \nGiven: Denis is **5 years old**.\n\n### Step 2: Rahul's age  \nRahul is **2 years younger** than Denis:  \n$$\n\\text{Rahul's age} = 5 - 2 = 3 \\text{ years}\n$$\n\n### Step 3: Ajay's age  \nWe are told:  \n$$\n\\frac{\\text{Ajay's age} - 6}{18} = \\text{Rahul's age} = 3\n$$\n\nMultiply both sides by 18:  \n$$\n\\text{Ajay's age} - 6 = 54\n$$\n\nAdd 6 to both sides:  \n$$\n\\text{Ajay's age} = 60\n$$\n\n---\n\n### Final Answer:  \n**Ajay's present age is 60.**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 204
+        }
+      },
+      {
+        "content": "All the steps are logically consistent and mathematically correct. The key relationships are clearly defined:\n\n- Denis is 5 years old.\n- Rahul is 2 years younger than Denis → Rahul is 3 years old.\n- Ajay's age minus 6, divided by 18, equals Rahul's age → $\\frac{A - 6}{18} = 3$.\n- Solving this gives $A = 60$.\n\nAll units are in years, and the assumptions (e.g., ages are whole numbers, relationships are direct) are reasonable and consistent with the problem.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 127
+        }
+      },
+      {
+        "content": "Both peers correctly follow the same logical steps:\n\n1. Denis is 5 years old.\n2. Rahul is 2 years younger than Denis → Rahul = 5 - 2 = 3 years.\n3. The equation given is:  \n   $$\n   \\frac{\\text{Ajay's age} - 6}{18} = \\text{Rahul's age} = 3\n   $$\n4. Solving:  \n   $$\n   \\text{Ajay's age} - 6 = 54 \\Rightarrow \\text{Ajay's age} = 60\n   $$\n\nAll steps are consistent and correct.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 141
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

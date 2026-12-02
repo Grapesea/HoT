@@ -1,0 +1,61 @@
+{
+  "row": 253,
+  "question": "A grocery sells a bag of ice for $1.25, and makes 20% profit. If it sells 500 bags of ice, how much total profit does it make?\nA)125\nB)150\nC)225\nD)250\nE)275",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "To find the total profit, first calculate the profit per bag:\n\n- Selling price per bag = $1.25  \n- Profit margin = 20%  \n- Profit per bag = 20% of $1.25 = 0.20 × 1.25 = $0.25\n\nNow, for 500 bags:\n\n- Total profit = 500 × $0.25 = $125\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 111,
+          "completion_tokens": 101
+        }
+      },
+      {
+        "content": "To find the total profit, we first need to determine the **profit per bag**.\n\n- The selling price per bag is $1.25.\n- The profit margin is 20%, so the profit per bag is:\n\n$$\n\\text{Profit per bag} = 1.25 \\times 0.20 = 0.25\n$$\n\nNow, for 500 bags:\n\n$$\n\\text{Total profit} = 500 \\times 0.25 = 125\n$$\n\n**Units and assumptions check:**\n- The price is in dollars.\n- Profit percentage is based on selling price, which is standard.\n- No other costs are mentioned, so we assume profit is calculated on selling price only.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 112,
+          "completion_tokens": 166
+        }
+      },
+      {
+        "content": "To find the total profit, we first calculate the profit per bag of ice.\n\nThe selling price per bag is $1.25, and the profit is 20%.  \nSo, the profit per bag is:\n\n$$\n1.25 \\times 0.20 = 0.25\n$$\n\nFor 500 bags, the total profit is:\n\n$$\n500 \\times 0.25 = 125\n$$\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 112,
+          "completion_tokens": 105
+        }
+      }
+    ],
+    [
+      {
+        "content": "The profit per bag is calculated as 20% of the selling price:  \n$ 1.25 \\times 0.20 = 0.25 $.  \nFor 500 bags, total profit is:  \n$ 500 \\times 0.25 = 125 $.  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 528,
+          "completion_tokens": 73
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate the profit per bag as 20% of the selling price ($1.25), which is $0.25. Multiplying this by 500 bags gives a total profit of $125. The units are consistent (dollars), and the assumption that profit is based on selling price is standard unless otherwise stated.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 530,
+          "completion_tokens": 84
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the profit per bag as $0.25 (20% of $1.25) and then multiply by 500 bags to get a total profit of $125. The reasoning is consistent and mathematically sound.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 530,
+          "completion_tokens": 59
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

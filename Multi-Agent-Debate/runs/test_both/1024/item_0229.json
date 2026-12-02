@@ -1,0 +1,61 @@
+{
+  "row": 229,
+  "question": "If 6x - y = 24 and y = 3x, what is the value of x?\nA)8\nB)9\nC)10\nD)11\nE)12",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are given two equations:\n\n1. $ 6x - y = 24 $  \n2. $ y = 3x $\n\nSubstitute equation (2) into equation (1):\n\n$$\n6x - 3x = 24\n$$\n\n$$\n3x = 24\n$$\n\n$$\nx = 8\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 87,
+          "completion_tokens": 79
+        }
+      },
+      {
+        "content": "We are given two equations:\n\n1. $ 6x - y = 24 $\n2. $ y = 3x $\n\nSubstitute equation (2) into equation (1):\n\n$$\n6x - (3x) = 24\n$$\n\n$$\n3x = 24\n$$\n\n$$\nx = 8\n$$\n\n**Check units and assumptions:**  \n- All terms are in consistent units (no units are involved in this algebraic problem).  \n- The equations are linear and consistent, so substitution is valid.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 88,
+          "completion_tokens": 120
+        }
+      },
+      {
+        "content": "We are given two equations:\n\n1. $ 6x - y = 24 $\n2. $ y = 3x $\n\nSubstitute equation (2) into equation (1):\n\n$$\n6x - (3x) = 24\n$$\n\n$$\n3x = 24\n$$\n\n$$\nx = 8\n$$\n\n**Justification:** Substituting $ y = 3x $ into the first equation simplifies it to $ 3x = 24 $, which gives $ x = 8 $.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 88,
+          "completion_tokens": 120
+        }
+      }
+    ],
+    [
+      {
+        "content": "The equations are:\n\n1. $ 6x - y = 24 $  \n2. $ y = 3x $\n\nSubstitute equation (2) into equation (1):\n\n$$\n6x - 3x = 24\n$$\n\n$$\n3x = 24\n$$\n\n$$\nx = 8\n$$\n\nThis is a straightforward substitution of one equation into another, leading to a simple linear equation. The solution is consistent and valid.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 452,
+          "completion_tokens": 102
+        }
+      },
+      {
+        "content": "Both peers correctly substituted $ y = 3x $ into the equation $ 6x - y = 24 $, resulting in $ 6x - 3x = 24 $, which simplifies to $ 3x = 24 $, and solving for $ x $ gives $ x = 8 $.\n\n**Justification:** The substitution is valid, and the algebra is correct. The solution satisfies both original equations.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 454,
+          "completion_tokens": 96
+        }
+      },
+      {
+        "content": "Both peers correctly substitute $ y = 3x $ into $ 6x - y = 24 $, resulting in $ 6x - 3x = 24 $, which simplifies to $ 3x = 24 $, and solving gives $ x = 8 $. The reasoning is sound and consistent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 453,
+          "completion_tokens": 74
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

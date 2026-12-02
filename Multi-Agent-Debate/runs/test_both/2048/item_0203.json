@@ -1,0 +1,61 @@
+{
+  "row": 203,
+  "question": "What is 60% of 30% of 1400 grams?\nA)450 gms\nB)100 gms\nC)252 gms\nD)240 gms\nE)None of these",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To find 60% of 30% of 1400 grams:\n\nFirst, calculate 30% of 1400:\n$$\n0.30 \\times 1400 = 420\n$$\n\nThen, calculate 60% of 420:\n$$\n0.60 \\times 420 = 252\n$$\n\nSo, the result is **252 grams**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 97,
+          "completion_tokens": 103
+        }
+      },
+      {
+        "content": "To find 60% of 30% of 1400 grams:\n\n1. First, calculate 30% of 1400 grams:  \n   $ 0.30 \\times 1400 = 420 $ grams.\n\n2. Then, calculate 60% of the result:  \n   $ 0.60 \\times 420 = 252 $ grams.\n\nUnits are consistent (grams), and the operations are valid percentage calculations.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 98,
+          "completion_tokens": 112
+        }
+      },
+      {
+        "content": "To find 60% of 30% of 1400 grams:\n\nFirst, calculate 30% of 1400:\n$$\n0.30 \\times 1400 = 420\n$$\n\nNext, calculate 60% of 420:\n$$\n0.60 \\times 420 = 252\n$$\n\nSo, the result is 252 grams.\n\n**C)252 gms**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 98,
+          "completion_tokens": 111
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculate 30% of 1400 grams, which is 420 grams, and then 60% of 420 grams, which is 252 grams. The calculations are accurate, and the final answer is 252 grams, corresponding to option **C**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 470,
+          "completion_tokens": 73
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate 30% of 1400 grams, which is 420 grams, and then 60% of 420 grams, which is 252 grams. The calculations are accurate, the units are consistent, and the logic is sound.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 71
+        }
+      },
+      {
+        "content": "Both peers correctly calculate 30% of 1400 grams, which is 420 grams, and then 60% of 420 grams, which is 252 grams. The calculations are accurate, and the final answer is 252 grams.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 65
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}
