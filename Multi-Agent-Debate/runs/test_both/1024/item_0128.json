@@ -1,0 +1,61 @@
+{
+  "row": 128,
+  "question": "The difference between the squares of two numbers is 256000 and the sum of the numbers is 1000. The numbers are\nA)600, 400\nB)628, 372\nC)640, 360\nD)None of these\nE)Cannot be determined",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- The **difference of the squares** of two numbers is **256000**.\n- The **sum** of the two numbers is **1000**.\n\nLet the two numbers be $ x $ and $ y $, with $ x > y $.\n\nWe are given:\n\n$$\nx + y = 1000 \\tag{1}\n$$\n$$\nx^2 - y^2 = 256000 \\tag{2}\n$$\n\nRecall the identity:\n\n$$\nx^2 - y^2 = (x + y)(x - y)\n$$\n\nSubstitute equation (1) into the identity:\n\n$$\n(x + y)(x - y) = 256000\n$$\n$$\n1000(x - y) = 256000\n$$\n$$\nx - y = \\frac{256000}{1000} = 256 \\tag{3}\n$$\n\nNow we have the system:\n\n$$\nx + y = 1000 \\tag{1}\n$$\n$$\nx - y = 256 \\tag{3}\n$$\n\nAdd the two equations:\n\n$$\n(x + y) + (x - y) = 1000 + 256\n$$\n$$\n2x = 1256 \\Rightarrow x = 628\n$$\n\nSubstitute $ x = 628 $ into equation (1):\n\n$$\n628 + y = 1000 \\Rightarrow y = 372\n$$\n\nSo the numbers are **628 and 372**.\n\nCheck the options:\n\n- A) 600, 400 → $ 600^2 - 400^2 = 360000 - 160000 = 200000 $ ❌\n- B) 628, 372 → $ 628^2 - 372^2 = 256000 $ ✅\n- C) 640, 360 → $ 640^2 - 360^2 = 409600 - 129600 = 280000 $ ❌\n- D) None of these → ❌\n- E) Cannot be determined → ❌\n\n**Correct answer: B**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 118,
+          "completion_tokens": 549
+        }
+      },
+      {
+        "content": "Let the two numbers be $ x $ and $ y $, with $ x > y $.\n\nWe are given:\n1. $ x^2 - y^2 = 256000 $\n2. $ x + y = 1000 $\n\nWe can use the identity:\n$$\nx^2 - y^2 = (x + y)(x - y)\n$$\n\nSubstitute the known values:\n$$\n(x + y)(x - y) = 256000\n$$\n$$\n1000(x - y) = 256000\n$$\n$$\nx - y = \\frac{256000}{1000} = 256\n$$\n\nNow we have the system:\n- $ x + y = 1000 $\n- $ x - y = 256 $\n\nAdd the two equations:\n$$\n2x = 1256 \\Rightarrow x = 628\n$$\n\nSubstitute $ x = 628 $ into $ x + y = 1000 $:\n$$\n628 + y = 1000 \\Rightarrow y = 372\n$$\n\nSo the numbers are $ 628 $ and $ 372 $, which matches option **B**.\n\n**Check units and assumptions**: All values are in consistent units (no unit conversion needed), and the algebraic approach is valid.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 317
+        }
+      },
+      {
+        "content": "Let the two numbers be $ x $ and $ y $, with $ x > y $.\n\nWe are given:\n1. $ x^2 - y^2 = 256000 $\n2. $ x + y = 1000 $\n\nUsing the identity:\n$$\nx^2 - y^2 = (x + y)(x - y)\n$$\n\nSubstitute the known values:\n$$\n(x + y)(x - y) = 256000\n$$\n$$\n1000(x - y) = 256000\n$$\n$$\nx - y = \\frac{256000}{1000} = 256\n$$\n\nNow we have the system:\n$$\nx + y = 1000 \\\\\nx - y = 256\n$$\n\nAdd the two equations:\n$$\n2x = 1256 \\Rightarrow x = 628\n$$\n\nSubstitute $ x = 628 $ into $ x + y = 1000 $:\n$$\n628 + y = 1000 \\Rightarrow y = 372\n$$\n\nSo the numbers are **628 and 372**.\n\nCheck the options:\n- A) 600, 400 → $ 600^2 - 400^2 = 360000 - 160000 = 200000 $ → Not correct\n- B) 628, 372 → $ 628^2 - 372^2 = 256000 $ → Correct\n- C) 640, 360 → $ 640^2 - 360^2 = 409600 - 129600 = 280000 $ → Not correct\n- D) None of these → Incorrect, since B is correct\n- E) Cannot be determined → Incorrect, since we can determine the numbers\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 466
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given:\n\n- $ x + y = 1000 $\n- $ x^2 - y^2 = 256000 $\n\nUsing the identity $ x^2 - y^2 = (x + y)(x - y) $, we substitute:\n\n$$\n(x + y)(x - y) = 256000\n$$\n$$\n1000(x - y) = 256000\n$$\n$$\nx - y = \\frac{256000}{1000} = 256\n$$\n\nNow we solve the system:\n\n$$\nx + y = 1000 \\tag{1}\n$$\n$$\nx - y = 256 \\tag{2}\n$$\n\nAdd equations (1) and (2):\n\n$$\n2x = 1256 \\Rightarrow x = 628\n$$\n\nSubstitute $ x = 628 $ into equation (1):\n\n$$\n628 + y = 1000 \\Rightarrow y = 372\n$$\n\nCheck: $ 628^2 - 372^2 = 256000 $, which is correct.\n\n**Final Answer: B**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 945,
+          "completion_tokens": 281
+        }
+      },
+      {
+        "content": "Let the two numbers be $ x $ and $ y $, with $ x > y $.\n\nWe are given:\n- $ x + y = 1000 $\n- $ x^2 - y^2 = 256000 $\n\nUsing the identity:\n$$\nx^2 - y^2 = (x + y)(x - y)\n$$\n\nSubstitute the known values:\n$$\n(x + y)(x - y) = 256000\n$$\n$$\n1000(x - y) = 256000\n$$\n$$\nx - y = \\frac{256000}{1000} = 256\n$$\n\nNow we have the system:\n$$\nx + y = 1000 \\tag{1}\n$$\n$$\nx - y = 256 \\tag{2}\n$$\n\nAdd equations (1) and (2):\n$$\n2x = 1256 \\Rightarrow x = 628\n$$\n\nSubstitute $ x = 628 $ into equation (1):\n$$\n628 + y = 1000 \\Rightarrow y = 372\n$$\n\nCheck: $ 628^2 - 372^2 = 256000 $ ✅\n\n**Check units and assumptions**: All values are consistent, and the algebraic approach is valid.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 946,
+          "completion_tokens": 317
+        }
+      },
+      {
+        "content": "Let the two numbers be $ x $ and $ y $, with $ x > y $.\n\nWe are given:\n1. $ x + y = 1000 $\n2. $ x^2 - y^2 = 256000 $\n\nUsing the identity:\n$$\nx^2 - y^2 = (x + y)(x - y)\n$$\n\nSubstitute the known values:\n$$\n(x + y)(x - y) = 256000\n$$\n$$\n1000(x - y) = 256000\n$$\n$$\nx - y = 256\n$$\n\nNow solve the system:\n$$\nx + y = 1000 \\\\\nx - y = 256\n$$\n\nAdd the two equations:\n$$\n2x = 1256 \\Rightarrow x = 628\n$$\n\nSubstitute $ x = 628 $ into $ x + y = 1000 $:\n$$\n628 + y = 1000 \\Rightarrow y = 372\n$$\n\nCheck the difference of squares:\n$$\n628^2 - 372^2 = (628 - 372)(628 + 372) = 256 \\times 1000 = 256000\n$$\n\nThis matches the given condition. Therefore, the correct answer is **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 947,
+          "completion_tokens": 326
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

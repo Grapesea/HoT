@@ -1,0 +1,61 @@
+{
+  "row": 1,
+  "question": "The original price of an item is discounted 22%. A customer buys the item at this discounted price using a $20-off coupon. There is no tax on the item, and this was the only item the customer bought. If the customer paid $1.90 more than half the original price of the item, what was the original price of the item?\nA)$61\nB)$65\nC)$67.40\nD)$70\nE)$78.20",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let the original price of the item be $ x $.\n\n- After a 22% discount, the price becomes:  \n  $ x - 0.22x = 0.78x $\n\n- The customer uses a $20-off coupon, so the final price is:  \n  $ 0.78x - 20 $\n\n- The customer paid $1.90 more than half the original price:  \n  $ \\frac{1}{2}x + 1.90 $\n\nSet up the equation:\n\n$$\n0.78x - 20 = \\frac{1}{2}x + 1.90\n$$\n\nSolve for $ x $:\n\n$$\n0.78x - \\frac{1}{2}x = 1.90 + 20\n$$\n$$\n0.78x - 0.5x = 21.90\n$$\n$$\n0.28x = 21.90\n$$\n$$\nx = \\frac{21.90}{0.28} = 78.20\n$$\n\n**Answer: E) $78.20**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 146,
+          "completion_tokens": 263
+        }
+      },
+      {
+        "content": "Let the original price of the item be $ x $.\n\n### Step 1: Apply the 22% discount\nAfter a 22% discount, the price becomes:\n$$\nx - 0.22x = 0.78x\n$$\n\n### Step 2: Apply the $20-off coupon\nThe customer then uses a $20-off coupon:\n$$\n0.78x - 20\n$$\n\n### Step 3: Set up the equation\nThe customer paid $1.90 more than half the original price:\n$$\n0.78x - 20 = 0.5x + 1.90\n$$\n\n### Step 4: Solve the equation\n$$\n0.78x - 0.5x = 1.90 + 20\n$$\n$$\n0.28x = 21.90\n$$\n$$\nx = \\frac{21.90}{0.28} = 78.20\n$$\n\n### Final Answer:\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 147,
+          "completion_tokens": 236
+        }
+      },
+      {
+        "content": "Let the original price of the item be $ x $.\n\n1. **After a 22% discount**, the price becomes:  \n   $ x - 0.22x = 0.78x $\n\n2. The customer uses a **$20-off coupon**, so the final price is:  \n   $ 0.78x - 20 $\n\n3. The customer paid **$1.90 more than half the original price**, so:  \n   $ 0.78x - 20 = 0.5x + 1.90 $\n\nNow solve the equation:\n\n$$\n0.78x - 20 = 0.5x + 1.90\n$$\n\nSubtract $ 0.5x $ from both sides:\n\n$$\n0.28x - 20 = 1.90\n$$\n\nAdd 20 to both sides:\n\n$$\n0.28x = 21.90\n$$\n\nDivide both sides by 0.28:\n\n$$\nx = \\frac{21.90}{0.28} = 78.21\n$$\n\nSo the original price is approximately **$78.20**.\n\n**Answer: E)** $78.20\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 147,
+          "completion_tokens": 284
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly set up the equation and solved it step by step. The key steps are:\n\n- Original price: $ x $\n- After 22% discount: $ 0.78x $\n- After $20-off coupon: $ 0.78x - 20 $\n- This equals $ 0.5x + 1.90 $\n- Solving: $ 0.78x - 20 = 0.5x + 1.90 $\n- Simplify: $ 0.28x = 21.90 $\n- Solve: $ x = \\frac{21.90}{0.28} = 78.20 $\n\nAll steps are logically consistent and mathematically correct.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 933,
+          "completion_tokens": 169
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the equation and solve it step by step. The key steps are:\n\n- Discounted price: $ 0.78x $\n- Coupon applied: $ 0.78x - 20 $\n- Final price equals half the original price plus $1.90: $ 0.5x + 1.90 $\n- Equation: $ 0.78x - 20 = 0.5x + 1.90 $\n- Solving gives: $ x = 78.20 $\n\nThe calculation is consistent and accurate.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 935,
+          "completion_tokens": 135
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up and solve the equation step by step. They both arrive at the same result: $ x = 78.20 $, which matches option **E**.\n\n**Justification:** The equation is set up properly, the algebra is correct, and the final value of $ x $ is consistent with the given conditions.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 934,
+          "completion_tokens": 80
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

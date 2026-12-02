@@ -1,0 +1,61 @@
+{
+  "row": 91,
+  "question": "The telephone bill of a certain establishment is party fixed and partly varies as the number of calls consumed. When in a certain month 540 calls made the bill is Rs.1800. In another month 620 calls are consumed then the bill becomes Rs.2040. In another month 500 units are consumed due to more\nholidays. The bill for that month would be :\nA)Rs.1560\nB)Rs.1680\nC)Rs.1840\nD)Rs.1950\nE)Rs.1690",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the fixed part of the bill be **F** and the variable part be **k** per call.\n\nFrom the given data:\n\n- When 540 calls are made, the bill is Rs.1800:  \n  $ F + 540k = 1800 $  ——(1)\n\n- When 620 calls are made, the bill is Rs.2040:  \n  $ F + 620k = 2040 $  ——(2)\n\nSubtract (1) from (2):\n\n$$\n(F + 620k) - (F + 540k) = 2040 - 1800 \\\\\n80k = 240 \\\\\nk = 3\n$$\n\nSubstitute $ k = 3 $ into (1):\n\n$$\nF + 540 \\times 3 = 1800 \\\\\nF + 1620 = 1800 \\\\\nF = 180\n$$\n\nNow, for 500 calls:\n\n$$\n\\text{Bill} = F + 500k = 180 + 500 \\times 3 = 180 + 1500 = 1680\n$$\n\n**Answer: Rs.1680**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 172,
+          "completion_tokens": 297
+        }
+      },
+      {
+        "content": "Let the fixed part of the bill be **F** and the variable part be **k** per call.\n\nFrom the given data:\n\n1. When 540 calls are made, the bill is Rs.1800:  \n   $ F + 540k = 1800 $  ——(1)\n\n2. When 620 calls are made, the bill is Rs.2040:  \n   $ F + 620k = 2040 $  ——(2)\n\nSubtracting (1) from (2):\n\n$ (F + 620k) - (F + 540k) = 2040 - 1800 $  \n$ 80k = 240 $  \n$ k = 3 $\n\nSubstitute $ k = 3 $ into (1):\n\n$ F + 540 \\times 3 = 1800 $  \n$ F + 1620 = 1800 $  \n$ F = 180 $\n\nSo, the fixed part is Rs.180 and the variable rate is Rs.3 per call.\n\nNow, for 500 calls:\n\n$ \\text{Bill} = F + 500k = 180 + 500 \\times 3 = 180 + 1500 = 1680 $\n\n**Justification:** The bill is calculated using a fixed component and a variable component based on the number of calls. The values of the fixed and variable components were determined using the given data, and the final bill for 500 calls is computed accordingly.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 173,
+          "completion_tokens": 365
+        }
+      },
+      {
+        "content": "Let the fixed part of the bill be **F** and the variable part be **k** per call.\n\nFrom the given data:\n\n1. When 540 calls are made, the bill is Rs.1800:  \n   $ F + 540k = 1800 $  ——(1)\n\n2. When 620 calls are made, the bill is Rs.2040:  \n   $ F + 620k = 2040 $  ——(2)\n\nSubtracting equation (1) from equation (2):\n\n$ (F + 620k) - (F + 540k) = 2040 - 1800 $  \n$ 80k = 240 $  \n$ k = 3 $\n\nSubstitute $ k = 3 $ into equation (1):\n\n$ F + 540 \\times 3 = 1800 $  \n$ F + 1620 = 1800 $  \n$ F = 180 $\n\nNow, for 500 calls:\n\n$ \\text{Bill} = F + 500k = 180 + 500 \\times 3 = 180 + 1500 = 1680 $\n\n**Justification:** The fixed cost is Rs.180 and the variable cost is Rs.3 per call. For 500 calls, the total bill is Rs.1680.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 173,
+          "completion_tokens": 336
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem involves a linear relationship between the number of calls and the total bill, with a fixed component and a variable component. Using the two given data points (540 calls = Rs.1800 and 620 calls = Rs.2040), we can set up two equations to solve for the fixed cost (F) and the variable rate (k). Subtracting the equations gives the variable rate:  \n$ 620k - 540k = 2040 - 1800 \\Rightarrow 80k = 240 \\Rightarrow k = 3 $.  \nSubstituting back, $ F = 1800 - 540 \\times 3 = 180 $.  \nFor 500 calls:  \n$ \\text{Bill} = 180 + 500 \\times 3 = 1680 $.  \n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 919,
+          "completion_tokens": 201
+        }
+      },
+      {
+        "content": "The problem involves a linear relationship between the number of calls and the total bill, with a fixed component and a variable component. Using the two given data points (540 calls = Rs.1800 and 620 calls = Rs.2040), we can calculate the variable rate per call and the fixed cost.\n\n- Subtracting the two equations gives:  \n  $ (F + 620k) - (F + 540k) = 2040 - 1800 $  \n  $ 80k = 240 $  \n  $ k = 3 $ (variable cost per call)\n\n- Substituting $ k = 3 $ into the first equation:  \n  $ F + 540 \\times 3 = 1800 $  \n  $ F + 1620 = 1800 $  \n  $ F = 180 $ (fixed cost)\n\n- For 500 calls:  \n  $ \\text{Bill} = F + 500k = 180 + 500 \\times 3 = 180 + 1500 = 1680 $\n\n**Justification:** The fixed cost is Rs.180 and the variable cost is Rs.3 per call. For 500 calls, the total bill is Rs.1680.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 920,
+          "completion_tokens": 308
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly identify the fixed cost **F** and variable cost **k** per call. They use the two given data points to form two equations and solve for **F** and **k**. \n\nFrom the equations:\n\n- $ F + 540k = 1800 $  \n- $ F + 620k = 2040 $\n\nSubtracting the first from the second gives:\n\n- $ 80k = 240 $ → $ k = 3 $\n\nSubstituting back:\n\n- $ F + 540 \\times 3 = 1800 $ → $ F = 180 $\n\nFor 500 calls:\n\n- $ \\text{Bill} = 180 + 500 \\times 3 = 180 + 1500 = 1680 $\n\nThis matches **Option B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 920,
+          "completion_tokens": 204
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 65,
+  "question": "A rectangular piece of 150 sq m has a length which is 1m more than the 4 times the breadth. What is the perimeter of the piece?\nA)60 m\nB)61 m\nC)62 m\nD)63 m\nE)64 m",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let the breadth be $ x $ meters.  \nThen the length is $ 4x + 1 $ meters.  \n\nThe area is given as 150 sq m:  \n$$\nx(4x + 1) = 150\n$$  \n$$\n4x^2 + x - 150 = 0\n$$  \n\nSolve the quadratic equation:  \n$$\nx = \\frac{-1 \\pm \\sqrt{1^2 - 4(4)(-150)}}{2(4)} = \\frac{-1 \\pm \\sqrt{1 + 2400}}{8} = \\frac{-1 \\pm \\sqrt{2401}}{8}\n$$  \n$$\nx = \\frac{-1 \\pm 49}{8}\n$$  \n\nTake the positive root:  \n$$\nx = \\frac{48}{8} = 6\n$$  \n\nSo, breadth = 6 m, length = $ 4(6) + 1 = 25 $ m.  \n\nPerimeter = $ 2(\\text{length} + \\text{breadth}) = 2(25 + 6) = 2(31) = 62 $ m.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 271
+        }
+      },
+      {
+        "content": "Let the breadth of the rectangle be $ x $ meters.  \nThen the length is $ 4x + 1 $ meters.  \n\nThe area of the rectangle is given as 150 square meters:  \n$$\n\\text{Area} = \\text{length} \\times \\text{breadth} = (4x + 1)x = 150\n$$  \n$$\n4x^2 + x - 150 = 0\n$$\n\nSolve the quadratic equation:  \n$$\nx = \\frac{-1 \\pm \\sqrt{1^2 - 4(4)(-150)}}{2(4)} = \\frac{-1 \\pm \\sqrt{1 + 2400}}{8} = \\frac{-1 \\pm \\sqrt{2401}}{8}\n$$  \n$$\n\\sqrt{2401} = 49 \\Rightarrow x = \\frac{-1 + 49}{8} = \\frac{48}{8} = 6\n$$\n\nSo, the breadth is 6 m, and the length is $ 4(6) + 1 = 25 $ m.  \n\nPerimeter = $ 2(\\text{length} + \\text{breadth}) = 2(25 + 6) = 2(31) = 62 $ m.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 301
+        }
+      },
+      {
+        "content": "Let the breadth be $ x $ meters.  \nThen the length is $ 4x + 1 $ meters.  \n\nThe area is given as 150 sq m:  \n$$\nx(4x + 1) = 150\n$$  \n$$\n4x^2 + x - 150 = 0\n$$  \n\nSolve the quadratic equation:  \n$$\nx = \\frac{-1 \\pm \\sqrt{1^2 - 4(4)(-150)}}{2(4)} = \\frac{-1 \\pm \\sqrt{1 + 2400}}{8} = \\frac{-1 \\pm \\sqrt{2401}}{8}\n$$  \n$$\nx = \\frac{-1 \\pm 49}{8}\n$$  \n\nTake the positive root:  \n$$\nx = \\frac{48}{8} = 6\n$$  \n\nSo, breadth = 6 m, length = $ 4(6) + 1 = 25 $ m.  \n\nPerimeter = $ 2(\\text{length} + \\text{breadth}) = 2(25 + 6) = 2(31) = 62 $ m.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 271
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly set up the equation for the area of the rectangle and solved the quadratic equation to find the breadth and length. They then calculated the perimeter correctly as 62 meters.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 945,
+          "completion_tokens": 43
+        }
+      },
+      {
+        "content": "All three peers correctly set up the equation using the given relationship between length and breadth, and they correctly solved the quadratic equation to find the breadth and length. The calculations for the perimeter are also accurate.  \n\nThe breadth is 6 m, the length is 25 m, and the perimeter is $ 2(6 + 25) = 62 $ m.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 946,
+          "completion_tokens": 82
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up the equation using the given relationship between length and breadth, solve the quadratic equation, and compute the perimeter. The calculations are consistent and lead to the correct answer of 62 meters.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 946,
+          "completion_tokens": 52
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

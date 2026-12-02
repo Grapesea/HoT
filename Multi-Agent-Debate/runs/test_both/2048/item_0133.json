@@ -1,0 +1,61 @@
+{
+  "row": 133,
+  "question": "The bus fare of one adult is Rs. 140 from Ranchi to Patna and bus fare of a child is half the fare of one adult between the same places. What is the total bus fare of 4 adults and 3 children between same places?\nA)Rs. 666\nB)Rs. 670\nC)Rs. 700\nD)Rs. 570\nE)Rs. 770",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "The bus fare for one adult is Rs. 140.  \nThe bus fare for one child is half of that, so Rs. 70.\n\nTotal fare for 4 adults:  \n4 × 140 = Rs. 560  \n\nTotal fare for 3 children:  \n3 × 70 = Rs. 210  \n\nTotal bus fare:  \n560 + 210 = Rs. 770  \n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 101
+        }
+      },
+      {
+        "content": "To solve the problem, we first calculate the bus fare for children, which is half the fare of an adult.\n\n- Adult fare = Rs. 140  \n- Child fare = Rs. 140 / 2 = Rs. 70\n\nNow, calculate the total fare for 4 adults and 3 children:\n\n- Total adult fare = 4 × 140 = Rs. 560  \n- Total child fare = 3 × 70 = Rs. 210  \n- Total bus fare = 560 + 210 = Rs. 770\n\n**Check units and assumptions:**  \n- All fares are in the same currency (Rs.).  \n- The fare for children is consistently half of the adult fare.  \n- The number of adults and children is given clearly.  \n- The question is about the same route (Ranchi to Patna), so no additional assumptions are needed.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 141,
+          "completion_tokens": 204
+        }
+      },
+      {
+        "content": "To find the total bus fare for 4 adults and 3 children:\n\n- Fare for 1 adult = Rs. 140  \n- Fare for 1 child = 140 / 2 = Rs. 70  \n\nTotal fare for 4 adults = 4 × 140 = Rs. 560  \nTotal fare for 3 children = 3 × 70 = Rs. 210  \n\nTotal bus fare = 560 + 210 = Rs. 770  \n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 141,
+          "completion_tokens": 118
+        }
+      }
+    ],
+    [
+      {
+        "content": "All peers correctly calculate the bus fares and arrive at the same total of Rs. 770. The logic is sound: adult fare is Rs. 140, child fare is half that (Rs. 70), and the total is calculated by multiplying the number of adults and children by their respective fares.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 563,
+          "completion_tokens": 70
+        }
+      },
+      {
+        "content": "The calculations are consistent and correct.  \n- Adult fare = Rs. 140  \n- Child fare = Rs. 70  \n- Total for 4 adults = 4 × 140 = Rs. 560  \n- Total for 3 children = 3 × 70 = Rs. 210  \n- Total bus fare = 560 + 210 = Rs. 770  \n\nAll units are in rupees, and the assumptions are valid.  \n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 565,
+          "completion_tokens": 112
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the fares and arrive at the same total of Rs. 770. The logic is sound: adult fare is Rs. 140, child fare is half that (Rs. 70), and multiplying by the respective numbers gives the total.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 564,
+          "completion_tokens": 61
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

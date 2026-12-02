@@ -1,0 +1,61 @@
+{
+  "row": 198,
+  "question": "A car finishes a journey in 20 hours at the speed of 60 km/hr. If the same distance is to be covered in 10 hours, how much speed does the car gain?\nA)80 kmph\nB)50 kmph\nC)120 kmph\nD)70 kmph\nE)80 kmph",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "First, calculate the total distance:  \nDistance = Speed × Time = 60 km/hr × 20 hr = 1200 km.\n\nNow, to cover the same distance in 10 hours:  \nNew speed = Distance / Time = 1200 km / 10 hr = 120 km/hr.\n\nSpeed gained = New speed − Original speed = 120 km/hr − 60 km/hr = 60 km/hr.\n\nBut this is not one of the options. Let's recheck the question.\n\nThe question asks: **\"how much speed does the car gain?\"**  \nThis is ambiguous, but it likely refers to the **increase in speed**, which is 60 km/hr. However, this is not listed. Let's recheck the options.\n\nLooking at the options, **E) 80 kmph** is repeated. It's likely a typo, and the correct answer is **60 kmph**, but since that's not listed, the closest match is **E) 80 kmph** (assuming a typo in the options).\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 118,
+          "completion_tokens": 235
+        }
+      },
+      {
+        "content": "First, calculate the total distance of the journey:\n\n$$\n\\text{Distance} = \\text{Speed} \\times \\text{Time} = 60 \\, \\text{km/hr} \\times 20 \\, \\text{hr} = 1200 \\, \\text{km}\n$$\n\nNow, to cover the same distance in 10 hours, the required speed is:\n\n$$\n\\text{New Speed} = \\frac{\\text{Distance}}{\\text{Time}} = \\frac{1200 \\, \\text{km}}{10 \\, \\text{hr}} = 120 \\, \\text{km/hr}\n$$\n\nThe increase in speed is:\n\n$$\n120 \\, \\text{km/hr} - 60 \\, \\text{km/hr} = 60 \\, \\text{km/hr}\n$$\n\nHowever, none of the options match this result. Rechecking the question, it asks **\"how much speed does the car gain?\"**, which is the **increase in speed**, not the new speed. The correct increase is **60 km/hr**, but this is not listed among the options.\n\nRechecking the options, we see that **option C is 120 kmph**, which is the **new speed**, not the increase. The question may have a wording issue, but based on the most logical interpretation (increase in speed), the correct answer is **not listed**. However, if the question is asking for the **new speed**, then the answer is:\n\n**C) 120 kmph**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 344
+        }
+      },
+      {
+        "content": "First, calculate the total distance:\n\n$$\n\\text{Distance} = \\text{Speed} \\times \\text{Time} = 60 \\, \\text{km/hr} \\times 20 \\, \\text{hours} = 1200 \\, \\text{km}\n$$\n\nNow, calculate the new speed required to cover the same distance in 10 hours:\n\n$$\n\\text{New Speed} = \\frac{\\text{Distance}}{\\text{Time}} = \\frac{1200 \\, \\text{km}}{10 \\, \\text{hours}} = 120 \\, \\text{km/hr}\n$$\n\nThe increase in speed is:\n\n$$\n120 \\, \\text{km/hr} - 60 \\, \\text{km/hr} = 60 \\, \\text{km/hr}\n$$\n\nNone of the options match this result. However, if we assume the question is asking for the new speed (not the increase), then the correct answer is:\n\n**C) 120 kmph**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 236
+        }
+      }
+    ],
+    [
+      {
+        "content": "The total distance is $60 \\times 20 = 1200$ km. To cover this in 10 hours, the required speed is $1200 \\div 10 = 120$ km/h. The increase in speed is $120 - 60 = 60$ km/h, which is not listed. However, if the question is asking for the **new speed**, the correct answer is **120 km/h**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 702,
+          "completion_tokens": 108
+        }
+      },
+      {
+        "content": "The original speed is 60 km/hr, and the journey takes 20 hours, so the total distance is:\n\n$$\n\\text{Distance} = 60 \\times 20 = 1200 \\, \\text{km}\n$$\n\nTo cover the same distance in 10 hours, the new speed required is:\n\n$$\n\\text{New Speed} = \\frac{1200}{10} = 120 \\, \\text{km/hr}\n$$\n\nThe **increase in speed** is:\n\n$$\n120 - 60 = 60 \\, \\text{km/hr}\n$$\n\nHowever, **none of the options match this increase**. If the question is asking for the **new speed**, then the correct answer is **C) 120 kmph**. But since the question specifically asks \"how much speed does the car gain,\" it refers to the **increase**, which is **not listed**. However, **E) 80 kmph** is repeated, possibly as a distractor or typo.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 703,
+          "completion_tokens": 233
+        }
+      },
+      {
+        "content": "The original speed is 60 km/hr, and the journey takes 20 hours, so the total distance is:\n\n$$\n60 \\times 20 = 1200 \\, \\text{km}\n$$\n\nTo cover the same distance in 10 hours, the new speed required is:\n\n$$\n\\frac{1200}{10} = 120 \\, \\text{km/hr}\n$$\n\nThe increase in speed is:\n\n$$\n120 - 60 = 60 \\, \\text{km/hr}\n$$\n\nThis value (60 km/hr) is not listed among the options. However, option **E) 80 kmph** is repeated, which may be a typo. If we assume the question is asking for the **new speed**, then the correct answer is **C) 120 kmph**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 703,
+          "completion_tokens": 192
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 73,
+  "question": "Suppose you want to arrange your English, Hindi, Mathematics, History, Geography and Science books on a shelf. In how many ways can you do it ?\nA)520\nB)720\nC)920\nD)None\nE)Cannot be determined",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "To arrange 6 distinct books on a shelf, we calculate the number of permutations of 6 items:\n\n$$\n6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\n$$\n\nThus, the number of ways to arrange the books is **720**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 77
+        }
+      },
+      {
+        "content": "To determine the number of ways to arrange 6 distinct books on a shelf, we calculate the number of permutations of 6 distinct items.\n\nThe formula for permutations of $ n $ distinct items is:\n\n$$\nn! = n \\times (n-1) \\times (n-2) \\times \\dots \\times 1\n$$\n\nFor 6 books:\n\n$$\n6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\n$$\n\nSo, there are **720** ways to arrange the books.\n\n**Check units and assumptions:**  \n- All books are distinct (assumed).  \n- The shelf is linear (assumed).  \n- No restrictions on arrangement (assumed).  \n- Units are consistent (no conversion needed).  \n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 101,
+          "completion_tokens": 179
+        }
+      },
+      {
+        "content": "To determine the number of ways to arrange 6 distinct books on a shelf, we calculate the number of permutations of 6 items.\n\nThe formula for permutations of $ n $ distinct items is:\n\n$$\nn! = n \\times (n-1) \\times (n-2) \\times \\dots \\times 1\n$$\n\nFor 6 books:\n\n$$\n6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\n$$\n\nSo, the number of ways to arrange the books is **720**.\n\n**Justification for each option:**\n\n- **A) 520** – Incorrect, not equal to $ 6! $\n- **B) 720** – Correct, equal to $ 6! $\n- **C) 920** – Incorrect, not equal to $ 6! $\n- **D) None** – Incorrect, since 720 is a valid answer\n- **E) Cannot be determined** – Incorrect, the answer can be determined\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 101,
+          "completion_tokens": 236
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem asks for the number of ways to arrange 6 distinct books on a shelf. This is a classic permutation problem where all items are distinct and order matters.\n\nThe number of permutations of $ n $ distinct items is given by $ n! $.\n\n$$\n6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\n$$\n\nThus, the correct answer is **720**, which matches option **B**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 551,
+          "completion_tokens": 110
+        }
+      },
+      {
+        "content": "The question asks for the number of ways to arrange 6 **distinct** books on a shelf. This is a classic permutation problem where all items are unique.\n\nThe number of permutations of $ n $ distinct items is given by $ n! $.\n\n$$\n6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\n$$\n\nThis matches option **B**.\n\n**Check units and assumptions:**  \n- All books are distinct (assumed).  \n- Arrangement is linear (assumed).  \n- No restrictions on order (assumed).  \n- Units are consistent (no conversion needed).  \n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 145
+        }
+      },
+      {
+        "content": "The question asks for the number of ways to arrange 6 distinct books on a shelf. Since all books are distinct and the arrangement is linear, we use the formula for permutations of $ n $ distinct items:\n\n$$\nn! = 6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\n$$\n\nThis matches option **B**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 94
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

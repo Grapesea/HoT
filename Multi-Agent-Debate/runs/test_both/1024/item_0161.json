@@ -1,0 +1,61 @@
+{
+  "row": 161,
+  "question": "10kg of a mixture contains 30% sand and 70% clay. In order to make the mixture contain equal quantities of clay and sand how much of the mixture is to be removed and replaced with pure sand?\nA)10/7\nB)20/7\nC)30/7\nD)40/7\nE)50/7",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "We are given a 10 kg mixture that is 30% sand and 70% clay. We want to make the mixture contain equal quantities of sand and clay (i.e., 50% sand and 50% clay). We are to determine how much of the mixture must be **removed and replaced with pure sand** to achieve this.\n\n---\n\n### Step 1: Initial amounts\n- Total mixture = 10 kg  \n- Sand = 30% of 10 kg = 3 kg  \n- Clay = 70% of 10 kg = 7 kg\n\n---\n\n### Step 2: Let x be the amount of mixture removed and replaced with pure sand.\n\n- Amount of sand removed = 30% of x = 0.3x  \n- Amount of clay removed = 70% of x = 0.7x  \n- After removal, remaining sand = 3 - 0.3x  \n- Remaining clay = 7 - 0.7x  \n- Add x kg of pure sand → new sand = (3 - 0.3x) + x = 3 + 0.7x  \n- Clay remains = 7 - 0.7x  \n- Total mixture remains = 10 kg\n\nWe want the final mixture to have equal parts sand and clay:\n\n$$\n3 + 0.7x = 7 - 0.7x\n$$\n\n---\n\n### Step 3: Solve the equation\n\n$$\n3 + 0.7x = 7 - 0.7x  \n\\Rightarrow 1.4x = 4  \n\\Rightarrow x = \\frac{4}{1.4} = \\frac{20}{7}\n$$\n\n---\n\n### Final Answer:\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 378
+        }
+      },
+      {
+        "content": "We are given a 10 kg mixture that is 30% sand and 70% clay. We want to make the mixture contain equal quantities of sand and clay (i.e., 50% sand and 50% clay). We are to determine how much of the mixture should be **removed and replaced with pure sand** to achieve this.\n\n---\n\n### Step 1: Initial composition\n- Total mixture = 10 kg  \n- Sand = 30% of 10 kg = 3 kg  \n- Clay = 70% of 10 kg = 7 kg\n\n---\n\n### Step 2: Let x be the amount of mixture removed and replaced with pure sand\n\n- Amount of sand removed = 30% of x = 0.3x  \n- Amount of clay removed = 70% of x = 0.7x  \n- After removal, remaining sand = 3 - 0.3x  \n- After removal, remaining clay = 7 - 0.7x  \n- Then, we add x kg of pure sand  \n- Final sand = (3 - 0.3x) + x = 3 + 0.7x  \n- Final clay = 7 - 0.7x  \n- Total mixture remains 10 kg\n\nWe want the final mixture to have equal parts sand and clay:\n\n$$\n3 + 0.7x = 7 - 0.7x\n$$\n\n---\n\n### Step 3: Solve the equation\n\n$$\n3 + 0.7x = 7 - 0.7x  \n\\Rightarrow 1.4x = 4  \n\\Rightarrow x = \\frac{4}{1.4} = \\frac{20}{7}\n$$\n\n---\n\n### Final Answer:\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 384
+        }
+      },
+      {
+        "content": "We are given a 10 kg mixture that is 30% sand and 70% clay. We want to make the mixture contain equal quantities of sand and clay (i.e., 50% sand and 50% clay). We are to determine how much of the mixture should be **removed and replaced with pure sand** to achieve this.\n\n---\n\n### Step 1: Initial quantities\n- Total mixture = 10 kg  \n- Sand = 30% of 10 kg = 3 kg  \n- Clay = 70% of 10 kg = 7 kg\n\n---\n\n### Step 2: Let x be the amount of mixture removed and replaced with pure sand.\n\n- Amount of sand removed = 30% of x = 0.3x  \n- Amount of clay removed = 70% of x = 0.7x  \n- After removal, remaining sand = 3 - 0.3x  \n- After removal, remaining clay = 7 - 0.7x  \n- Then, we add x kg of pure sand  \n- Final sand = (3 - 0.3x) + x = 3 + 0.7x  \n- Final clay = 7 - 0.7x  \n- Total mixture remains 10 kg\n\nWe want the final mixture to have equal parts sand and clay:\n\n$$\n3 + 0.7x = 7 - 0.7x\n$$\n\n---\n\n### Step 3: Solve the equation\n\n$$\n3 + 0.7x = 7 - 0.7x  \n\\Rightarrow 0.7x + 0.7x = 7 - 3  \n\\Rightarrow 1.4x = 4  \n\\Rightarrow x = \\frac{4}{1.4} = \\frac{20}{7}\n$$\n\n---\n\n### Final Answer:\n**B) 20/7**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 411
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let’s recheck the logic and solve the problem step-by-step.\n\n---\n\n### **Given:**\n- Total mixture = 10 kg  \n- Initial sand = 30% of 10 kg = 3 kg  \n- Initial clay = 70% of 10 kg = 7 kg  \n- We want the final mixture to have **equal parts sand and clay**, i.e., 5 kg sand and 5 kg clay.\n\nLet **x** be the amount of the mixture **removed and replaced with pure sand**.\n\n---\n\n### **Step 1: Amount of sand and clay after removal and replacement**\n\n- When **x** kg of the mixture is removed:\n  - Sand removed = 0.3x kg  \n  - Clay removed = 0.7x kg\n\n- After removal, remaining sand = 3 - 0.3x  \n- After removal, remaining clay = 7 - 0.7x\n\n- Then, **x** kg of **pure sand** is added.\n\n- Final sand = (3 - 0.3x) + x = 3 + 0.7x  \n- Final clay = 7 - 0.7x\n\n---\n\n### **Step 2: Set up the equation for equal quantities**\n\nWe want final sand = final clay:\n\n$$\n3 + 0.7x = 7 - 0.7x\n$$\n\n$$\n0.7x + 0.7x = 7 - 3\n$$\n\n$$\n1.4x = 4\n$$\n\n$$\nx = \\frac{4}{1.4} = \\frac{20}{7}\n$$\n\n---\n\n### **Conclusion:**\n\nThe amount of mixture to be removed and replaced with pure sand is **20/7 kg**.\n\n---\n\n### **FINAL: B**",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 386
+        }
+      },
+      {
+        "content": "Let's recheck the logic and units.\n\nWe are given a 10 kg mixture with:\n- 30% sand = 3 kg sand\n- 70% clay = 7 kg clay\n\nWe want to end up with a mixture that has **equal parts sand and clay**, i.e., 50% sand and 50% clay.\n\nLet $ x $ be the amount (in kg) of the **original mixture** that is **removed and replaced with pure sand**.\n\nWhen we remove $ x $ kg of the original mixture:\n- We remove $ 0.3x $ kg of sand\n- We remove $ 0.7x $ kg of clay\n\nThen we add $ x $ kg of **pure sand**.\n\nSo the final amount of sand is:\n$$\n3 - 0.3x + x = 3 + 0.7x\n$$\n\nThe final amount of clay is:\n$$\n7 - 0.7x\n$$\n\nWe want the final amounts of sand and clay to be equal:\n$$\n3 + 0.7x = 7 - 0.7x\n$$\n\nSolving:\n$$\n1.4x = 4 \\Rightarrow x = \\frac{4}{1.4} = \\frac{20}{7}\n$$\n\nThis is correct. The amount of mixture to be removed and replaced with pure sand is $ \\frac{20}{7} $ kg.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 312
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 use the same reasoning and arrive at the same answer, **B) 20/7**. The key steps involve:\n\n- Initial sand = 30% of 10 kg = 3 kg  \n- Initial clay = 70% of 10 kg = 7 kg  \n- Let $ x $ be the amount of mixture removed and replaced with pure sand  \n- After removal, sand = $ 3 - 0.3x $, clay = $ 7 - 0.7x $  \n- After adding $ x $ kg of pure sand, total sand = $ 3 - 0.3x + x = 3 + 0.7x $  \n- We want final sand = final clay = 5 kg each  \n- So: $ 3 + 0.7x = 5 $  \n- Solving: $ 0.7x = 2 $ → $ x = \\frac{2}{0.7} = \\frac{20}{7} $\n\nThis confirms the correct answer is **B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 235
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

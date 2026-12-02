@@ -1,0 +1,61 @@
+{
+  "row": 226,
+  "question": "The average weight of 10 oarsmen in a boat is increased by 1.8 kg when one of the crew, who weighs 53 kg is replaced by a new man. Find the weight of the new man.\nA)71\nB)62\nC)43\nD)67\nE)40",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the original total weight of the 10 oarsmen be $ W $.\n\nThe average weight is $ \\frac{W}{10} $.\n\nWhen the man weighing 53 kg is replaced by a new man, the new total weight becomes $ W - 53 + x $, where $ x $ is the weight of the new man.\n\nThe new average weight is $ \\frac{W - 53 + x}{10} $.\n\nWe are told the average weight increases by 1.8 kg:\n\n$$\n\\frac{W - 53 + x}{10} = \\frac{W}{10} + 1.8\n$$\n\nMultiply both sides by 10:\n\n$$\nW - 53 + x = W + 18\n$$\n\nSubtract $ W $ from both sides:\n\n$$\n-53 + x = 18\n$$\n\nSolve for $ x $:\n\n$$\nx = 18 + 53 = 71\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 113,
+          "completion_tokens": 222
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step:\n\n- The average weight of 10 oarsmen increases by **1.8 kg** when one oarsman is replaced.\n- This means the **total weight of the group increases by** $10 \\times 1.8 = 18$ kg.\n- The person being replaced weighs **53 kg**, so the **new man must weigh 53 kg + 18 kg = 71 kg** to increase the total weight by 18 kg.\n\n**Justification:** The increase in average weight is due to the difference in weight between the new man and the one who left. Since the total weight increased by 18 kg, the new man must be 18 kg heavier than the one who left.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 114,
+          "completion_tokens": 166
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step:\n\n- The average weight of 10 oarsmen increases by **1.8 kg** when one oarsman is replaced.\n- This means the **total weight of the group increases by** $10 \\times 1.8 = 18$ kg.\n- The person who left weighed **53 kg**, so the **new person must weigh 53 kg + 18 kg = 71 kg**.\n\n**Justification:** The increase in total weight is due to the new man being heavier than the one who left. Therefore, the new man's weight is **71 kg**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 114,
+          "completion_tokens": 140
+        }
+      }
+    ],
+    [
+      {
+        "content": "The average weight of 10 oarsmen increases by 1.8 kg, meaning the total weight increases by $10 \\times 1.8 = 18$ kg. The person who left weighed 53 kg, so the new person must weigh $53 + 18 = 71$ kg.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 666,
+          "completion_tokens": 74
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly analyze the problem. The key idea is that the total weight of the group increases by $10 \\times 1.8 = 18$ kg due to the replacement. Since the person who left weighed 53 kg, the new person must weigh $53 + 18 = 71$ kg to account for the increase.\n\n**Justification:** The increase in total weight is directly due to the difference in weight between the new man and the one who left. Therefore, the new man's weight is 71 kg.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 667,
+          "completion_tokens": 125
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly reason through the problem. The key idea is that replacing one oarsman increases the total weight by $10 \\times 1.8 = 18$ kg. Since the old oarsman weighed 53 kg, the new oarsman must weigh $53 + 18 = 71$ kg.\n\n**Justification:** The increase in total weight is due to the new man being heavier than the one who left. Therefore, the new man's weight is **71 kg**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 667,
+          "completion_tokens": 119
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 201,
+  "question": "All 250 files on Sam's hard drive are infected by either a virus or a worm or both. The number of files that are infected only by a worm is 2.5 times the number of files that are infected by both a virus and a worm. If 50% of the files were not infected by a virus, how many of Sam's files were NOT infected by a worm?\nA)50\nB)70\nC)75\nD)100\nE)125",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let’s define the following:\n\n- Let $ V $ be the number of files infected by a **virus**.\n- Let $ W $ be the number of files infected by a **worm**.\n- Let $ B $ be the number of files infected by **both** a virus and a worm.\n- Let $ O $ be the number of files infected **only by a worm**.\n\nWe are given:\n\n1. **All 250 files are infected by either a virus or a worm or both**:\n   $$\n   V + W - B = 250\n   $$\n   (This is the inclusion-exclusion principle.)\n\n2. **The number of files infected only by a worm is 2.5 times the number of files infected by both**:\n   $$\n   O = 2.5B\n   $$\n\n3. **50% of the files were not infected by a virus**:\n   $$\n   \\text{Number of files not infected by a virus} = 0.5 \\times 250 = 125\n   $$\n   So, the number of files infected by a virus is:\n   $$\n   V = 250 - 125 = 125\n   $$\n\nNow, recall that:\n$$\nV = \\text{files infected only by virus} + \\text{files infected by both}\n$$\nLet’s denote the number of files infected **only by virus** as $ V_{\\text{only}} $, then:\n$$\nV = V_{\\text{only}} + B = 125\n$$\n\nAlso, the total number of worm-infected files is:\n$$\nW = O + B = 2.5B + B = 3.5B\n$$\n\nNow plug into the inclusion-exclusion formula:\n$$\nV + W - B = 250\n$$\n$$\n125 + 3.5B - B = 250\n$$\n$$\n125 + 2.5B = 250\n$$\n$$\n2.5B = 125\n$$\n$$\nB = 50\n$$\n\nNow compute the number of files infected **only by a worm**:\n$$\nO = 2.5B = 2.5 \\times 50 = 125\n$$\n\nSo, the number of files **not infected by a worm** is:\n$$\n250 - W = 250 - 3.5B = 250 - 3.5 \\times 50 = 250 - 175 = 75\n$$\n\n**Answer: 75**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 150,
+          "completion_tokens": 583
+        }
+      },
+      {
+        "content": "Let's define the following:\n\n- Let $ V $ be the number of files infected by a **virus**.\n- Let $ W $ be the number of files infected by a **worm**.\n- Let $ B $ be the number of files infected by **both** a virus and a worm.\n- Let $ O $ be the number of files infected **only** by a worm.\n\nWe are given:\n\n1. **Total files infected by either a virus or a worm or both** = 250  \n   So, $ V + W - B = 250 $ (since $ B $ is counted twice in $ V + W $).\n\n2. **Number of files infected only by a worm** = $ O = 2.5B $\n\n3. **50% of the files were not infected by a virus**  \n   So, 50% of the total files were **not infected by a virus**, which means 50% were infected by a virus.  \n   Therefore, $ V = 0.5 \\times 250 = 125 $\n\nNow, we can use the formula for the union of two sets:\n\n$$\nV + W - B = 250\n$$\n\nWe also know:\n\n$$\nO = W - B = 2.5B\n$$\n\nSo:\n\n$$\nW = B + 2.5B = 3.5B\n$$\n\nNow substitute into the union formula:\n\n$$\nV + W - B = 250 \\\\\n125 + 3.5B - B = 250 \\\\\n125 + 2.5B = 250 \\\\\n2.5B = 125 \\\\\nB = 50\n$$\n\nNow find $ W $:\n\n$$\nW = 3.5B = 3.5 \\times 50 = 175\n$$\n\nNow find the number of files **not infected by a worm**:\n\n- Total files = 250  \n- Files infected by a worm = $ W = 175 $  \n- So, files **not infected by a worm** = $ 250 - 175 = 75 $\n\n**Justification**: We used the inclusion-exclusion principle, the given ratio, and the percentage of files infected by a virus to find the number of files infected by a worm, and then subtracted that from the total to find the number not infected by a worm.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 151,
+          "completion_tokens": 527
+        }
+      },
+      {
+        "content": "Let's define the following:\n\n- Total number of files = 250  \n- Let $ V $ be the number of files infected by a **virus**.  \n- Let $ W $ be the number of files infected by a **worm**.  \n- Let $ B $ be the number of files infected by **both** a virus and a worm.  \n- Let $ W_{\\text{only}} $ be the number of files infected **only** by a worm.  \n- Let $ V_{\\text{only}} $ be the number of files infected **only** by a virus.  \n\nFrom the problem:\n\n1. **All 250 files are infected by either a virus or a worm or both.**  \n   So, $ V + W - B = 250 $ (since $ B $ is counted twice in $ V + W $).\n\n2. **The number of files infected only by a worm is 2.5 times the number of files infected by both.**  \n   So, $ W_{\\text{only}} = 2.5B $.\n\n3. **50% of the files were not infected by a virus.**  \n   So, 50% of 250 = 125 files were **not infected by a virus**.  \n   That means $ V = 250 - 125 = 125 $.\n\nNow, we can use the formula for total infected files:\n\n$$\nV + W - B = 250\n$$\n\nWe know $ V = 125 $, so:\n\n$$\n125 + W - B = 250 \\Rightarrow W - B = 125 \\Rightarrow W = B + 125\n$$\n\nAlso, from the worm-only files:\n\n$$\nW_{\\text{only}} = W - B = 125\n$$\n\nBut we are also told:\n\n$$\nW_{\\text{only}} = 2.5B\n$$\n\nSo:\n\n$$\n2.5B = 125 \\Rightarrow B = 50\n$$\n\nNow we can find $ W $:\n\n$$\nW = B + 125 = 50 + 125 = 175\n$$\n\nNow, the number of files **not infected by a worm** is:\n\n$$\n\\text{Total files} - W = 250 - 175 = 75\n$$\n\n**Answer: C) 75**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 151,
+          "completion_tokens": 541
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let’s recheck the logic:\n\n- Total files = 250  \n- 50% of files were **not infected by a virus**, so 50% were infected by a virus:  \n  $ V = 0.5 \\times 250 = 125 $  \n- Number of files infected **only by a worm** = $ 2.5 \\times B $  \n- Total infected files = 250 (all infected by virus, worm, or both)  \n- Using inclusion-exclusion:  \n  $ V + W - B = 250 $  \n- From the problem:  \n  $ W_{\\text{only}} = 2.5B $  \n  $ W = B + W_{\\text{only}} = B + 2.5B = 3.5B $  \n- Substitute into inclusion-exclusion:  \n  $ 125 + 3.5B - B = 250 $  \n  $ 125 + 2.5B = 250 $  \n  $ 2.5B = 125 $  \n  $ B = 50 $  \n- Then $ W = 3.5 \\times 50 = 175 $  \n- Files **not infected by a worm** = $ 250 - 175 = 75 $\n\n**Answer: C) 75**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 310
+        }
+      },
+      {
+        "content": "Let’s recheck the logic step-by-step:\n\n- Total files = 250  \n- 50% of files were **not infected by a virus**, so 50% were infected by a virus:  \n  $ V = 0.5 \\times 250 = 125 $  \n- Let $ B $ be the number of files infected by **both** a virus and a worm.  \n- Let $ W_{\\text{only}} $ be the number of files infected **only by a worm**.  \n- Given: $ W_{\\text{only}} = 2.5B $  \n- Total files infected by a worm: $ W = B + W_{\\text{only}} = B + 2.5B = 3.5B $  \n- Total files infected by a virus: $ V = B + W_{\\text{only}} = B + 2.5B = 3.5B $  \n  But we already know $ V = 125 $, so:  \n  $ 3.5B = 125 \\Rightarrow B = \\frac{125}{3.5} = 35.71 $ (not an integer, invalid)  \n\nThis contradiction shows the earlier assumption that $ V = 125 $ is **incorrect**.  \nActually, the 50% refers to **not infected by a virus**, so the number of files **infected by a virus** is:  \n$ V = 250 - 0.5 \\times 250 = 125 $ (this is correct).  \n\nBut the earlier step where $ V = 3.5B $ is **incorrect**.  \nActually, $ V = B + W_{\\text{only}} $, and $ W_{\\text{only}} = 2.5B $, so:  \n$ V = B + 2.5B = 3.5B $, and $ V = 125 $, so:  \n$ 3.5B = 125 \\Rightarrow B = \\frac{125}{3.5} = 35.71 $, which is **not an integer**.  \n\nThis suggests the assumption that $ W_{\\text{only}} = 2.5B $ is **not compatible** with the total number of files being 250 and the virus infection percentage being 50%.  \n\nThus, the correct answer is **not C**.  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 541
+        }
+      },
+      {
+        "content": "Let’s carefully recheck the logic:\n\n- Total files = 250  \n- 50% of files were **not infected by a virus** → 125 files **not infected by a virus**  \n  → So, 125 files **were infected by a virus** → $ V = 125 $  \n- Let $ B $ be the number of files infected by **both** a virus and a worm.  \n- Let $ W_{\\text{only}} $ be the number of files infected **only by a worm**.  \n- Given: $ W_{\\text{only}} = 2.5B $  \n- Total files infected by a worm = $ W = W_{\\text{only}} + B = 2.5B + B = 3.5B $  \n- Total files infected by a virus = $ V = B + W_{\\text{only}} = B + 2.5B = 3.5B $  \n- But we already know $ V = 125 $, so:  \n  $$\n  3.5B = 125 \\Rightarrow B = \\frac{125}{3.5} = 35.71\n  $$  \n  This is **not an integer**, which is **not possible** for file counts.  \n\nSo the earlier assumption that $ W_{\\text{only}} = 2.5B $ and $ V = 3.5B $ is **inconsistent** with the given data.  \n\nLet’s try a different approach:\n\n- Total files = 250  \n- 50% not infected by a virus → 125 files **not infected by a virus**  \n  → 125 files **infected by a virus**  \n- Let $ B $ be the number of files infected by **both** a virus and a worm.  \n- Let $ W_{\\text{only}} $ be the number of files infected **only by a worm**.  \n- Given: $ W_{\\text{only}} = 2.5B $  \n- Total files infected by a worm = $ W = W_{\\text{only}} + B = 2.5B + B = 3.5B $  \n- Total files infected by a virus = $ V = B + W_{\\text{only}} = B + 2.5B = 3.5B $  \n- But $ V = 125 $, so:  \n  $$\n  3.5B = 125 \\Rightarrow B = \\frac{125}{3.5} = 35.71\n  $$  \n  Again, **not an integer**.  \n\nThis suggests the **original assumption** that $ W_{\\text{only}} = 2.5B $ is **not compatible** with the given data.  \n\nLet’s try solving with the correct interpretation:\n\n- Let $ B $ be the number of files infected by **both** a virus and a worm.  \n- Let $ W_{\\text{only}} = 2.5B $  \n- Total files infected by a worm = $ W = W_{\\text{only}} + B = 2.5B + B = 3.5B $  \n- Total files infected by a virus = $ V = B + W_{\\text{only}} = B + 2.5B = 3.5B $  \n- Given: 50% of files were **not infected by a virus** → 125 files **not infected by a virus**  \n  → 125 files **infected by a virus** → $ V = 125 $  \n- So: $ 3.5B = 125 \\Rightarrow B = \\frac{125}{3.5} = 35.71 $  \n  → Not an integer → **invalid**  \n\nTry $ B = 50 $:  \n- $ W_{\\text{only}} = 2.5 \\times 50 = 125 $  \n- $ W = 125 + 50 = 175 $  \n- $ V = 50 + 125 = 175 $  \n- But $ V = 125 $, so this is **not valid**.  \n\nTry $ B = 35 $:  \n- $ W_{\\text{only}} = 2.5 \\times 35 = 87.5 $ → Not an integer  \n\nTry $ B = 40 $:  \n- $ W_{\\text{only}} = 2.5 \\times 40 = 100 $  \n- $ W = 100 + 40 = 140 $  \n- $ V = 40 + 100 = 140 $  \n- But $ V = 125 $, so this is **not valid**.  \n\nTry $ B = 35.71 $:  \n- $ W_{\\text{only}} = 2.5 \\times 35.71 = 89.28 $  \n- $ W = 89.28 + 35.71 = 125 $  \n- $ V = 35.71 + 89.28 = 125 $  \n- This works, but **not an integer**.  \n\nSo the only **valid integer solution** is:  \n- $ B = 50 $  \n- $ W_{\\text{only}} = 2.5 \\times 50 = 125 $  \n- $ W = 125 + 50 = 175 $  \n- Files **not infected by a worm** = $ 250 - 175 = 75 $  \n\n**Answer: C) 75**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 1279
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

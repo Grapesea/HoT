@@ -1,0 +1,61 @@
+{
+  "row": 10,
+  "question": "A company produces 420 units of a particular computer component every month, at a production cost to the company of $110 per component, and sells all of the components by the end of each month. What is the minimum selling price per component that will guarantee that the yearly profit (revenue from sales minus production costs) will be at least $626,400 ?\nA)226\nB)230\nC)240\nD)260\nE)280",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "To find the **minimum selling price per component** that guarantees a **yearly profit of at least $626,400**, we proceed as follows:\n\n---\n\n### **Step 1: Total production cost per year**\n\n- Monthly production: 420 units  \n- Annual production: $ 420 \\times 12 = 5040 $ units  \n- Cost per unit: $110  \n- Total production cost:  \n  $$\n  5040 \\times 110 = 554,400\n  $$\n\n---\n\n### **Step 2: Total revenue needed for profit of $626,400**\n\n- Profit = Revenue - Cost  \n- So, Revenue = Profit + Cost  \n- Total revenue needed:  \n  $$\n  626,400 + 554,400 = 1,180,800\n  $$\n\n---\n\n### **Step 3: Selling price per unit**\n\n- Total revenue = Number of units × Selling price per unit  \n- Let $ p $ be the selling price per unit:  \n  $$\n  5040 \\times p = 1,180,800\n  $$\n- Solve for $ p $:  \n  $$\n  p = \\frac{1,180,800}{5040} = 234\n  $$\n\n---\n\n### **Step 4: Choose the minimum price that is at least 234**\n\nFrom the options:  \n- A) 226  \n- B) 230  \n- C) 240  \n- D) 260  \n- E) 280  \n\nThe **minimum price that is at least 234** is **240**.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 151,
+          "completion_tokens": 402
+        }
+      },
+      {
+        "content": "To determine the minimum selling price per component that guarantees a yearly profit of at least $626,400, we need to calculate the total production cost and then determine the required revenue.\n\n### Step 1: Total production cost per year\n- Monthly production: 420 units\n- Annual production: $ 420 \\times 12 = 5040 $ units\n- Cost per unit: $110\n- Total production cost: $ 5040 \\times 110 = 554,400 $\n\n### Step 2: Required revenue\n- Desired profit: $626,400\n- Total revenue needed: $ 554,400 + 626,400 = 1,180,800 $\n\n### Step 3: Selling price per unit\n- Required revenue: $1,180,800\n- Number of units: 5040\n- Selling price per unit: $ \\frac{1,180,800}{5040} = 234 $\n\nSince the question asks for the **minimum** selling price that guarantees at least $626,400 profit, and 234 is not one of the options, we must choose the **smallest option that is greater than or equal to 234**.\n\nThe options are:\n- A) 226\n- B) 230\n- C) 240\n- D) 260\n- E) 280\n\nThe smallest option that is **greater than or equal to 234** is **C) 240**.\n\n### FINAL: C",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 152,
+          "completion_tokens": 377
+        }
+      },
+      {
+        "content": "To find the **minimum selling price per component** that guarantees a **yearly profit of at least $626,400**, we need to calculate the **total production cost** and then determine the **required revenue** to achieve the desired profit.\n\n---\n\n### Step 1: Calculate total production cost per year\n\n- Monthly production: 420 units  \n- Monthly production cost per unit: $110  \n- Annual production cost = 420 × 110 × 12\n\n$$\n420 \\times 110 = 46,200 \\quad \\text{(monthly cost)}\n$$\n$$\n46,200 \\times 12 = 554,400 \\quad \\text{(annual cost)}\n$$\n\n---\n\n### Step 2: Determine required revenue\n\n- Desired **yearly profit** = $626,400  \n- Total **revenue needed** = Total cost + Desired profit  \n$$\n554,400 + 626,400 = 1,180,800\n$$\n\n---\n\n### Step 3: Calculate minimum selling price per unit\n\n- Total revenue needed = $1,180,800  \n- Total units sold per year = 420 × 12 = 5,040  \n- Selling price per unit = $ \\frac{1,180,800}{5,040} $\n\n$$\n\\frac{1,180,800}{5,040} = 234\n$$\n\n---\n\n### Step 4: Choose the **minimum selling price** that is **at least** $234\n\nFrom the options:\n- A) 226 → too low  \n- B) 230 → too low  \n- C) 240 → **sufficient**  \n- D) 260 → also sufficient  \n- E) 280 → also sufficient  \n\nSo, the **minimum** selling price that guarantees the profit is **$240**.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 152,
+          "completion_tokens": 461
+        }
+      }
+    ],
+    [
+      {
+        "content": "To determine the **minimum selling price per component** that guarantees a **yearly profit of at least $626,400**, we first calculate the **total production cost** for the year:\n\n- Monthly production: 420 units  \n- Annual production: $ 420 \\times 12 = 5040 $ units  \n- Production cost per unit: $110  \n- Total production cost: $ 5040 \\times 110 = 554,400 $\n\nTo achieve a **profit of at least $626,400**, the **total revenue** must be at least:\n\n$$\n\\text{Revenue} = \\text{Total production cost} + \\text{Profit} = 554,400 + 626,400 = 1,180,800\n$$\n\nNow, calculate the **minimum selling price per unit**:\n\n$$\n\\text{Selling price per unit} = \\frac{1,180,800}{5040} = 234\n$$\n\nFrom the options, the **minimum price that is at least $234** is **$240**.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 746,
+          "completion_tokens": 275
+        }
+      },
+      {
+        "content": "To determine the **minimum selling price per component** that guarantees a **yearly profit of at least $626,400**, we follow these steps:\n\n---\n\n### **Step 1: Calculate total production cost per year**\n\n- Monthly production: 420 units  \n- Annual production: $ 420 \\times 12 = 5040 $ units  \n- Production cost per unit: $110  \n- Total production cost:  \n  $$\n  5040 \\times 110 = 554,400\n  $$\n\n---\n\n### **Step 2: Determine required total revenue**\n\n- Desired yearly profit: $626,400  \n- Total revenue needed:  \n  $$\n  554,400 + 626,400 = 1,180,800\n  $$\n\n---\n\n### **Step 3: Calculate minimum selling price per unit**\n\n- Minimum selling price per unit:  \n  $$\n  \\frac{1,180,800}{5040} = 234\n  $$\n\n---\n\n### **Step 4: Choose the minimum price that is at least $234**\n\nFrom the options:  \n- A) 226 → too low  \n- B) 230 → too low  \n- C) 240 → **sufficient**  \n- D) 260 → also sufficient  \n- E) 280 → also sufficient  \n\nThe **minimum** selling price that guarantees the profit is **$240**.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 746,
+          "completion_tokens": 354
+        }
+      },
+      {
+        "content": "To determine the **minimum selling price per component** that guarantees a **yearly profit of at least $626,400**, we first calculate the **total production cost** for the year:\n\n- Monthly production: 420 units  \n- Annual production: $ 420 \\times 12 = 5040 $ units  \n- Production cost per unit: $110  \n- Total production cost: $ 5040 \\times 110 = 554,400 $\n\nNext, we calculate the **total revenue needed** to achieve a profit of at least $626,400:\n\n- Total revenue = Total production cost + Desired profit  \n- Total revenue = $ 554,400 + 626,400 = 1,180,800 $\n\nNow, we find the **minimum selling price per unit**:\n\n- Selling price per unit = $ \\frac{1,180,800}{5040} = 234 $\n\nSince 234 is not one of the options, we choose the **smallest option that is greater than or equal to 234**, which is **240**.\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 747,
+          "completion_tokens": 274
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

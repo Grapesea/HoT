@@ -1,0 +1,61 @@
+{
+  "row": 52,
+  "question": "Five dozen toys are packed in a box and 98 boxes are kept in a tempo. How many tempos can lift 29400 toys in one round ?\nA)4\nB)5\nC)7\nD)6\nE)8",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "First, calculate the total number of toys in one box:  \n1 box = 5 dozen toys = 5 × 12 = 60 toys.\n\nNext, calculate the number of toys in one tempo:  \n1 tempo = 98 boxes = 98 × 60 = 5880 toys.\n\nNow, calculate how many tempos are needed to lift 29400 toys:  \nNumber of tempos = 29400 ÷ 5880 = 5.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 96,
+          "completion_tokens": 114
+        }
+      },
+      {
+        "content": "First, calculate the total number of toys in one box:\n\n- 1 box = 5 dozen toys = 5 × 12 = 60 toys\n\nNext, calculate the total number of toys in one tempo:\n\n- 1 tempo = 98 boxes = 98 × 60 = 5880 toys\n\nNow, calculate how many tempos are needed to lift 29400 toys:\n\n- Number of tempos = 29400 ÷ 5880 = 5\n\n**Justification:** We calculated the number of toys per box and per tempo, then divided the total number of toys by the number of toys per tempo to find the number of tempos required.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 97,
+          "completion_tokens": 156
+        }
+      },
+      {
+        "content": "First, calculate the total number of toys in one box:  \n1 box = 5 dozen toys = 5 × 12 = 60 toys.\n\nNext, calculate the total number of toys in one tempo:  \n1 tempo = 98 boxes = 98 × 60 = 5880 toys.\n\nNow, calculate how many tempos are needed to lift 29400 toys:  \nNumber of tempos = 29400 ÷ 5880 = 5.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 97,
+          "completion_tokens": 115
+        }
+      }
+    ],
+    [
+      {
+        "content": "All peers have correctly calculated the number of toys per box, per tempo, and then divided the total number of toys by the number of toys per tempo to determine the number of tempos required. The calculation is accurate:\n\n- 5 dozen toys = 60 toys per box  \n- 98 boxes per tempo = 98 × 60 = 5880 toys per tempo  \n- 29400 ÷ 5880 = 5 tempos  \n\nThe answer is correct.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 528,
+          "completion_tokens": 111
+        }
+      },
+      {
+        "content": "All calculations are consistent and correct. The logic follows properly:  \n- 5 dozen = 60 toys per box  \n- 98 boxes = 5880 toys per tempo  \n- 29400 ÷ 5880 = 5 tempos needed  \n\n**Justification:** The calculations are accurate and the reasoning is sound.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 529,
+          "completion_tokens": 79
+        }
+      },
+      {
+        "content": "Both peers have correctly calculated the number of toys per box, per tempo, and the total number of tempos required. Their logic and arithmetic are consistent and accurate.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 529,
+          "completion_tokens": 37
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

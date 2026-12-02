@@ -1,0 +1,61 @@
+{
+  "row": 76,
+  "question": "In a large forest, 300 deer were caught, tagged, and returned during 2001. During 2002, 500 deer were caught at random, of which only 20 had tags from the previous year. If the percent of deer in the forest that had tags during the second year and were caught in the 500 deer sample is representative of the percent of the total deer population in the forest with tags, what is the total deer population in the forest (assuming no change in population between 2001 and 2002)?\nA)300\nB)500\nC)5000\nD)6000\nE)7500",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "We are given a classic **capture-recapture** problem, often used in ecology to estimate population size.\n\n### Given:\n- In 2001: 300 deer were **tagged** and released.\n- In 2002: 500 deer were caught, of which **20 had tags**.\n\nWe are told that the **proportion of tagged deer in the 2002 sample** is **representative** of the **proportion of tagged deer in the entire population**.\n\n---\n\n### Step 1: Proportion of tagged deer in 2002 sample\n$$\n\\frac{20}{500} = 0.04\n$$\n\nThis means **4%** of the deer in the sample had tags.\n\n---\n\n### Step 2: Assume this proportion represents the proportion of tagged deer in the entire population\n\nLet the total deer population be $ N $.\n\nWe know that **300 deer were tagged** in 2001, so the proportion of tagged deer in the population is:\n$$\n\\frac{300}{N}\n$$\n\nSet this equal to the proportion from the sample:\n$$\n\\frac{300}{N} = 0.04\n$$\n\n---\n\n### Step 3: Solve for $ N $\n$$\nN = \\frac{300}{0.04} = 7500\n$$\n\n---\n\n### Final Answer:\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 313
+        }
+      },
+      {
+        "content": "To estimate the total deer population, we use the **capture-recapture method**, also known as the **Lincoln-Petersen estimator**.\n\n### Given:\n- In 2001: 300 deer were tagged.\n- In 2002: 500 deer were caught, of which 20 had tags.\n\n### Assumptions:\n- The population is closed (no births, deaths, immigration, or emigration between 2001 and 2002).\n- The 500 deer caught in 2002 is a random sample of the total population.\n- The proportion of tagged deer in the sample is representative of the proportion in the entire population.\n\n### Formula:\n$$\n\\text{Total population} = \\frac{(\\text{Number tagged in 2001}) \\times (\\text{Number caught in 2002})}{\\text{Number tagged in 2002 sample}}\n$$\n\n$$\n\\text{Total population} = \\frac{300 \\times 500}{20} = \\frac{150000}{20} = 7500\n$$\n\n### Justification:\n- The proportion of tagged deer in the 2002 sample (20 out of 500) is $ \\frac{20}{500} = 0.04 $ or 4%.\n- If this is representative of the total population, then 4% of the total population should be tagged.\n- Since 300 deer were tagged, we can solve for the total population:\n  $$\n  0.04 \\times \\text{Total population} = 300 \\Rightarrow \\text{Total population} = \\frac{300}{0.04} = 7500\n  $$\n\n### FINAL: E",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 403
+        }
+      },
+      {
+        "content": "To estimate the total deer population, we use the **capture-recapture method** (also known as the Lincoln-Petersen estimator).\n\n### Given:\n- In 2001: 300 deer were tagged.\n- In 2002: 500 deer were caught, of which 20 had tags.\n\n### Step 1: Calculate the proportion of tagged deer in the 2002 sample:\n$$\n\\frac{20}{500} = 0.04 \\text{ or } 4\\%\n$$\n\n### Step 2: Assume this proportion represents the proportion of tagged deer in the entire population.\n\nLet $ N $ be the total deer population.\n\n$$\n\\frac{300}{N} = 0.04\n$$\n\n### Step 3: Solve for $ N $:\n$$\nN = \\frac{300}{0.04} = 7500\n$$\n\n### Final Answer:\n**E) 7500**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 221
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem is a classic **capture-recapture** (Lincoln-Petersen) population estimation problem. The key idea is that the proportion of tagged individuals in the second sample should reflect the proportion of tagged individuals in the entire population.\n\n### Given:\n- 300 deer were tagged in 2001.\n- In 2002, 500 deer were caught, and 20 were tagged.\n\n### Step 1: Calculate the proportion of tagged deer in the 2002 sample:\n$$\n\\frac{20}{500} = 0.04 \\text{ or } 4\\%\n$$\n\n### Step 2: Assume this proportion represents the proportion of tagged deer in the entire population:\n$$\n\\frac{300}{N} = 0.04\n$$\n\n### Step 3: Solve for $ N $:\n$$\nN = \\frac{300}{0.04} = 7500\n$$\n\n### Final Answer:\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 801,
+          "completion_tokens": 222
+        }
+      },
+      {
+        "content": "The problem is a classic **capture-recapture** scenario, where we estimate the total population based on the proportion of tagged individuals in a second sample.\n\n### Given:\n- 300 deer were tagged in 2001.\n- In 2002, 500 deer were caught, and 20 of them were tagged.\n\n### Step 1: Calculate the proportion of tagged deer in the 2002 sample:\n$$\n\\frac{20}{500} = 0.04 \\quad \\text{(or 4%)}\n$$\n\n### Step 2: Assume this proportion represents the proportion of tagged deer in the entire population. Since 300 deer were tagged, we can set up the equation:\n$$\n\\frac{300}{N} = 0.04\n$$\n\n### Step 3: Solve for $ N $:\n$$\nN = \\frac{300}{0.04} = 7500\n$$\n\n### Justification:\nThis method assumes that the proportion of tagged individuals in the second sample is representative of the proportion in the entire population, and that there were no significant changes in population size between the two years.\n\n### FINAL: E",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 801,
+          "completion_tokens": 261
+        }
+      },
+      {
+        "content": "The problem is a classic **capture-recapture** scenario. We are told that 300 deer were tagged in 2001 and released. In 2002, a sample of 500 deer was captured, and 20 of them were tagged. This means that 20 out of 500 deer in the sample were tagged, which is a proportion of:\n\n$$\n\\frac{20}{500} = 0.04 \\text{ or } 4\\%\n$$\n\nAssuming the sample is representative of the entire population, this 4% should also represent the proportion of tagged deer in the total population. Since 300 deer were tagged, we can set up the equation:\n\n$$\n\\frac{300}{N} = 0.04\n$$\n\nSolving for $ N $:\n\n$$\nN = \\frac{300}{0.04} = 7500\n$$\n\nThus, the estimated total deer population is **7500**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 801,
+          "completion_tokens": 228
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

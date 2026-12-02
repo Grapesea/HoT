@@ -1,0 +1,61 @@
+{
+  "row": 118,
+  "question": "An athlete runs M miles in 4 hours, then rides a bike N miles in the same number of hours. Which of the following represents the average speed, in miles per hour, for these two activities combined?\nA)M + N / 8\nB)2M + N / 8\nC)M + N / 4\nD)M + 3N / 8\nE)M + N / 5",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "To find the **average speed** for the entire activity, we use the formula:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$\n\n- The athlete runs **M miles** in **4 hours**.\n- Then rides a bike **N miles** in **4 hours**.\n\nSo:\n- **Total distance** = $ M + N $\n- **Total time** = $ 4 + 4 = 8 $ hours\n\n$$\n\\text{Average speed} = \\frac{M + N}{8}\n$$\n\n**Correct answer: A) $ \\frac{M + N}{8} $**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 131,
+          "completion_tokens": 144
+        }
+      },
+      {
+        "content": "To find the **average speed** for the combined activities, we use the formula:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$\n\n- The athlete runs **M miles** in **4 hours**.\n- Then rides a bike **N miles** in **4 hours** (same number of hours).\n\nSo:\n- **Total distance** = $ M + N $ miles\n- **Total time** = $ 4 + 4 = 8 $ hours\n\n$$\n\\text{Average speed} = \\frac{M + N}{8} \\text{ miles per hour}\n$$\n\nThis matches **Option A**.\n\n**Check units and assumptions:**\n- Units are consistent (miles and hours).\n- Assumption that both activities take 4 hours each is given in the problem.\n- No other hidden assumptions are made.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 132,
+          "completion_tokens": 191
+        }
+      },
+      {
+        "content": "To find the **average speed** for the entire activity, we use the formula:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$\n\n- The athlete runs **M miles** in **4 hours**.\n- Then rides a bike **N miles** in **4 hours** (same number of hours).\n\nSo:\n- **Total distance** = $ M + N $\n- **Total time** = $ 4 + 4 = 8 $ hours\n\n$$\n\\text{Average speed} = \\frac{M + N}{8}\n$$\n\n**Correct answer: A) $ \\frac{M + N}{8} $**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 132,
+          "completion_tokens": 149
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly apply the formula for average speed:  \n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$  \n- Total distance = $ M + N $  \n- Total time = $ 4 + 4 = 8 $ hours  \n\nThus, the average speed is:  \n$$\n\\frac{M + N}{8}\n$$  \n\nThis matches **Option A**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 619,
+          "completion_tokens": 100
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly apply the formula for average speed:  \n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$  \n- Total distance = $ M + N $  \n- Total time = $ 4 + 4 = 8 $ hours  \n\nThus, the average speed is:  \n$$\n\\frac{M + N}{8}\n$$  \n\nThis matches **Option A**.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 621,
+          "completion_tokens": 102
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the formula for average speed:  \n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$  \n- Total distance = $ M + N $  \n- Total time = $ 4 + 4 = 8 $ hours  \n\nThus, the average speed is:  \n$$\n\\frac{M + N}{8}\n$$  \n\nThis matches **Option A**.  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 620,
+          "completion_tokens": 101
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

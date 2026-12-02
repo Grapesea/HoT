@@ -1,0 +1,61 @@
+{
+  "row": 156,
+  "question": "In a survey of students, each student selected from a list of 10 songs the 2 songs that the student liked best. If each song was selected 5 times, how many students were surveyed?\nA)96\nB)48\nC)32\nD)25\nE)18",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Each student selects **2 songs**, and there are **10 songs**, each selected **5 times**.\n\nTotal number of song selections = $10 \\times 5 = 50$.\n\nSince each student selects **2 songs**, the number of students is:\n\n$$\n\\frac{50}{2} = 25\n$$\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 76
+        }
+      },
+      {
+        "content": "Each student selects 2 songs, so the total number of song selections is $2 \\times \\text{number of students}$.\n\nEach song was selected 5 times, and there are 10 songs, so the total number of song selections is $10 \\times 5 = 50$.\n\nSetting the two expressions for total selections equal:\n\n$$\n2 \\times \\text{number of students} = 50\n$$\n\n$$\n\\text{number of students} = \\frac{50}{2} = 25\n$$\n\n**Justification:** The total number of song selections is calculated both by counting the selections per student and by counting the selections per song. These must be equal, leading to the number of students.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 160
+        }
+      },
+      {
+        "content": "Each student selected 2 songs, so the total number of song selections is $2 \\times \\text{number of students}$.\n\nEach song was selected 5 times, and there are 10 songs, so the total number of song selections is also $10 \\times 5 = 50$.\n\nSetting the two expressions equal:\n\n$$\n2 \\times \\text{number of students} = 50\n$$\n\n$$\n\\text{number of students} = \\frac{50}{2} = 25\n$$\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 119
+        }
+      }
+    ],
+    [
+      {
+        "content": "All the arguments are consistent and correct. The key idea is that each student selects 2 songs, so the total number of song selections is $2 \\times \\text{number of students}$. On the other hand, since each of the 10 songs was selected 5 times, the total number of song selections is $10 \\times 5 = 50$. Equating the two expressions gives:\n\n$$\n2 \\times \\text{number of students} = 50 \\Rightarrow \\text{number of students} = \\frac{50}{2} = 25\n$$\n\nThis matches option **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 489,
+          "completion_tokens": 137
+        }
+      },
+      {
+        "content": "Both peer explanations correctly calculate the total number of song selections as $10 \\times 5 = 50$, and since each student selects 2 songs, the number of students is $\\frac{50}{2} = 25$.\n\nThis reasoning is sound and consistent.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 490,
+          "completion_tokens": 63
+        }
+      },
+      {
+        "content": "Both peer arguments correctly calculate the total number of song selections as $10 \\times 5 = 50$, and since each student selects 2 songs, the number of students is $\\frac{50}{2} = 25$.\n\nThis matches the logic and calculations in the original solution.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 490,
+          "completion_tokens": 67
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 43,
+  "question": "I know a 5 digit number having a property that with a 1 after it, it is three times as large as it would be with a 1 before it.\nWhat is that number?\nA)42857\nB)32456\nC)76523\nD)24567\nE)43566",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the 5-digit number be $ x $.\n\nAccording to the problem:\n\n- If we place a **1 after** it, the new number is $ 10x + 1 $.\n- If we place a **1 before** it, the new number is $ 100000 + x $.\n\nThe problem states:\n\n$$\n10x + 1 = 3(100000 + x)\n$$\n\nNow solve:\n\n$$\n10x + 1 = 300000 + 3x\n$$\n\n$$\n10x - 3x = 300000 - 1\n$$\n\n$$\n7x = 299999\n$$\n\n$$\nx = \\frac{299999}{7} = 42857\n$$\n\nSo the number is **42857**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 201
+        }
+      },
+      {
+        "content": "Let the 5-digit number be $ x $.\n\nAccording to the problem:\n\n- If we place a 1 after $ x $, the new number is $ 10x + 1 $.\n- If we place a 1 before $ x $, the new number is $ 100000 + x $.\n\nThe problem states:\n\n$$\n10x + 1 = 3(100000 + x)\n$$\n\nNow solve the equation:\n\n$$\n10x + 1 = 300000 + 3x\n$$\n\nSubtract $ 3x $ from both sides:\n\n$$\n7x + 1 = 300000\n$$\n\nSubtract 1 from both sides:\n\n$$\n7x = 299999\n$$\n\nDivide both sides by 7:\n\n$$\nx = \\frac{299999}{7} = 42857\n$$\n\nSo the number is **42857**.\n\nCheck the options:\n\n- A) 42857 ✅\n- B) 32456 ❌\n- C) 76523 ❌\n- D) 24567 ❌\n- E) 43566 ❌\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 293
+        }
+      },
+      {
+        "content": "Let the 5-digit number be $ x $.\n\nAccording to the problem:\n\n- If we place a 1 after $ x $, the new number is $ 10x + 1 $.\n- If we place a 1 before $ x $, the new number is $ 100000 + x $.\n\nThe problem states:\n\n$$\n10x + 1 = 3(100000 + x)\n$$\n\nNow solve the equation:\n\n$$\n10x + 1 = 300000 + 3x\n$$\n\nSubtract $ 3x $ from both sides:\n\n$$\n7x + 1 = 300000\n$$\n\nSubtract 1 from both sides:\n\n$$\n7x = 299999\n$$\n\nDivide both sides by 7:\n\n$$\nx = \\frac{299999}{7} = 42857\n$$\n\nSo the number is **42857**.\n\n**Check:**\n\n- With a 1 after: $ 428571 $\n- With a 1 before: $ 142857 $\n- Is $ 428571 = 3 \\times 142857 $?  \n  $ 3 \\times 142857 = 428571 $ ✅\n\n**Justification for each option:**\n\n- **A) 42857** ✅ (Correct answer)\n- **B) 32456** ❌ (Does not satisfy the condition)\n- **C) 76523** ❌ (Does not satisfy the condition)\n- **D) 24567** ❌ (Does not satisfy the condition)\n- **E) 43566** ❌ (Does not satisfy the condition)\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 417
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the 5-digit number be $ x $.\n\n- Placing a **1 after** it gives: $ 10x + 1 $\n- Placing a **1 before** it gives: $ 100000 + x $\n\nAccording to the problem:\n\n$$\n10x + 1 = 3(100000 + x)\n$$\n\nSolving:\n\n$$\n10x + 1 = 300000 + 3x\n$$\n\n$$\n10x - 3x = 300000 - 1\n$$\n\n$$\n7x = 299999\n$$\n\n$$\nx = \\frac{299999}{7} = 42857\n$$\n\nThis matches option **A**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 842,
+          "completion_tokens": 182
+        }
+      },
+      {
+        "content": "Let the 5-digit number be $ x $.\n\n- Placing a **1 after** $ x $ gives $ 10x + 1 $.\n- Placing a **1 before** $ x $ gives $ 100000 + x $.\n\nAccording to the problem:\n\n$$\n10x + 1 = 3(100000 + x)\n$$\n\nSolving:\n\n$$\n10x + 1 = 300000 + 3x\n$$\n$$\n10x - 3x = 300000 - 1\n$$\n$$\n7x = 299999\n$$\n$$\nx = \\frac{299999}{7} = 42857\n$$\n\nCheck the options:\n\n- **A) 42857** ✅ (Matches the solution)\n- **B) 32456** ❌\n- **C) 76523** ❌\n- **D) 24567** ❌\n- **E) 43566** ❌\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 844,
+          "completion_tokens": 259
+        }
+      },
+      {
+        "content": "Both peers correctly set up the equation and solve it step by step. The equation is:\n\n$$\n10x + 1 = 3(100000 + x)\n$$\n\nSimplifying:\n\n$$\n10x + 1 = 300000 + 3x\n$$\n\n$$\n10x - 3x = 300000 - 1\n$$\n\n$$\n7x = 299999\n$$\n\n$$\nx = \\frac{299999}{7} = 42857\n$$\n\nThis matches option **A**. All other options do not satisfy the condition when tested.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 843,
+          "completion_tokens": 154
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

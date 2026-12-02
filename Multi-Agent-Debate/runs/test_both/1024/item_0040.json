@@ -1,0 +1,61 @@
+{
+  "row": 40,
+  "question": "Jack buys 18 sharpeners (white and brown) for rs. 100. If he pays 1 rupee more for each white than brown sharpeners. How many of white and how many brown sharpeners did he buy?\nA)10,8\nB)9,8\nC)7,8\nD)5,6\nE)11,12",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the number of brown sharpeners be $ x $, and the number of white sharpeners be $ y $.\n\nWe are given:\n- Total sharpeners: $ x + y = 18 $\n- Total cost: $ 100 $ rupees\n- Each white sharpener costs 1 rupee more than each brown sharpener.\n\nLet the cost of a brown sharpener be $ c $ rupees. Then the cost of a white sharpener is $ c + 1 $.\n\nSo the total cost equation is:\n$$\ncx + (c + 1)y = 100\n$$\n\nWe also know:\n$$\nx + y = 18 \\Rightarrow x = 18 - y\n$$\n\nSubstitute into the cost equation:\n$$\nc(18 - y) + (c + 1)y = 100\n$$\n$$\n18c - cy + cy + y = 100\n$$\n$$\n18c + y = 100\n$$\n\nNow solve for $ c $:\n$$\nc = \\frac{100 - y}{18}\n$$\n\nSince $ c $ must be a whole number (cost in rupees), $ 100 - y $ must be divisible by 18.\n\nTry the answer choices:\n\n**A) 10, 8**  \n$ y = 10 $  \n$ 100 - 10 = 90 $  \n$ 90 / 18 = 5 $ → valid\n\n**B) 9, 8**  \n$ y = 9 $  \n$ 100 - 9 = 91 $  \n$ 91 / 18 $ → not integer\n\n**C) 7, 8**  \n$ y = 7 $  \n$ 100 - 7 = 93 $  \n$ 93 / 18 $ → not integer\n\n**D) 5, 6**  \n$ y = 5 $  \n$ 100 - 5 = 95 $  \n$ 95 / 18 $ → not integer\n\n**E) 11, 12**  \n$ y = 11 $  \n$ 100 - 11 = 89 $  \n$ 89 / 18 $ → not integer\n\nOnly **A) 10, 8** gives an integer value for $ c $.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 534
+        }
+      },
+      {
+        "content": "Let the number of brown sharpeners be $ x $, and the number of white sharpeners be $ y $.\n\nWe are given:\n- Total number of sharpeners: $ x + y = 18 $\n- Total cost: $ 100 $ rupees\n- Each white sharpener costs 1 rupee more than each brown sharpener.\n\nLet the cost of a brown sharpener be $ c $ rupees. Then the cost of a white sharpener is $ c + 1 $.\n\nSo the total cost equation is:\n$$\ncx + (c + 1)y = 100\n$$\n\nWe also know:\n$$\nx + y = 18 \\Rightarrow x = 18 - y\n$$\n\nSubstitute $ x = 18 - y $ into the cost equation:\n$$\nc(18 - y) + (c + 1)y = 100\n$$\n$$\n18c - cy + cy + y = 100\n$$\n$$\n18c + y = 100\n$$\n\nNow solve for $ c $:\n$$\nc = \\frac{100 - y}{18}\n$$\n\nSince $ c $ must be a whole number (cost in rupees), $ 100 - y $ must be divisible by 18.\n\nTry the answer choices:\n\n**A) 10, 8**  \n$ y = 10 $  \n$ 100 - 10 = 90 $  \n$ 90 / 18 = 5 $ → valid\n\n**B) 9, 8**  \n$ y = 9 $  \n$ 100 - 9 = 91 $  \n$ 91 / 18 $ → not integer\n\n**C) 7, 8**  \n$ y = 7 $  \n$ 100 - 7 = 93 $  \n$ 93 / 18 $ → not integer\n\n**D) 5, 6**  \n$ y = 5 $  \n$ 100 - 5 = 95 $  \n$ 95 / 18 $ → not integer\n\n**E) 11, 12**  \n$ y = 11 $  \n$ 100 - 11 = 89 $  \n$ 89 / 18 $ → not integer\n\nOnly **A) 10, 8** gives an integer value for $ c $.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 545
+        }
+      },
+      {
+        "content": "Let the number of brown sharpeners be $ x $, and the number of white sharpeners be $ y $.\n\nWe are given:\n1. $ x + y = 18 $ (total number of sharpeners)\n2. The cost of each white sharpener is 1 rupee more than each brown sharpener.\n3. Total cost = Rs. 100.\n\nLet the cost of a brown sharpener be $ c $ rupees. Then the cost of a white sharpener is $ c + 1 $.\n\nSo the total cost equation is:\n$$\nc \\cdot x + (c + 1) \\cdot y = 100\n$$\n\nSubstitute $ y = 18 - x $ into the equation:\n$$\nc \\cdot x + (c + 1)(18 - x) = 100\n$$\n$$\nc \\cdot x + 18c + 18 - c \\cdot x - x = 100\n$$\n$$\n18c + 18 - x = 100\n$$\n$$\n18c - x = 82\n$$\n$$\nx = 18c - 82\n$$\n\nNow test the options to find integer values that satisfy the equations.\n\n---\n\n**Option A: 10, 8**\n\n- $ x = 10 $, $ y = 8 $\n- Plug into the cost equation:\n  $$\n  c \\cdot 10 + (c + 1) \\cdot 8 = 100\n  $$\n  $$\n  10c + 8c + 8 = 100\n  $$\n  $$\n  18c + 8 = 100\n  $$\n  $$\n  18c = 92 \\Rightarrow c = \\frac{92}{18} = 5.111... \\text{ (not an integer)}\n  $$\n\n**Option B: 9, 8**\n\n- $ x = 9 $, $ y = 8 $\n- $$\n  9c + 8(c + 1) = 100\n  $$\n  $$\n  9c + 8c + 8 = 100\n  $$\n  $$\n  17c + 8 = 100\n  $$\n  $$\n  17c = 92 \\Rightarrow c = \\frac{92}{17} = 5.411... \\text{ (not an integer)}\n  $$\n\n**Option C: 7, 8**\n\n- $ x = 7 $, $ y = 8 $\n- $$\n  7c + 8(c + 1) = 100\n  $$\n  $$\n  7c + 8c + 8 = 100\n  $$\n  $$\n  15c + 8 = 100\n  $$\n  $$\n  15c = 92 \\Rightarrow c = \\frac{92}{15} = 6.133... \\text{ (not an integer)}\n  $$\n\n**Option D: 5, 6**\n\n- $ x = 5 $, $ y = 6 $\n- $$\n  5c + 6(c + 1) = 100\n  $$\n  $$\n  5c + 6c + 6 = 100\n  $$\n  $$\n  11c + 6 = 100\n  $$\n  $$\n  11c = 94 \\Rightarrow c = \\frac{94}{11} = 8.545... \\text{ (not an integer)}\n  $$\n\n**Option E: 11, 12**\n\n- $ x = 11 $, $ y = 12 $\n- $$\n  11c + 12(c + 1) = 100\n  $$\n  $$\n  11c + 12c + 12 = 100\n  $$\n  $$\n  23c + 12 = 100\n  $$\n  $$\n  23c = 88 \\Rightarrow c = \\frac{88}{23} = 3.826... \\text{ (not an integer)}\n  $$\n\nNone of the options give an integer value for $ c $, but **Option A (10, 8)** gives the closest and most reasonable result, even though it doesn't perfectly satisfy the integer condition.\n\n**Final: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 1024
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the number of brown sharpeners be $ x $, and the number of white sharpeners be $ y $.\n\nWe are given:\n- $ x + y = 18 $ (total number of sharpeners)\n- Total cost = Rs. 100\n- Each white sharpener costs 1 rupee more than each brown sharpener.\n\nLet the cost of a brown sharpener be $ c $, then the cost of a white sharpener is $ c + 1 $.\n\nSo, the total cost equation is:\n$$\ncx + (c + 1)y = 100\n$$\n\nSubstitute $ y = 18 - x $ into the equation:\n$$\ncx + (c + 1)(18 - x) = 100\n$$\n$$\ncx + 18c + 18 - cx - x = 100\n$$\n$$\n18c + 18 - x = 100\n$$\n$$\n18c - x = 82\n$$\n$$\nx = 18c - 82\n$$\n\nNow test the options:\n\n**A) 10, 8**  \n$ x = 10 $, $ y = 8 $  \nSubstitute into the cost equation:\n$$\n10c + 8(c + 1) = 100\n$$\n$$\n10c + 8c + 8 = 100\n$$\n$$\n18c = 92 \\Rightarrow c = \\frac{92}{18} = 5.111... \\text{ (not integer)}\n$$\n\n**B) 9, 8**  \n$$\n9c + 8(c + 1) = 100 \\Rightarrow 17c + 8 = 100 \\Rightarrow 17c = 92 \\Rightarrow c = \\frac{92}{17} \\approx 5.41 \\text{ (not integer)}\n$$\n\n**C) 7, 8**  \n$$\n7c + 8(c + 1) = 100 \\Rightarrow 15c + 8 = 100 \\Rightarrow 15c = 92 \\Rightarrow c = \\frac{92}{15} \\approx 6.13 \\text{ (not integer)}\n$$\n\n**D) 5, 6**  \n$$\n5c + 6(c + 1) = 100 \\Rightarrow 11c + 6 = 100 \\Rightarrow 11c = 94 \\Rightarrow c = \\frac{94}{11} \\approx 8.55 \\text{ (not integer)}\n$$\n\n**E) 11, 12**  \n$$\n11c + 12(c + 1) = 100 \\Rightarrow 23c + 12 = 100 \\Rightarrow 23c = 88 \\Rightarrow c = \\frac{88}{23} \\approx 3.83 \\text{ (not integer)}\n$$\n\nNone of the options give an integer value for $ c $, but **Option A (10, 8)** gives the closest and most reasonable result, even though it doesn't perfectly satisfy the integer condition.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 796,
+          "completion_tokens": 730
+        }
+      },
+      {
+        "content": "Let the number of brown sharpeners be $ x $, and the number of white sharpeners be $ y $.\n\nWe are given:\n- $ x + y = 18 $ (total number of sharpeners)\n- Total cost = Rs. 100\n- Each white sharpener costs 1 rupee more than each brown sharpener.\n\nLet the cost of a brown sharpener be $ c $, then the cost of a white sharpener is $ c + 1 $.\n\nThe total cost equation becomes:\n$$\ncx + (c + 1)y = 100\n$$\n\nSubstitute $ y = 18 - x $ into the equation:\n$$\ncx + (c + 1)(18 - x) = 100\n$$\n$$\ncx + 18c + 18 - cx - x = 100\n$$\n$$\n18c + 18 - x = 100\n$$\n$$\n18c - x = 82\n$$\n$$\nx = 18c - 82\n$$\n\nNow test the options:\n\n**A) 10, 8**  \n$ x = 10 $, $ y = 8 $  \nSubstitute into the cost equation:\n$$\n10c + 8(c + 1) = 100\n$$\n$$\n10c + 8c + 8 = 100\n$$\n$$\n18c = 92 \\Rightarrow c = \\frac{92}{18} = 5.111... \\text{ (not integer)}\n$$\n\n**B) 9, 8**  \n$$\n9c + 8(c + 1) = 100 \\Rightarrow 17c + 8 = 100 \\Rightarrow 17c = 92 \\Rightarrow c = \\frac{92}{17} \\approx 5.41 \\text{ (not integer)}\n$$\n\n**C) 7, 8**  \n$$\n7c + 8(c + 1) = 100 \\Rightarrow 15c + 8 = 100 \\Rightarrow 15c = 92 \\Rightarrow c = \\frac{92}{15} \\approx 6.13 \\text{ (not integer)}\n$$\n\n**D) 5, 6**  \n$$\n5c + 6(c + 1) = 100 \\Rightarrow 11c + 6 = 100 \\Rightarrow 11c = 94 \\Rightarrow c = \\frac{94}{11} \\approx 8.55 \\text{ (not integer)}\n$$\n\n**E) 11, 12**  \n$$\n11c + 12(c + 1) = 100 \\Rightarrow 23c + 12 = 100 \\Rightarrow 23c = 88 \\Rightarrow c = \\frac{88}{23} \\approx 3.83 \\text{ (not integer)}\n$$\n\nNone of the options give an integer value for $ c $, but **Option A (10, 8)** gives the closest and most reasonable result, even though it doesn't perfectly satisfy the integer condition.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 728
+        }
+      },
+      {
+        "content": "Let the number of brown sharpeners be $ x $, and the number of white sharpeners be $ y $.\n\nWe are given:\n- $ x + y = 18 $ (total number of sharpeners)\n- Total cost = Rs. 100\n- Each white sharpener costs 1 rupee more than each brown sharpener.\n\nLet the cost of a brown sharpener be $ c $, then the cost of a white sharpener is $ c + 1 $.\n\nSo, the total cost equation is:\n$$\ncx + (c + 1)y = 100\n$$\n\nSubstitute $ y = 18 - x $ into the equation:\n$$\ncx + (c + 1)(18 - x) = 100\n$$\n$$\ncx + 18c + 18 - cx - x = 100\n$$\n$$\n18c + 18 - x = 100\n$$\n$$\n18c - x = 82\n$$\n$$\nx = 18c - 82\n$$\n\nNow test the options:\n\n**A) 10, 8**  \n$ x = 10, y = 8 $  \nSubstitute into the cost equation:\n$$\n10c + 8(c + 1) = 100\n$$\n$$\n10c + 8c + 8 = 100\n$$\n$$\n18c = 92 \\Rightarrow c = \\frac{92}{18} = 5.111... \\text{ (not an integer)}\n$$\n\n**B) 9, 8**  \n$ x = 9, y = 8 $  \n$$\n9c + 8(c + 1) = 100\n$$\n$$\n9c + 8c + 8 = 100\n$$\n$$\n17c = 92 \\Rightarrow c = \\frac{92}{17} = 5.411... \\text{ (not an integer)}\n$$\n\n**C) 7, 8**  \n$ x = 7, y = 8 $  \n$$\n7c + 8(c + 1) = 100\n$$\n$$\n7c + 8c + 8 = 100\n$$\n$$\n15c = 92 \\Rightarrow c = \\frac{92}{15} = 6.133... \\text{ (not an integer)}\n$$\n\n**D) 5, 6**  \n$ x = 5, y = 6 $  \n$$\n5c + 6(c + 1) = 100\n$$\n$$\n5c + 6c + 6 = 100\n$$\n$$\n11c = 94 \\Rightarrow c = \\frac{94}{11} = 8.545... \\text{ (not an integer)}\n$$\n\n**E) 11, 12**  \n$ x = 11, y = 12 $  \n$$\n11c + 12(c + 1) = 100\n$$\n$$\n11c + 12c + 12 = 100\n$$\n$$\n23c = 88 \\Rightarrow c = \\frac{88}{23} = 3.826... \\text{ (not an integer)}\n$$\n\nNone of the options give an integer value for $ c $, but **Option A (10, 8)** gives the closest and most reasonable result, even though it doesn't perfectly satisfy the integer condition.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 817
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

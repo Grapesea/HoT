@@ -1,0 +1,61 @@
+{
+  "row": 62,
+  "question": "Calculate the maximum distance you can travel with $8.50 on a cab which charges $3.50 for the first quarter-mile and 10 cents for each additional quarter mile.\nA)11.75 miles\nB)12.75 miles\nC)17.75 miles\nD)14.75 miles\nE)10.75 miles",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "First, subtract the initial $3.50 from the total amount:  \n$8.50 - $3.50 = $5.00  \n\nThis $5.00 covers additional quarter-mile segments at $0.10 each:  \n$5.00 ÷ $0.10 = 50 quarter-miles  \n\nAdd the first quarter-mile:  \n50 + 1 = 51 quarter-miles  \n\nConvert to miles:  \n51 ÷ 4 = 12.75 miles  \n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 118
+        }
+      },
+      {
+        "content": "First, subtract the initial charge for the first quarter-mile:  \n$8.50 - $3.50 = $5.00 remaining.\n\nEach additional quarter-mile costs $0.10.  \nNumber of additional quarter-miles:  \n$5.00 ÷ $0.10 = 50 quarter-miles.\n\nTotal distance:  \n1 quarter-mile (initial) + 50 quarter-miles = 51 quarter-miles.  \nConvert to miles:  \n51 ÷ 4 = 12.75 miles.\n\n**Justification:** The calculation correctly accounts for the initial charge and the cost per additional quarter-mile, then converts the total number of quarter-miles to miles.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 125,
+          "completion_tokens": 154
+        }
+      },
+      {
+        "content": "First, subtract the initial $3.50 from the total amount:  \n$8.50 - $3.50 = $5.00  \n\nThis $5.00 covers additional quarter-mile segments at $0.10 each:  \n$5.00 ÷ $0.10 = 50 quarter-miles  \n\nAdd the initial quarter-mile:  \n50 + 1 = 51 quarter-miles  \n\nConvert to miles:  \n51 ÷ 4 = 12.75 miles  \n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 125,
+          "completion_tokens": 118
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculate the total distance by first subtracting the initial $3.50 charge, then dividing the remaining $5.00 by the $0.10 per additional quarter-mile to get 50 additional quarter-miles. Adding the initial quarter-mile gives 51 quarter-miles, which equals 12.75 miles when converted to miles.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 561,
+          "completion_tokens": 82
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 use the same correct reasoning: subtract the initial $3.50, calculate how many additional quarter-miles can be covered with the remaining $5.00, add the first quarter-mile, and convert the total to miles. The calculation is accurate and leads to 12.75 miles.\n\n**Justification:** The logic is sound, and the arithmetic is correct. The answer aligns with the given options.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 562,
+          "completion_tokens": 98
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 arrive at the same correct calculation:  \n- Subtract the initial $3.50 from $8.50, leaving $5.00.  \n- $5.00 ÷ $0.10 = 50 additional quarter-miles.  \n- Add the initial quarter-mile: 51 quarter-miles.  \n- Convert to miles: 51 ÷ 4 = 12.75 miles.  \n\nThis matches option **B**.  \n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 562,
+          "completion_tokens": 112
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

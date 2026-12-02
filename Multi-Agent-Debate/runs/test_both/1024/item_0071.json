@@ -1,0 +1,61 @@
+{
+  "row": 71,
+  "question": "The bus fare for two persons for travelling between Agra and Aligarh id four-thirds the train fare between the same places for one person. The total fare paid by 6 persons travelling by bus and 8 persons travelling by train between the two places is Rs.1512. Find the train fare between the two places for one person?\nA)126\nB)77\nC)88\nD)66\nE)54",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the train fare for one person be **x**.\n\nThen, the bus fare for **two persons** is $\\frac{4}{3}x$.\n\nSo, the **bus fare for one person** is $\\frac{2}{3}x$.\n\nNow, the total fare paid by:\n\n- 6 persons by bus: $6 \\times \\frac{2}{3}x = 4x$\n- 8 persons by train: $8 \\times x = 8x$\n\nTotal fare = $4x + 8x = 12x$\n\nGiven: $12x = 1512$\n\nSo, $x = \\frac{1512}{12} = 126$\n\n**Answer: A) 126**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 137,
+          "completion_tokens": 168
+        }
+      },
+      {
+        "content": "Let the train fare for one person be **x**.\n\nThen, the bus fare for **two persons** is **(4/3)x**.\n\nSo, the **bus fare for one person** is **(2/3)x**.\n\nNow, we are told:\n\n- 6 persons travel by bus → total bus fare = 6 × (2/3)x = 4x\n- 8 persons travel by train → total train fare = 8 × x = 8x\n- Total fare = Rs. 1512\n\nSo:\n\n$$\n4x + 8x = 1512 \\\\\n12x = 1512 \\\\\nx = \\frac{1512}{12} = 126\n$$\n\n**Justification:** The calculation is consistent with the given ratio and total fare. The train fare for one person is Rs. 126.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 138,
+          "completion_tokens": 196
+        }
+      },
+      {
+        "content": "Let the train fare for one person be **x**.\n\nThen, the bus fare for **two persons** is **(4/3)x**.\n\nSo, the bus fare for **one person** is **(2/3)x**.\n\nNow, the total fare paid by:\n\n- 6 persons by bus = 6 × (2/3)x = 4x  \n- 8 persons by train = 8 × x = 8x\n\nTotal fare = 4x + 8x = 12x\n\nGiven that total fare = Rs. 1512:\n\n$$\n12x = 1512 \\Rightarrow x = \\frac{1512}{12} = 126\n$$\n\n**Train fare for one person = 126**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 138,
+          "completion_tokens": 173
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have correctly set up the problem and solved it step by step. The key steps are:\n\n- Let the train fare for one person be **x**.\n- Bus fare for two persons is $\\frac{4}{3}x$, so for one person it is $\\frac{2}{3}x$.\n- Total bus fare for 6 persons: $6 \\times \\frac{2}{3}x = 4x$\n- Total train fare for 8 persons: $8 \\times x = 8x$\n- Total fare: $4x + 8x = 12x = 1512$\n- Solving: $x = \\frac{1512}{12} = 126$\n\n**Justification:** The calculations are consistent and follow logically from the given information.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 721,
+          "completion_tokens": 178
+        }
+      },
+      {
+        "content": "The problem gives a ratio between bus fare for two persons and train fare for one person. The calculations correctly derive the bus fare per person as $\\frac{2}{3}x$ and use it to compute the total fare. The algebra is consistent and leads to $x = 126$, which matches the given total fare.\n\n**Justification:** The logic and calculations are correct, and the answer aligns with the given data.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 93
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 have correctly set up the problem and solved it step by step. The logic is sound: the bus fare for two persons is given as four-thirds of the train fare for one person, so the bus fare for one person is two-thirds of the train fare. Using this, the total fare for 6 bus passengers and 8 train passengers is calculated as 4x + 8x = 12x, which equals 1512. Solving for x gives 126.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 114
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

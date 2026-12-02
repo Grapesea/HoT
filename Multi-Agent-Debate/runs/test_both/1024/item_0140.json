@@ -1,0 +1,61 @@
+{
+  "row": 140,
+  "question": "A sporting goods store carries only yellow and white golf balls. At the beginning of the day it had 600 golf balls in stock, and by the end of the day it had sold 80% of its inventory of golf balls. If the store sold an equal number of yellow and white golf balls, and in doing so sold all of its white golf balls, how many yellow golf balls did the store have to begin the day?\nA)80\nB)120\nC)240\nD)320\nE)360",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let's solve this step by step.\n\n- Total golf balls at the beginning of the day: **600**\n- The store sold **80%** of its inventory, so it sold:  \n  $ 0.8 \\times 600 = 480 $ golf balls.\n\n- It sold **all of its white golf balls**, and an **equal number of yellow and white** golf balls.\n\nLet the number of **white golf balls** be $ W $, and the number of **yellow golf balls** be $ Y $.\n\nWe are told:\n- $ W + Y = 600 $ (total inventory)\n- The store sold all white balls: $ W $ balls sold\n- It sold an equal number of yellow balls: $ W $ yellow balls sold\n- Total sold: $ W + W = 2W = 480 $\n\nSo:\n$$\n2W = 480 \\Rightarrow W = 240\n$$\n\nNow substitute into the total:\n$$\nW + Y = 600 \\Rightarrow 240 + Y = 600 \\Rightarrow Y = 360\n$$\n\n**Answer: 360 yellow golf balls**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 159,
+          "completion_tokens": 260
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step:\n\n1. **Total inventory at the beginning of the day**: 600 golf balls  \n2. **Percentage sold by the end of the day**: 80%  \n   - So, the number of golf balls sold = 80% of 600 = $0.8 \\times 600 = 480$  \n   - Therefore, the number of golf balls remaining = $600 - 480 = 120$\n\n3. **It is stated that the store sold all of its white golf balls**, and **sold an equal number of yellow and white golf balls**.\n\n   - Let the number of white golf balls be $W$.  \n   - Since all white golf balls were sold, $W = 480 / 2 = 240$ (because equal number of yellow and white were sold).\n\n4. **Total inventory = yellow + white**  \n   - So, yellow golf balls = $600 - W = 600 - 240 = 360$\n\n**Check units and assumptions**:  \n- Units are consistent (all in golf balls).  \n- Assumption that the store sold all white balls and equal numbers of yellow and white is valid and used in the calculation.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 160,
+          "completion_tokens": 281
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step:\n\n- The store started with **600 golf balls**.\n- By the end of the day, it had sold **80%** of its inventory, so it sold:\n  $$\n  0.8 \\times 600 = 480 \\text{ golf balls}\n  $$\n- It sold an **equal number of yellow and white golf balls**.\n- It **sold all of its white golf balls**.\n\nLet’s define:\n- Let $ W $ be the number of **white golf balls**.\n- Let $ Y $ be the number of **yellow golf balls**.\n\nWe know:\n$$\nW + Y = 600 \\quad \\text{(total balls)}\n$$\n$$\n\\text{Sold: } \\frac{W}{2} + \\frac{Y}{2} = 480 \\quad \\text{(since equal number of yellow and white were sold)}\n$$\n$$\nW = \\text{all white balls were sold} \\Rightarrow \\frac{W}{2} = W \\Rightarrow \\text{This implies } W = 0 \\text{ or } W = 2W \\Rightarrow W = 0 \\text{ (contradiction)}\n$$\n\nWait — this suggests a misinterpretation. Let's re-express the key point:\n\n- The store **sold all of its white golf balls**, and **sold an equal number of yellow and white golf balls**.\n\nSo:\n- Let $ W $ be the number of **white golf balls**.\n- Since all white balls were sold, and the number of yellow balls sold equals the number of white balls sold, then:\n  $$\n  \\text{Yellow balls sold} = W\n  $$\n- Total balls sold = $ W + W = 2W = 480 $\n  $$\n  \\Rightarrow W = 240\n  $$\n- Total balls = $ W + Y = 600 \\Rightarrow 240 + Y = 600 \\Rightarrow Y = 360 $\n\nSo the store had **360 yellow golf balls** at the beginning of the day.\n\n**Answer: E) 360**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 160,
+          "completion_tokens": 471
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let’s recheck the logic:\n\n- Total balls at the start: **600**\n- 80% sold = **480 balls sold**\n- All white balls were sold, and an **equal number of yellow and white** were sold.\n- Let white balls sold = **W**, then yellow balls sold = **W**\n- Total sold = **W + W = 2W = 480** → **W = 240**\n- So, white balls = **240** (since all were sold)\n- Therefore, yellow balls = **600 - 240 = 360**\n\n**Answer: 360 yellow golf balls**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 772,
+          "completion_tokens": 150
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly break down the problem and arrive at the same conclusion: the store had **360 yellow golf balls** at the beginning of the day.\n\n- Total balls = 600  \n- 80% sold = 480 balls sold  \n- All white balls were sold, and an equal number of yellow balls were sold  \n- So, white balls sold = yellow balls sold = 240  \n- Therefore, yellow balls at the start = 360  \n\n**Short justification**: The store sold 480 balls in total, with equal numbers of yellow and white. Since all white balls were sold, the remaining 240 sold must be yellow, leaving 360 yellow balls in stock at the start.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 166
+        }
+      },
+      {
+        "content": "Both peers correctly calculate that the store sold 480 golf balls (80% of 600), and since all white balls were sold and an equal number of yellow balls were sold, 240 white and 240 yellow balls were sold. This means the store originally had 240 white balls and 360 yellow balls.\n\n**Justification**: Total balls = 600. If all white balls were sold (W) and 240 yellow balls were sold, then W = 240. Therefore, yellow balls = 600 - 240 = 360.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 139
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

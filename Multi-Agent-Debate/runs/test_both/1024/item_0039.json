@@ -1,0 +1,61 @@
+{
+  "row": 39,
+  "question": "An aeroplane flies along the four sides of a square at the speeds of 200, 400, 600 and 800km/hr. Find the average speed of the plane around the field?\nA)384\nB)562\nC)458\nD)156\nE)452",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "To find the **average speed** of the plane around the square, we use the formula:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$\n\nLet the side of the square be $ s $ km.\n\n### Step 1: Total distance\nThe plane travels along 4 sides of the square:\n$$\n\\text{Total distance} = 4s\n$$\n\n### Step 2: Total time\nTime = Distance / Speed\n\n- Time for first side: $ \\frac{s}{200} $\n- Time for second side: $ \\frac{s}{400} $\n- Time for third side: $ \\frac{s}{600} $\n- Time for fourth side: $ \\frac{s}{800} $\n\n$$\n\\text{Total time} = \\frac{s}{200} + \\frac{s}{400} + \\frac{s}{600} + \\frac{s}{800}\n$$\n\nFactor out $ s $:\n\n$$\n\\text{Total time} = s \\left( \\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800} \\right)\n$$\n\nFind a common denominator (LCM of 200, 400, 600, 800 is 2400):\n\n$$\n\\frac{1}{200} = \\frac{12}{2400}, \\quad \\frac{1}{400} = \\frac{6}{2400}, \\quad \\frac{1}{600} = \\frac{4}{2400}, \\quad \\frac{1}{800} = \\frac{3}{2400}\n$$\n\n$$\n\\text{Total time} = s \\left( \\frac{12 + 6 + 4 + 3}{2400} \\right) = s \\left( \\frac{25}{2400} \\right)\n$$\n\n### Step 3: Average speed\n\n$$\n\\text{Average speed} = \\frac{4s}{s \\cdot \\frac{25}{2400}} = \\frac{4}{\\frac{25}{2400}} = 4 \\cdot \\frac{2400}{25} = \\frac{9600}{25} = 384\n$$\n\n### ✅ Final Answer:\n**A) 384**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 567
+        }
+      },
+      {
+        "content": "To find the **average speed** of the plane, we need to consider the **total distance** traveled and the **total time** taken.\n\nLet the side length of the square be $ s $ km.\n\n### Step 1: Total Distance\nThe plane travels along **four sides** of a square, so the total distance is:\n$$\n\\text{Total Distance} = 4s\n$$\n\n### Step 2: Time Taken for Each Side\n- Time for first side: $ \\frac{s}{200} $\n- Time for second side: $ \\frac{s}{400} $\n- Time for third side: $ \\frac{s}{600} $\n- Time for fourth side: $ \\frac{s}{800} $\n\n### Step 3: Total Time\n$$\n\\text{Total Time} = \\frac{s}{200} + \\frac{s}{400} + \\frac{s}{600} + \\frac{s}{800}\n$$\n\nFactor out $ s $:\n$$\n\\text{Total Time} = s \\left( \\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800} \\right)\n$$\n\nFind a common denominator (LCM of 200, 400, 600, 800 is 2400):\n$$\n\\frac{1}{200} = \\frac{12}{2400}, \\quad \\frac{1}{400} = \\frac{6}{2400}, \\quad \\frac{1}{600} = \\frac{4}{2400}, \\quad \\frac{1}{800} = \\frac{3}{2400}\n$$\n\n$$\n\\text{Total Time} = s \\left( \\frac{12 + 6 + 4 + 3}{2400} \\right) = s \\left( \\frac{25}{2400} \\right) = \\frac{25s}{2400}\n$$\n\n### Step 4: Average Speed\n$$\n\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{4s}{\\frac{25s}{2400}} = \\frac{4 \\times 2400}{25} = \\frac{9600}{25} = 384 \\text{ km/hr}\n$$\n\n### FINAL: A",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 566
+        }
+      },
+      {
+        "content": "To find the **average speed** of the plane around the square, we need to consider the **total distance** traveled and the **total time** taken.\n\nLet the **side of the square** be $ x $ km.\n\n### Step 1: Total Distance\nThe plane travels along **four sides** of the square, so:\n$$\n\\text{Total Distance} = 4x\n$$\n\n### Step 2: Time Taken for Each Side\n- Time for first side: $ \\frac{x}{200} $\n- Time for second side: $ \\frac{x}{400} $\n- Time for third side: $ \\frac{x}{600} $\n- Time for fourth side: $ \\frac{x}{800} $\n\n$$\n\\text{Total Time} = \\frac{x}{200} + \\frac{x}{400} + \\frac{x}{600} + \\frac{x}{800}\n$$\n\n### Step 3: Average Speed\n$$\n\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{4x}{\\frac{x}{200} + \\frac{x}{400} + \\frac{x}{600} + \\frac{x}{800}}\n$$\n\nFactor out $ x $ from numerator and denominator:\n$$\n\\text{Average Speed} = \\frac{4}{\\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800}}\n$$\n\nNow compute the denominator:\n$$\n\\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800} = \\frac{12 + 6 + 4 + 3}{2400} = \\frac{25}{2400}\n$$\n\n$$\n\\text{Average Speed} = \\frac{4}{\\frac{25}{2400}} = 4 \\times \\frac{2400}{25} = \\frac{9600}{25} = 384\n$$\n\n### Final Answer:\n**A) 384**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 502
+        }
+      }
+    ],
+    [
+      {
+        "content": "The average speed is calculated as total distance divided by total time. Let the side of the square be $ s $ km. The total distance is $ 4s $ km. The time taken for each side is $ \\frac{s}{200} + \\frac{s}{400} + \\frac{s}{600} + \\frac{s}{800} $. Simplifying the time:\n\n$$\n\\frac{s}{200} + \\frac{s}{400} + \\frac{s}{600} + \\frac{s}{800} = s \\left( \\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800} \\right)\n$$\n\nFinding a common denominator (2400):\n\n$$\n\\frac{12 + 6 + 4 + 3}{2400} = \\frac{25}{2400}\n$$\n\nSo total time is $ s \\cdot \\frac{25}{2400} $. Then:\n\n$$\n\\text{Average speed} = \\frac{4s}{s \\cdot \\frac{25}{2400}} = \\frac{4}{\\frac{25}{2400}} = 4 \\cdot \\frac{2400}{25} = \\frac{9600}{25} = 384\n$$\n\n**Justification**: The average speed is calculated correctly by summing the time taken for each side and dividing the total distance by the total time.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 809,
+          "completion_tokens": 354
+        }
+      },
+      {
+        "content": "The average speed is calculated as total distance divided by total time. Since the plane travels equal distances (each side of the square) at different speeds, we calculate the total time taken for each side and then use the formula:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}} = \\frac{4s}{\\frac{s}{200} + \\frac{s}{400} + \\frac{s}{600} + \\frac{s}{800}} = \\frac{4}{\\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800}}\n$$\n\nSimplifying the denominator:\n\n$$\n\\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800} = \\frac{12 + 6 + 4 + 3}{2400} = \\frac{25}{2400}\n$$\n\n$$\n\\text{Average speed} = \\frac{4}{\\frac{25}{2400}} = 4 \\times \\frac{2400}{25} = \\frac{9600}{25} = 384\n$$\n\n**Justification:** The calculation correctly accounts for the total distance and total time, using harmonic mean principles for varying speeds over equal distances.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 810,
+          "completion_tokens": 331
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the formula for average speed:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$\n\nThey assume the side of the square is $ s $ km, and calculate the total time taken for each side as:\n\n$$\n\\frac{s}{200} + \\frac{s}{400} + \\frac{s}{600} + \\frac{s}{800}\n$$\n\nFactoring out $ s $, the total time becomes:\n\n$$\ns \\left( \\frac{1}{200} + \\frac{1}{400} + \\frac{1}{600} + \\frac{1}{800} \\right) = s \\left( \\frac{12 + 6 + 4 + 3}{2400} \\right) = s \\cdot \\frac{25}{2400}\n$$\n\nTotal distance is $ 4s $, so:\n\n$$\n\\text{Average speed} = \\frac{4s}{s \\cdot \\frac{25}{2400}} = \\frac{4}{\\frac{25}{2400}} = 4 \\cdot \\frac{2400}{25} = \\frac{9600}{25} = 384\n$$\n\nBoth methods are consistent and correct.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 810,
+          "completion_tokens": 313
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

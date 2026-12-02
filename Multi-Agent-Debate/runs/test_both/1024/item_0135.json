@@ -1,0 +1,61 @@
+{
+  "row": 135,
+  "question": "If there are 5,000 voters out of which 20% are not eligible to vote and there are two candidates contesting. The winning candidate won by 15% of the votes. What is the total number of votes he got ?\nA)3267\nB)2678\nC)2797\nD)2300\nE)2781",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "First, calculate the number of eligible voters:\n\n- Total voters = 5,000  \n- 20% are not eligible → 80% are eligible  \n- Eligible voters = 5,000 × 0.8 = **4,000**\n\nLet the total votes cast = 4,000 (since only eligible voters can vote).\n\nLet the winning candidate get **x** votes, and the losing candidate get **(4,000 - x)** votes.\n\nThe winning candidate won by 15% of the total votes:\n\n$$\nx - (4,000 - x) = 0.15 \\times 4,000 = 600\n$$\n\n$$\n2x - 4,000 = 600\n$$\n\n$$\n2x = 4,600\n$$\n\n$$\nx = 2,300\n$$\n\n**Answer: D) 2300**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 128,
+          "completion_tokens": 217
+        }
+      },
+      {
+        "content": "First, let's check the units and assumptions:\n\n- Total voters = 5,000 (assumed to be the total number of people who were registered or present, not necessarily all eligible).\n- 20% are **not eligible** to vote → So, eligible voters = 80% of 5,000 = 4,000.\n- There are **two candidates**.\n- The **winning candidate won by 15% of the votes** → This means the margin of victory is 15% of the **eligible votes** (i.e., 4,000).\n\nLet’s denote:\n- Total eligible votes = 4,000\n- Let the winning candidate get **x** votes.\n- The losing candidate gets **x - 15% of 4,000** = **x - 600** votes.\n\nSince total votes = x + (x - 600) = 2x - 600 = 4,000  \nSolving:  \n2x = 4,600  \nx = 2,300\n\nSo, the winning candidate got **2,300 votes**.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 129,
+          "completion_tokens": 264
+        }
+      },
+      {
+        "content": "First, calculate the number of eligible voters:\n\n- Total voters = 5,000  \n- 20% are not eligible → 80% are eligible  \n- Eligible voters = 5,000 × 0.80 = **4,000**\n\nLet the total votes cast = 4,000 (since only eligible voters can vote).\n\nLet the winning candidate get **x** votes, and the losing candidate get **(4,000 - x)** votes.\n\nThe winning candidate won by 15% of the total votes:\n\n- 15% of 4,000 = 0.15 × 4,000 = **600 votes**\n\nSo:\n- x - (4,000 - x) = 600  \n- 2x - 4,000 = 600  \n- 2x = 4,600  \n- x = 2,300\n\n**Total votes the winning candidate got = 2,300**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 129,
+          "completion_tokens": 232
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculated the number of eligible voters as 4,000 (80% of 5,000). They also correctly interpreted the 15% margin of victory as 15% of the total eligible votes (4,000), which equals 600 votes.\n\nUsing the equation:  \n**x - (4,000 - x) = 600**  \nSolving gives **x = 2,300**.\n\nThis matches the answer **D) 2300**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 825,
+          "completion_tokens": 122
+        }
+      },
+      {
+        "content": "All the peer solutions correctly calculate the number of eligible voters as 4,000 (80% of 5,000). They also correctly interpret the 15% margin of victory as 15% of the total eligible votes (4,000), which equals 600 votes.\n\nThe equation $ x - (4,000 - x) = 600 $ is set up properly, leading to $ x = 2,300 $, which matches option D.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 116
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the number of eligible voters as 4,000 (80% of 5,000). They also correctly interpret the 15% margin of victory as 15% of the total eligible votes (4,000), which equals 600 votes.\n\nPeer 1 sets up the equation:  \n**x - (4,000 - x) = 600**  \nSolving gives **x = 2,300**.\n\nPeer 2 uses a slightly different formulation but arrives at the same result:  \n**x + (x - 600) = 4,000**  \nSolving also gives **x = 2,300**.\n\nBoth methods are valid and consistent.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 169
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 209,
+  "question": "Shweta rides at the rate of 10 km per hour but stops for 10 minutes to take rest at the end of every 15 km. How many hours will she take to cover 100 km\nA)9 hours.\nB)10 hours.\nC)11 hours.\nD)12 hours.\nE)13 hours.",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To solve this, we calculate the time Shweta takes to cover 100 km, including rest periods.\n\n- She rides **15 km** at **10 km/h**, so time taken for 15 km = $ \\frac{15}{10} = 1.5 $ hours.\n- She rests for **10 minutes** (or $ \\frac{1}{6} $ hour) after every 15 km.\n\nNow, we calculate how many such segments of 15 km are in 100 km:\n\n- $ \\frac{100}{15} = 6 $ full segments of 15 km, with **6 rest periods**.\n- The last segment (the 7th segment) is only 10 km, so **no rest** after that.\n\n**Total riding time** = $ 6 \\times 1.5 = 9 $ hours  \n**Total rest time** = $ 6 \\times \\frac{1}{6} = 1 $ hour  \n**Total time** = $ 9 + 1 = 10 $ hours\n\n**Answer: B) 10 hours**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 118,
+          "completion_tokens": 250
+        }
+      },
+      {
+        "content": "To solve this, we need to calculate the total time Shweta takes to cover 100 km, including her rest periods.\n\n### Step 1: Time to cover 15 km\nShe rides at 10 km/h, so time to cover 15 km is:\n$$\n\\frac{15}{10} = 1.5 \\text{ hours}\n$$\n\n### Step 2: Rest time\nShe rests for 10 minutes (or $ \\frac{1}{6} $ hour) after every 15 km.\n\n### Step 3: Number of rest periods\nShe covers 100 km. Since she rests **after** every 15 km, the number of rest periods is:\n$$\n\\left\\lfloor \\frac{100}{15} \\right\\rfloor = 6 \\text{ rest periods}\n$$\n(Note: She doesn't rest after the last segment if it's less than 15 km.)\n\n### Step 4: Total riding time\nShe covers 100 km at 10 km/h:\n$$\n\\frac{100}{10} = 10 \\text{ hours}\n$$\n\n### Step 5: Total rest time\n$$\n6 \\times \\frac{1}{6} = 1 \\text{ hour}\n$$\n\n### Step 6: Total time\n$$\n10 \\text{ hours (riding)} + 1 \\text{ hour (resting)} = 11 \\text{ hours}\n$$\n\n**Justification:** We calculated the riding time and rest time separately, accounting for the number of rest periods based on the distance covered.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 357
+        }
+      },
+      {
+        "content": "To calculate the total time Shweta takes to cover 100 km, we need to consider both the time she spends riding and the time she spends resting.\n\n### Step 1: Time to ride 100 km at 10 km/h\n- Distance = 100 km\n- Speed = 10 km/h\n- Time = Distance / Speed = 100 / 10 = **10 hours**\n\n### Step 2: Number of rest stops\n- She rests after every **15 km**.\n- Total distance = 100 km\n- Number of rest stops = Total distance / Distance per rest stop = 100 / 15 = **6.66**, so she rests **6 times** (after 15, 30, 45, 60, 75, and 90 km).\n\n### Step 3: Total rest time\n- Each rest stop = 10 minutes\n- Total rest time = 6 × 10 = **60 minutes = 1 hour**\n\n### Step 4: Total time\n- Riding time = 10 hours\n- Rest time = 1 hour\n- **Total time = 10 + 1 = 11 hours**\n\n### Final Answer:\n**C) 11 hours**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 286
+        }
+      }
+    ],
+    [
+      {
+        "content": "Shweta rides at 10 km/h and rests for 10 minutes after every 15 km.\n\n- She covers **15 km** in **1.5 hours**.\n- She rests **after every 15 km**, so for **100 km**, she completes **6 full 15 km segments** (90 km), and then **10 km** (final segment).\n- She rests **after each of the first 6 segments**, so **6 rest periods** of 10 minutes = **1 hour**.\n- Time to ride 90 km = $ 6 \\times 1.5 = 9 $ hours.\n- Time to ride final 10 km = $ \\frac{10}{10} = 1 $ hour.\n- Total riding time = $ 9 + 1 = 10 $ hours.\n- Total rest time = 1 hour.\n- **Total time = 10 + 1 = 11 hours**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 746,
+          "completion_tokens": 215
+        }
+      },
+      {
+        "content": "Let's recheck the logic carefully:\n\n- Shweta rides **10 km/h** and **rests 10 minutes** after every **15 km**.\n- To cover **100 km**, she will complete **6 full 15 km segments** (90 km), and then a **final 10 km segment** (10 km).\n- For the **first 6 segments**, she rests **after each**, so **6 rest periods** of 10 minutes each = **60 minutes = 1 hour**.\n- For the **final 10 km**, she **does not rest** after it.\n- Time to ride **15 km** = $ \\frac{15}{10} = 1.5 $ hours → 6 segments = $ 6 \\times 1.5 = 9 $ hours.\n- Time to ride **10 km** = $ \\frac{10}{10} = 1 $ hour.\n- **Total riding time** = $ 9 + 1 = 10 $ hours.\n- **Total rest time** = 1 hour.\n- **Total time** = $ 10 + 1 = 11 $ hours.\n\n**Justification:** The final 10 km segment does not require a rest, so only 6 rest periods are counted. Total time is 11 hours.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 747,
+          "completion_tokens": 297
+        }
+      },
+      {
+        "content": "Let's analyze the problem carefully:\n\n- Shweta rides at **10 km/h**.\n- She **rests for 10 minutes** after every **15 km**.\n- We need to find the **total time** to cover **100 km**.\n\n### Step 1: Calculate how many full 15 km segments she completes\n- $ \\frac{100}{15} = 6 $ full segments (90 km), with **10 km remaining**.\n\n### Step 2: Time to ride 15 km\n- $ \\frac{15}{10} = 1.5 $ hours per segment.\n\n### Step 3: Total riding time\n- $ 6 \\times 1.5 = 9 $ hours for the full segments.\n- The last 10 km is also ridden at 10 km/h: $ \\frac{10}{10} = 1 $ hour.\n- **Total riding time = 9 + 1 = 10 hours**\n\n### Step 4: Total rest time\n- She rests **after** every 15 km, so after **6 segments**, she rests **6 times**.\n- $ 6 \\times 10 = 60 $ minutes = **1 hour**.\n\n### Step 5: Total time\n- Riding time = 10 hours\n- Rest time = 1 hour\n- **Total time = 10 + 1 = 11 hours**\n\n### Final Answer:\n**C) 11 hours**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 747,
+          "completion_tokens": 332
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

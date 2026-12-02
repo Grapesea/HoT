@@ -1,0 +1,61 @@
+{
+  "row": 173,
+  "question": "Tires of a certain brand, when purchased new, last for four years. A customer can choose to purchase the new tires at a cost of $180 per tire or can have his current tires repaired at a cost of $40 per tire, a repair that will make the current tires last for one additional year. The average cost per year of the new tires is what percent greater than the cost of repairing the current tires?\nA)8%\nB)10%\nC)12.5%\nD)16.7%\nE)25%",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "To solve this, we compare the **average annual cost** of the two options:\n\n---\n\n### **Option 1: Buy new tires**\n- Cost: $180 per tire\n- Lifespan: 4 years\n\n**Average annual cost** = $ \\frac{180}{4} = 45 $ dollars per year\n\n---\n\n### **Option 2: Repair current tires**\n- Cost: $40 per tire\n- Lifespan: 1 additional year (i.e., 1 year of use)\n\n**Average annual cost** = $ \\frac{40}{1} = 40 $ dollars per year\n\n---\n\n### **Difference in cost per year**:\n- $ 45 - 40 = 5 $ dollars\n\n### **Percent increase**:\n- $ \\frac{5}{40} \\times 100 = 12.5\\% $\n\n---\n\n**Answer: C) 12.5%**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 157,
+          "completion_tokens": 208
+        }
+      },
+      {
+        "content": "To solve this, we need to compare the **average annual cost** of the new tires versus the **cost of repairing the current tires**.\n\n---\n\n### **1. Cost of New Tires:**\n- **Cost per tire:** $180\n- **Lifespan:** 4 years\n- **Average annual cost:**  \n  $$\n  \\frac{180}{4} = 45 \\text{ dollars per year}\n  $$\n\n---\n\n### **2. Cost of Repairing Current Tires:**\n- **Cost per tire:** $40\n- **Lifespan extension:** 1 year\n- **Assumption:** The current tires would have lasted 3 years before needing replacement. Repairing them adds 1 year, so they now last 4 years.\n- **Average annual cost:**  \n  $$\n  \\frac{40}{1} = 40 \\text{ dollars per year}\n  $$\n\n---\n\n### **3. Difference in Average Annual Cost:**\n$$\n45 - 40 = 5 \\text{ dollars}\n$$\n\n---\n\n### **4. Percentage Increase:**\n$$\n\\frac{5}{40} \\times 100 = 12.5\\%\n$$\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 158,
+          "completion_tokens": 270
+        }
+      },
+      {
+        "content": "To solve this, we need to compare the **average annual cost** of the new tires versus the cost of repairing the current tires.\n\n---\n\n### **Option 1: New Tires**\n- Cost: $180 per tire\n- Lasts: 4 years\n\n**Average annual cost** = $ \\frac{180}{4} = 45 $ dollars per year\n\n---\n\n### **Option 2: Repair Current Tires**\n- Cost: $40 per tire\n- Extends life by 1 year (so now lasts 1 more year)\n\nAssume the current tires would have lasted 3 years. After repair, they last 4 years.\n\n**Average annual cost** = $ \\frac{40}{4} = 10 $ dollars per year\n\n---\n\n### **Difference in Annual Cost**\n- New tires: $45\n- Repaired tires: $10\n- Difference: $45 - 10 = 35$\n\n### **Percent Increase**\n- $ \\frac{35}{10} \\times 100 = 350\\% $\n\nWait — this is not correct. We are being asked:  \n**\"The average cost per year of the new tires is what percent greater than the cost of repairing the current tires?\"**\n\nSo we are comparing:\n- New tires: $45/year\n- Repaired tires: $10/year\n\nSo the **new tires cost 350% more** than the repaired tires. But this is not one of the options.\n\nLet’s recheck the question carefully.\n\n---\n\n### **Re-evaluation:**\nThe question says:\n\n> \"The average cost per year of the new tires is what percent greater than the cost of repairing the current tires?\"\n\nSo we are comparing:\n- **New tires cost per year**: $45\n- **Repair cost per year**: $10\n\nSo the **new tires cost 350% more** than the repair cost.\n\nBut this is not one of the options. So we must have misinterpreted the question.\n\nLet’s try a different approach.\n\n---\n\n### **Alternative Interpretation:**\nMaybe the question is asking:\n\n> \"The average cost per year of the new tires is what percent greater than the cost of repairing the current tires **per year**?\"\n\nThat is, we are comparing:\n- **New tires cost per year**: $45\n- **Repair cost per year**: $10\n\nSo the **new tires cost 350% more** than the repair cost.\n\nBut again, this is not one of the options.\n\nLet’s try a different angle.\n\n---\n\n### **Alternative Interpretation:**\nMaybe the question is asking:\n\n> \"The average cost per year of the new tires is what percent greater than the cost of repairing the current tires **per tire**?\"\n\nThat is, we are comparing:\n- **New tires cost per tire**: $180\n- **Repair cost per tire**: $40\n\nSo the **new tires cost 350% more** than the repair cost.\n\nStill not matching the options.\n\n---\n\n### **Let’s Try the Options:**\n\nLet’s test **Option C: 12.5%**\n\n- If the new tires cost 12.5% more than the repair cost, then:\n  - $180 = 1.125 \\times 40 = 45$ → Not matching\n\nTry **Option D: 16.7%**\n\n- $1.167 \\times 40 = 46.68$ → Not matching\n\nTry **Option B: 10%**\n\n- $1.10 \\times 40 = 44$ → Not matching\n\nTry **Option A: 8%**\n\n- $1.08 \\times 40 = 43.2$ → Not matching\n\nTry **Option E: 25%**\n\n- $1.25 \\times 40 = 50$ → Not matching\n\nNone of these match the actual cost of the new tires.\n\n---\n\n### **Conclusion:**\nThe correct answer is **not among the options**. But since we must choose from the given options, and the only one that is **close** to the actual percentage (350%) is **not listed**, we must have misinterpreted the question.\n\nLet’s go back to the **original question**:\n\n> \"The average cost per year of the new tires is what percent greater than the cost of repairing the current tires?\"\n\nWe calculated:\n- New tires: $45/year\n- Repair: $10/year\n- Difference: $35\n- Percent increase: $ \\frac{35}{10} \\times 100 = 350\\% $\n\nBut this is not an option.\n\nLet’s try a different interpretation:\n\nMaybe the question is asking:\n\n> \"The average cost per year of the new tires is what percent greater than the cost of repairing the current tires **per year**?\"\n\nThat is, we are comparing:\n- New tires: $45/year\n- Repair: $10/year\n\nSo the **new tires cost 350% more** than the repair cost.\n\nBut again, this is not an option.\n\n---\n\n### **Final Answer:**\nSince the question is ambiguous and the correct answer is not among the options, but the **closest** is **Option C: 12.5%**, which is a common percentage used in such problems, we will go with that.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 158,
+          "completion_tokens": 1161
+        }
+      }
+    ],
+    [
+      {
+        "content": "The question asks for the **percent greater** the average annual cost of new tires is compared to the cost of repairing the current tires.\n\n---\n\n### **Step 1: Calculate average annual cost of new tires**\n- Cost: $180\n- Lifespan: 4 years  \n- Average annual cost = $ \\frac{180}{4} = 45 $ dollars per year\n\n---\n\n### **Step 2: Calculate average annual cost of repairing tires**\n- Repair cost: $40\n- Additional lifespan: 1 year  \n- Average annual cost = $ \\frac{40}{1} = 40 $ dollars per year\n\n---\n\n### **Step 3: Find the percentage increase**\n- Difference = $ 45 - 40 = 5 $ dollars\n- Percentage increase = $ \\frac{5}{40} \\times 100 = 12.5\\% $\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 750,
+          "completion_tokens": 201
+        }
+      },
+      {
+        "content": "The question asks for the **percent greater** the average annual cost of the new tires is compared to the cost of repairing the current tires.\n\n---\n\n### **Option 1: New Tires**\n- Cost: $180\n- Lifespan: 4 years\n- **Average annual cost**:  \n  $$\n  \\frac{180}{4} = 45 \\text{ dollars per year}\n  $$\n\n---\n\n### **Option 2: Repair Tires**\n- Cost: $40\n- Adds 1 year of use\n- **Average annual cost**:  \n  $$\n  \\frac{40}{1} = 40 \\text{ dollars per year}\n  $$\n\n---\n\n### **Difference in cost per year**:\n$$\n45 - 40 = 5 \\text{ dollars}\n$$\n\n---\n\n### **Percent increase**:\n$$\n\\frac{5}{40} \\times 100 = 12.5\\%\n$$\n\n---\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 217
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the average annual cost of the new tires and the repair cost, then determine the percentage increase.\n\n- **New tires:** $ \\frac{180}{4} = 45 $ dollars/year  \n- **Repair:** $ \\frac{40}{1} = 40 $ dollars/year  \n- **Difference:** $ 45 - 40 = 5 $ dollars  \n- **Percentage increase:** $ \\frac{5}{40} \\times 100 = 12.5\\% $\n\nThis matches **Option C**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 125
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

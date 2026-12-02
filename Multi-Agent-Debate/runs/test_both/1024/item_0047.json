@@ -1,0 +1,61 @@
+{
+  "row": 47,
+  "question": "A shopkeeper employed a servant at a monthly salary of 1500. In addition to it, he agreed to pay him a commission of 15% on the monthly sale. How much sale in Rupees should the servant do if he wants his monthly income as 6000?\nA)30000\nB)415000\nC)31500\nD)50000\nE)None of these",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the monthly sale be $ x $.\n\nThe servant's income = Fixed salary + Commission  \n$ 6000 = 1500 + 0.15x $\n\nSolving for $ x $:  \n$ 6000 - 1500 = 0.15x $  \n$ 4500 = 0.15x $  \n$ x = \\frac{4500}{0.15} = 30000 $\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 141,
+          "completion_tokens": 111
+        }
+      },
+      {
+        "content": "To determine the required monthly sale for the servant to earn a total income of 6000, we need to consider both the fixed salary and the commission.\n\n- Fixed salary = 1500\n- Desired total income = 6000\n- Commission rate = 15% (or 0.15)\n\nLet the monthly sale be $ x $.\n\nThe commission earned = $ 0.15x $\n\nTotal income = Fixed salary + Commission  \n$ 6000 = 1500 + 0.15x $\n\nSolving for $ x $:\n\n$ 6000 - 1500 = 0.15x $  \n$ 4500 = 0.15x $  \n$ x = \\frac{4500}{0.15} = 30000 $\n\nSo, the servant should achieve a monthly sale of **30000** to earn a total income of 6000.\n\n**Check units and assumptions:**\n- Units are consistent (all in Rupees).\n- Assumption: Commission is calculated on the total monthly sale, and the fixed salary is separate.\n- No other deductions or additional conditions are mentioned.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 142,
+          "completion_tokens": 268
+        }
+      },
+      {
+        "content": "To find the required monthly sale for the servant to earn a total income of 6000, we need to consider both his fixed salary and the commission.\n\nLet the monthly sale be $ x $.\n\n- Fixed salary = 1500\n- Commission = 15% of $ x $ = $ 0.15x $\n\nTotal income = Fixed salary + Commission  \n$ 6000 = 1500 + 0.15x $\n\nSolving for $ x $:  \n$ 6000 - 1500 = 0.15x $  \n$ 4500 = 0.15x $  \n$ x = \\frac{4500}{0.15} = 30000 $\n\nSo, the required monthly sale is **30000**.\n\n**Justification for each option:**\n\n- **A) 30000** – Correct, as shown in the calculation.\n- **B) 415000** – Too high, would result in a much higher income.\n- **C) 31500** – Incorrect, as it doesn't satisfy the equation.\n- **D) 50000** – Too high, would result in a much higher income.\n- **E) None of these** – Incorrect, since option A is correct.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 142,
+          "completion_tokens": 301
+        }
+      }
+    ],
+    [
+      {
+        "content": "The servant's total income is the sum of his fixed salary and his commission.  \nLet the monthly sale be $ x $.  \nThen,  \n$$\n\\text{Total income} = 1500 + 0.15x\n$$  \nWe are given that the total income should be 6000:  \n$$\n1500 + 0.15x = 6000\n$$  \n$$\n0.15x = 4500\n$$  \n$$\nx = \\frac{4500}{0.15} = 30000\n$$  \n\nThus, the required monthly sale is 30000.  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 613,
+          "completion_tokens": 153
+        }
+      },
+      {
+        "content": "The servant's total income is the sum of his fixed salary and the commission from sales. The equation is:\n\n$$\n\\text{Total Income} = \\text{Fixed Salary} + \\text{Commission}\n$$\n$$\n6000 = 1500 + 0.15x\n$$\n\nSolving for $ x $:\n\n$$\n6000 - 1500 = 0.15x \\\\\n4500 = 0.15x \\\\\nx = \\frac{4500}{0.15} = 30000\n$$\n\nThis matches option **A**. Other options either result in incorrect income or are not mathematically valid.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 615,
+          "completion_tokens": 157
+        }
+      },
+      {
+        "content": "The servant's total income is the sum of his fixed salary and the commission from sales.  \nLet the monthly sale be $ x $.  \nThen, $ 6000 = 1500 + 0.15x $.  \nSolving for $ x $:  \n$ 6000 - 1500 = 0.15x $  \n$ 4500 = 0.15x $  \n$ x = \\frac{4500}{0.15} = 30000 $.  \n\nThis matches option A.  \n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 614,
+          "completion_tokens": 130
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

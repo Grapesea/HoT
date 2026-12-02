@@ -1,0 +1,61 @@
+{
+  "row": 214,
+  "question": "IF one gallon of soft drink is made of 40% orange juice and 60% water, how many additional gallons of orange juice must be mixed in order to make the orange juice 60% of the soft drink?\nA)0.5\nB)1\nC)1.25\nD)1.5\nE)2",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let’s solve this step by step.\n\nWe start with **1 gallon** of soft drink, which is **40% orange juice** and **60% water**.  \nSo, the amount of orange juice is:  \n$$\n0.4 \\times 1 = 0.4 \\text{ gallons}\n$$\n\nLet $ x $ be the number of gallons of **pure orange juice** to be added.\n\nAfter adding $ x $ gallons of orange juice, the total volume becomes:  \n$$\n1 + x \\text{ gallons}\n$$\n\nThe amount of orange juice becomes:  \n$$\n0.4 + x \\text{ gallons}\n$$\n\nWe want the orange juice to be **60%** of the total volume, so:  \n$$\n\\frac{0.4 + x}{1 + x} = 0.6\n$$\n\nSolve for $ x $:  \n$$\n0.4 + x = 0.6(1 + x) \\\\\n0.4 + x = 0.6 + 0.6x \\\\\nx - 0.6x = 0.6 - 0.4 \\\\\n0.4x = 0.2 \\\\\nx = \\frac{0.2}{0.4} = 0.5\n$$\n\n**Answer: 0.5 gallons**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 115,
+          "completion_tokens": 285
+        }
+      },
+      {
+        "content": "We are given that 1 gallon of soft drink is made of 40% orange juice and 60% water. This means:\n\n- Orange juice = 0.4 gallons  \n- Water = 0.6 gallons  \n\nLet $ x $ be the number of additional gallons of **pure orange juice** to be added to make the orange juice 60% of the total volume.\n\nAfter adding $ x $ gallons of orange juice, the total volume becomes $ 1 + x $ gallons, and the amount of orange juice becomes $ 0.4 + x $ gallons.\n\nWe want the orange juice to be 60% of the total volume:\n\n$$\n\\frac{0.4 + x}{1 + x} = 0.6\n$$\n\nSolve for $ x $:\n\n$$\n0.4 + x = 0.6(1 + x) \\\\\n0.4 + x = 0.6 + 0.6x \\\\\nx - 0.6x = 0.6 - 0.4 \\\\\n0.4x = 0.2 \\\\\nx = \\frac{0.2}{0.4} = 0.5\n$$\n\n**Justification:** We assumed that only orange juice is added, and that the total volume increases accordingly. The percentage of orange juice is calculated based on the new total volume.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 289
+        }
+      },
+      {
+        "content": "We are given that 1 gallon of soft drink is made of 40% orange juice and 60% water. That means:\n\n- Orange juice = 0.4 gallons  \n- Water = 0.6 gallons  \n\nLet $ x $ be the number of additional gallons of **pure orange juice** to be added to make the orange juice 60% of the total mixture.\n\nAfter adding $ x $ gallons of orange juice, the total volume becomes $ 1 + x $ gallons, and the amount of orange juice becomes $ 0.4 + x $ gallons.\n\nWe want the orange juice to be 60% of the total mixture:\n\n$$\n\\frac{0.4 + x}{1 + x} = 0.6\n$$\n\nMultiply both sides by $ 1 + x $:\n\n$$\n0.4 + x = 0.6(1 + x)\n$$\n\n$$\n0.4 + x = 0.6 + 0.6x\n$$\n\nSubtract $ 0.6x $ from both sides:\n\n$$\n0.4 + 0.4x = 0.6\n$$\n\nSubtract 0.4 from both sides:\n\n$$\n0.4x = 0.2\n$$\n\n$$\nx = \\frac{0.2}{0.4} = 0.5\n$$\n\n**Answer: A) 0.5**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 303
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly set up the equation and solved it step by step. They all arrived at the same answer: **0.5 gallons** of orange juice must be added.\n\n**Justification:** The initial amount of orange juice is 0.4 gallons. Let $ x $ be the amount of orange juice added. The new total volume is $ 1 + x $, and the new amount of orange juice is $ 0.4 + x $. We want orange juice to be 60% of the total, so:\n\n$$\n\\frac{0.4 + x}{1 + x} = 0.6\n$$\n\nSolving this equation gives $ x = 0.5 $.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 803,
+          "completion_tokens": 150
+        }
+      },
+      {
+        "content": "All the peer solutions correctly set up the equation to find how much pure orange juice must be added to increase the concentration of orange juice from 40% to 60% in a 1-gallon mixture. The key steps involve:\n\n- Calculating the initial amount of orange juice: $ 0.4 $ gallons.\n- Letting $ x $ be the amount of pure orange juice to be added.\n- Setting up the equation: $ \\frac{0.4 + x}{1 + x} = 0.6 $.\n- Solving the equation correctly to find $ x = 0.5 $.\n\nThe assumptions are valid: only orange juice is added, and the total volume increases accordingly. The calculations are consistent and correct.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 804,
+          "completion_tokens": 157
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up and solve the equation to find how much pure orange juice must be added to increase its percentage from 40% to 60% in a 1-gallon mixture. The key steps are:\n\n- Initial orange juice = 0.4 gallons  \n- Let $ x $ = additional orange juice (pure) to be added  \n- New total volume = $ 1 + x $  \n- New orange juice amount = $ 0.4 + x $  \n- Set up equation: $ \\frac{0.4 + x}{1 + x} = 0.6 $  \n- Solve: $ 0.4 + x = 0.6(1 + x) \\Rightarrow x = 0.5 $\n\nThis is logically sound and mathematically correct.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 804,
+          "completion_tokens": 175
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

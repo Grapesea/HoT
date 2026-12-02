@@ -1,0 +1,61 @@
+{
+  "row": 233,
+  "question": "Professors borrowed Rs. 5000 from the university at simple interest. After 3 years, the university got Rs. 300 on interest. What was the rate of interest per annum?\nA)2%\nB)8%\nC)5%\nD)10%\nE)None of these",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- Principal (P) = Rs. 5000  \n- Time (T) = 3 years  \n- Simple Interest (SI) = Rs. 300  \n\nWe use the formula for simple interest:\n\n$$\nSI = \\frac{P \\times R \\times T}{100}\n$$\n\nSubstitute the known values:\n\n$$\n300 = \\frac{5000 \\times R \\times 3}{100}\n$$\n\n$$\n300 = \\frac{15000 \\times R}{100}\n$$\n\n$$\n300 = 150 \\times R\n$$\n\n$$\nR = \\frac{300}{150} = 2\n$$\n\nSo, the rate of interest per annum is **2%**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 183
+        }
+      },
+      {
+        "content": "To find the rate of interest per annum, we use the formula for **simple interest**:\n\n$$\n\\text{Simple Interest (SI)} = \\frac{P \\times R \\times T}{100}\n$$\n\nWhere:\n- $ P $ = Principal amount = Rs. 5000\n- $ R $ = Rate of interest per annum (in %)\n- $ T $ = Time in years = 3\n- $ SI $ = Simple Interest = Rs. 300\n\nSubstitute the known values:\n\n$$\n300 = \\frac{5000 \\times R \\times 3}{100}\n$$\n\nSimplify:\n\n$$\n300 = \\frac{15000 \\times R}{100}\n$$\n$$\n300 = 150 \\times R\n$$\n$$\nR = \\frac{300}{150} = 2\n$$\n\nSo, the rate of interest per annum is **2%**.\n\n**Justification**: The calculation uses the simple interest formula correctly, and the units (Rs. and years) are consistent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 246
+        }
+      },
+      {
+        "content": "To find the rate of interest per annum, we use the formula for **simple interest**:\n\n$$\n\\text{Simple Interest} = \\frac{P \\times R \\times T}{100}\n$$\n\nWhere:\n- $ P $ = Principal = Rs. 5000\n- $ R $ = Rate of interest per annum (to be found)\n- $ T $ = Time = 3 years\n- Simple Interest = Rs. 300\n\nSubstitute the known values:\n\n$$\n300 = \\frac{5000 \\times R \\times 3}{100}\n$$\n\n$$\n300 = \\frac{15000 \\times R}{100}\n$$\n\n$$\n300 = 150 \\times R\n$$\n\n$$\nR = \\frac{300}{150} = 2\n$$\n\nSo, the rate of interest per annum is **2%**.\n\n**Justification**: The calculation shows that the rate of interest is 2%, which matches option **A**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 234
+        }
+      }
+    ],
+    [
+      {
+        "content": "The calculation correctly applies the simple interest formula:\n\n$$\nSI = \\frac{P \\times R \\times T}{100}\n$$\n\nSubstituting the given values:\n\n$$\n300 = \\frac{5000 \\times R \\times 3}{100}\n$$\n\n$$\n300 = \\frac{15000 \\times R}{100}\n$$\n\n$$\n300 = 150 \\times R\n$$\n\n$$\nR = \\frac{300}{150} = 2\n$$\n\nThus, the rate of interest per annum is **2%**, which corresponds to **Option A**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 736,
+          "completion_tokens": 150
+        }
+      },
+      {
+        "content": "The given information is:\n- Principal (P) = Rs. 5000  \n- Time (T) = 3 years  \n- Simple Interest (SI) = Rs. 300  \n\nUsing the simple interest formula:\n\n$$\nSI = \\frac{P \\times R \\times T}{100}\n$$\n\nSubstitute the known values:\n\n$$\n300 = \\frac{5000 \\times R \\times 3}{100}\n$$\n\n$$\n300 = \\frac{15000 \\times R}{100}\n$$\n\n$$\n300 = 150 \\times R\n$$\n\n$$\nR = \\frac{300}{150} = 2\n$$\n\nThus, the rate of interest per annum is **2%**, which corresponds to **Option A**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 737,
+          "completion_tokens": 189
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the simple interest formula and perform the calculations accurately. The steps are consistent, and the final result of **2%** is correct based on the given values.\n\n**Justification**: The calculation is accurate, and the answer matches option **A**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 737,
+          "completion_tokens": 64
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

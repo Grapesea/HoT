@@ -1,0 +1,61 @@
+{
+  "row": 123,
+  "question": "30 is subtracted from a number, it is reduced to its one third. What is the value of 50% of that number?\nA)22.5\nB)84\nC)21\nD)24\nE)25",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the number be $ x $.\n\nAccording to the problem:\n\n$$\nx - 30 = \\frac{1}{3}x\n$$\n\nSubtract $ \\frac{1}{3}x $ from both sides:\n\n$$\nx - \\frac{1}{3}x - 30 = 0\n$$\n\n$$\n\\frac{2}{3}x - 30 = 0\n$$\n\nAdd 30 to both sides:\n\n$$\n\\frac{2}{3}x = 30\n$$\n\nMultiply both sides by $ \\frac{3}{2} $:\n\n$$\nx = 30 \\times \\frac{3}{2} = 45\n$$\n\nNow, find 50% of the number:\n\n$$\n50\\% \\text{ of } 45 = \\frac{1}{2} \\times 45 = 22.5\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 97,
+          "completion_tokens": 203
+        }
+      },
+      {
+        "content": "Let the number be $ x $.\n\nAccording to the problem:\n\n$$\nx - 30 = \\frac{1}{3}x\n$$\n\nNow solve for $ x $:\n\n$$\nx - \\frac{1}{3}x = 30 \\\\\n\\frac{2}{3}x = 30 \\\\\nx = 30 \\times \\frac{3}{2} = 45\n$$\n\nNow find 50% of the number:\n\n$$\n0.5 \\times 45 = 22.5\n$$\n\n**Check units and assumptions:**  \n- The problem involves basic arithmetic and no units are mentioned, so we assume all values are in the same unit (e.g., numbers are unitless).  \n- The equation is consistent and the operations are valid.\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 98,
+          "completion_tokens": 175
+        }
+      },
+      {
+        "content": "Let the number be $ x $.\n\nAccording to the problem:\n\n$$\nx - 30 = \\frac{1}{3}x\n$$\n\nSolve for $ x $:\n\n$$\nx - \\frac{1}{3}x = 30 \\\\\n\\frac{2}{3}x = 30 \\\\\nx = 30 \\times \\frac{3}{2} = 45\n$$\n\nNow, find 50% of $ x $:\n\n$$\n50\\% \\text{ of } 45 = \\frac{1}{2} \\times 45 = 22.5\n$$\n\n**Justification:** The number is 45, and 50% of it is 22.5.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 98,
+          "completion_tokens": 167
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly solve the equation and find that the number is 45. Calculating 50% of 45 gives 22.5, which matches option A.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 688,
+          "completion_tokens": 48
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly solve the equation and find the number to be 45. They then correctly calculate 50% of 45, which is 22.5. The logic is sound, and the arithmetic is correct.\n\n**Justification:** The number is 45, and 50% of it is 22.5.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 690,
+          "completion_tokens": 83
+        }
+      },
+      {
+        "content": "Both peers correctly solve the equation and find the number to be 45. They then correctly calculate 50% of 45, which is 22.5. The reasoning is sound, and the answer is consistent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 689,
+          "completion_tokens": 52
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 139,
+  "question": "Winson runs from his home to his school at an average speed of 10 miles/hr, and then walks home along the same route at an average speed of 5 miles/hr. If the whole journey took one hour, how many miles is his home from his school?\nA)9\nB)6\nC)4\nD)3\nE)2",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let the distance from Winson's home to school be $ d $ miles.\n\n- Time taken to run to school: $ \\frac{d}{10} $ hours\n- Time taken to walk back home: $ \\frac{d}{5} $ hours\n\nTotal time for the journey:  \n$$\n\\frac{d}{10} + \\frac{d}{5} = 1 \\text{ hour}\n$$\n\nSimplify:  \n$$\n\\frac{d}{10} + \\frac{2d}{10} = 1 \\Rightarrow \\frac{3d}{10} = 1\n$$\n\nSolve for $ d $:  \n$$\nd = \\frac{10}{3} \\approx 3.33 \\text{ miles}\n$$\n\nThis is not one of the answer choices. Let's check the options:\n\nTry $ d = 3 $:  \n- Running time: $ \\frac{3}{10} = 0.3 $ hours  \n- Walking time: $ \\frac{3}{5} = 0.6 $ hours  \n- Total: $ 0.3 + 0.6 = 0.9 $ hours → Not 1 hour\n\nTry $ d = 4 $:  \n- Running time: $ \\frac{4}{10} = 0.4 $ hours  \n- Walking time: $ \\frac{4}{5} = 0.8 $ hours  \n- Total: $ 0.4 + 0.8 = 1.2 $ hours → Too long\n\nTry $ d = 2 $:  \n- Running time: $ \\frac{2}{10} = 0.2 $ hours  \n- Walking time: $ \\frac{2}{5} = 0.4 $ hours  \n- Total: $ 0.2 + 0.4 = 0.6 $ hours → Too short\n\nTry $ d = 6 $:  \n- Running time: $ \\frac{6}{10} = 0.6 $ hours  \n- Walking time: $ \\frac{6}{5} = 1.2 $ hours  \n- Total: $ 0.6 + 1.2 = 1.8 $ hours → Too long\n\nTry $ d = 9 $:  \n- Running time: $ \\frac{9}{10} = 0.9 $ hours  \n- Walking time: $ \\frac{9}{5} = 1.8 $ hours  \n- Total: $ 0.9 + 1.8 = 2.7 $ hours → Too long\n\nOnly $ d = 3 $ is closest to the correct value, and the question may be using approximate values or rounding.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 116,
+          "completion_tokens": 586
+        }
+      },
+      {
+        "content": "Let the distance from Winson's home to his school be $ d $ miles.\n\n- Time taken to run to school: $ \\frac{d}{10} $ hours  \n- Time taken to walk back home: $ \\frac{d}{5} $ hours  \n\nTotal time for the journey:  \n$$\n\\frac{d}{10} + \\frac{d}{5} = 1 \\text{ hour}\n$$\n\nSimplify the equation:  \n$$\n\\frac{d}{10} + \\frac{2d}{10} = 1 \\Rightarrow \\frac{3d}{10} = 1\n$$\n\nSolve for $ d $:  \n$$\nd = \\frac{10}{3} \\approx 3.33 \\text{ miles}\n$$\n\nThis value is not among the answer choices, but the closest is **D) 3**.\n\nHowever, since the question asks for the exact distance and the answer must match one of the options, we must recheck the assumption. The assumption that the total time is exactly 1 hour is correct, and the calculation is accurate. Since $ \\frac{10}{3} $ is not an option, and the question is likely designed to have a clean answer, we must consider that the intended answer is **D) 3**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 285
+        }
+      },
+      {
+        "content": "Let the distance from Winson's home to school be $ d $ miles.\n\n- Time taken to run to school: $ \\frac{d}{10} $ hours  \n- Time taken to walk back home: $ \\frac{d}{5} $ hours  \n\nTotal time for the journey:  \n$$\n\\frac{d}{10} + \\frac{d}{5} = 1 \\text{ hour}\n$$\n\nSimplify the equation:  \n$$\n\\frac{d}{10} + \\frac{2d}{10} = 1 \\Rightarrow \\frac{3d}{10} = 1\n$$\n\nSolve for $ d $:  \n$$\nd = \\frac{10}{3} \\approx 3.33 \\text{ miles}\n$$\n\nNone of the options match this value exactly, but **option D) 3** is the closest and most reasonable choice given the context.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 202
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the distance from Winson's home to school be $ d $ miles.\n\n- Time to run to school: $ \\frac{d}{10} $ hours  \n- Time to walk back home: $ \\frac{d}{5} $ hours  \n\nTotal time:  \n$$\n\\frac{d}{10} + \\frac{d}{5} = 1\n$$\n\nSimplify:  \n$$\n\\frac{d}{10} + \\frac{2d}{10} = \\frac{3d}{10} = 1\n$$\n\nSolve for $ d $:  \n$$\nd = \\frac{10}{3} \\approx 3.33 \\text{ miles}\n$$\n\nNone of the options match this value exactly, but **option D) 3** is the closest and most reasonable choice given the context.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 187
+        }
+      },
+      {
+        "content": "Let the distance from Winson's home to school be $ d $ miles.\n\n- Time to run to school: $ \\frac{d}{10} $ hours  \n- Time to walk back home: $ \\frac{d}{5} $ hours  \n\nTotal time:  \n$$\n\\frac{d}{10} + \\frac{d}{5} = 1\n$$\n\nSimplify:  \n$$\n\\frac{d}{10} + \\frac{2d}{10} = \\frac{3d}{10} = 1\n$$\n\nSolve for $ d $:  \n$$\nd = \\frac{10}{3} \\approx 3.33 \\text{ miles}\n$$\n\nNone of the options match this value exactly, but **option D) 3** is the closest and most reasonable choice given the context.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 187
+        }
+      },
+      {
+        "content": "The total time for the journey is given as 1 hour. Let the distance be $ d $ miles.\n\n- Time to run to school: $ \\frac{d}{10} $ hours  \n- Time to walk back home: $ \\frac{d}{5} $ hours  \n\nTotal time:  \n$$\n\\frac{d}{10} + \\frac{d}{5} = 1\n$$\n\nSimplify:  \n$$\n\\frac{d}{10} + \\frac{2d}{10} = \\frac{3d}{10} = 1\n$$\n\nSolve for $ d $:  \n$$\nd = \\frac{10}{3} \\approx 3.33 \\text{ miles}\n$$\n\nNone of the options match this value exactly. However, **option D) 3** is the closest and most reasonable choice, as the question may involve rounding or expects an approximate answer.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 203
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

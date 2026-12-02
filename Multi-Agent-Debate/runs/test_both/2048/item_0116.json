@@ -1,0 +1,61 @@
+{
+  "row": 116,
+  "question": "A starts a business with Rs.40,000. After 2 months, B joined him with Rs.60,000. C joined them after some more time with Rs.120,000. At the end of the year, out of a total profit of Rs.375,000, C gets Rs.150,000 as his share. How many months after B joined the business, did C join?\nA)2 months\nB)4 months\nC)23 months\nD)24 months\nE)84 months",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "To solve this, we calculate the **profit-sharing ratio** based on the **investment × time** for each partner.\n\n---\n\n### Step 1: Define the time each person invested\n\n- **A** invested Rs.40,000 for **12 months** (entire year).\n- **B** invested Rs.60,000 for **(12 - 2) = 10 months** (joined after 2 months).\n- **C** invested Rs.120,000 for **(12 - x) months**, where **x** is the number of months **after B joined** that **C joined**.\n\nSo, the time C invested = **12 - (2 + x) = 10 - x months**.\n\n---\n\n### Step 2: Calculate the ratio of their investments × time\n\n- A: 40,000 × 12 = **480,000**\n- B: 60,000 × 10 = **600,000**\n- C: 120,000 × (10 - x) = **1,200,000 × (1 - x/10)**\n\n---\n\n### Step 3: Total profit = Rs.375,000\n\nC's share = Rs.150,000  \nSo, C's share = (C's ratio) / (Total ratio) × 375,000 = 150,000\n\nLet’s denote the total ratio as:\n\n$$\n\\text{Total ratio} = 480,000 + 600,000 + 120,000(10 - x) = 1,080,000 + 1,200,000(10 - x)\n$$\n\nBut we can simplify by using the **share ratio** directly.\n\nLet’s denote the ratio of their shares as:\n\n- A: 480,000\n- B: 600,000\n- C: 120,000 × (10 - x)\n\nLet’s find the ratio of C's share to the total:\n\n$$\n\\frac{120,000(10 - x)}{480,000 + 600,000 + 120,000(10 - x)} = \\frac{150,000}{375,000} = \\frac{1}{2.5} = \\frac{2}{5}\n$$\n\nSo:\n\n$$\n\\frac{120,000(10 - x)}{1,080,000 + 120,000(10 - x)} = \\frac{2}{5}\n$$\n\nMultiply both sides by the denominator:\n\n$$\n120,000(10 - x) \\cdot 5 = 2 \\cdot (1,080,000 + 120,000(10 - x))\n$$\n\n$$\n600,000(10 - x) = 2,160,000 + 240,000(10 - x)\n$$\n\n$$\n600,000(10 - x) - 240,000(10 - x) = 2,160,000\n$$\n\n$$\n360,000(10 - x) = 2,160,000\n$$\n\n$$\n10 - x = \\frac{2,160,000}{360,000} = 6\n$$\n\n$$\nx = 10 - 6 = 4\n$$\n\n---\n\n### ✅ Final Answer: **C joined 4 months after B joined.**\n\n**Answer: B) 4 months**\n\n---\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 169,
+          "completion_tokens": 895
+        }
+      },
+      {
+        "content": "To solve this, we need to calculate the **profit-sharing ratio** based on the **investment × time** for each partner.\n\n### Step 1: Define the time each person invested\n- **A** invested Rs.40,000 for the entire year = 12 months  \n- **B** joined after 2 months, so B invested for (12 - 2) = **10 months**  \n- **C** joined **x months after B**, so C invested for (12 - 2 - x) = **(10 - x)** months\n\n### Step 2: Calculate the investment × time for each\n- A: 40,000 × 12 = **480,000**\n- B: 60,000 × 10 = **600,000**\n- C: 120,000 × (10 - x) = **120,000 × (10 - x)**\n\n### Step 3: Total investment × time\nTotal = 480,000 + 600,000 + 120,000 × (10 - x)  \n= 1,080,000 + 1,200,000 - 120,000x  \n= **2,280,000 - 120,000x**\n\n### Step 4: Profit-sharing ratio\nC's share = 150,000  \nTotal profit = 375,000  \nSo, C's share = 150,000 / 375,000 = **2/5**\n\nSo, C's investment × time = (2/5) × (2,280,000 - 120,000x)  \n= (2/5) × (2,280,000 - 120,000x) = 912,000 - 48,000x\n\nBut we also know that C's investment × time = 120,000 × (10 - x) = 1,200,000 - 120,000x\n\nSo:\n1,200,000 - 120,000x = 912,000 - 48,000x\n\nSolve:\n1,200,000 - 912,000 = 120,000x - 48,000x  \n288,000 = 72,000x  \nx = 4\n\nSo, **C joined 4 months after B joined**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 635
+        }
+      },
+      {
+        "content": "To solve this, we need to calculate the **profit-sharing ratio** based on the **investment × time** for each partner.\n\n### Step 1: Define the time each person invested\n- **A** invested Rs.40,000 for **12 months** (entire year).\n- **B** joined after 2 months, so B invested for **10 months**.\n- **C** joined **x months after B**, so C invested for **(12 - (2 + x)) = (10 - x)** months.\n\n### Step 2: Calculate the investment × time for each\n- A: $ 40,000 \\times 12 = 480,000 $\n- B: $ 60,000 \\times 10 = 600,000 $\n- C: $ 120,000 \\times (10 - x) $\n\n### Step 3: Total investment × time\n$$\n\\text{Total} = 480,000 + 600,000 + 120,000(10 - x) = 1,080,000 + 1,200,000 - 120,000x = 2,280,000 - 120,000x\n$$\n\n### Step 4: C's share of profit\nC's share = Rs.150,000  \nTotal profit = Rs.375,000  \nSo, C's share = $ \\frac{150,000}{375,000} = \\frac{2}{5} $\n\nSo, C's share of the total investment × time = $ \\frac{2}{5} \\times (2,280,000 - 120,000x) $\n\nSet this equal to C's investment × time:\n$$\n120,000(10 - x) = \\frac{2}{5}(2,280,000 - 120,000x)\n$$\n\n### Step 5: Solve the equation\n$$\n120,000(10 - x) = \\frac{2}{5}(2,280,000 - 120,000x)\n$$\nMultiply both sides by 5:\n$$\n600,000(10 - x) = 2(2,280,000 - 120,000x)\n$$\n$$\n6,000,000 - 600,000x = 4,560,000 - 240,000x\n$$\nBring all terms to one side:\n$$\n6,000,000 - 4,560,000 = 600,000x - 240,000x\n$$\n$$\n1,440,000 = 360,000x\n$$\n$$\nx = \\frac{1,440,000}{360,000} = 4\n$$\n\n### Final Answer:\nC joined **4 months after B**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 753
+        }
+      }
+    ],
+    [
+      {
+        "content": "To determine when C joined, we calculate the **profit-sharing ratio** based on **investment × time** for each partner.\n\n- **A** invested Rs.40,000 for **12 months** → 40,000 × 12 = **480,000**\n- **B** invested Rs.60,000 for **(12 - 2) = 10 months** → 60,000 × 10 = **600,000**\n- **C** invested Rs.120,000 for **(12 - 2 - x) = (10 - x) months** → 120,000 × (10 - x) = **1,200,000 - 120,000x**\n\nTotal investment × time = 480,000 + 600,000 + (1,200,000 - 120,000x) = **2,280,000 - 120,000x**\n\nC’s share of profit = Rs.150,000  \nTotal profit = Rs.375,000  \nSo, C’s share = 150,000 / 375,000 = **2/5**\n\nThus, C’s investment × time = (2/5) × total investment × time  \nSo:  \n1,200,000 - 120,000x = (2/5)(2,280,000 - 120,000x)  \n1,200,000 - 120,000x = 912,000 - 48,000x  \nSolving:  \n1,200,000 - 912,000 = 120,000x - 48,000x  \n288,000 = 72,000x  \nx = 4\n\nSo, **C joined 4 months after B joined**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 968,
+          "completion_tokens": 501
+        }
+      },
+      {
+        "content": "Let’s recheck the logic and calculations step-by-step.\n\n### Step 1: Define the time each person invested\n- **A** invested Rs.40,000 for **12 months**.\n- **B** joined after 2 months, so B invested for **10 months**.\n- **C** joined **x months after B**, so C invested for **(10 - x) months**.\n\n### Step 2: Calculate the investment × time for each\n- A: $ 40,000 \\times 12 = 480,000 $\n- B: $ 60,000 \\times 10 = 600,000 $\n- C: $ 120,000 \\times (10 - x) $\n\n### Step 3: Total investment × time\n$$\n480,000 + 600,000 + 120,000(10 - x) = 1,080,000 + 1,200,000 - 120,000x = 2,280,000 - 120,000x\n$$\n\n### Step 4: Profit-sharing ratio\nC’s share = Rs.150,000  \nTotal profit = Rs.375,000  \nSo, C’s share = $ \\frac{150,000}{375,000} = \\frac{2}{5} $ of the total profit.\n\nThus, C’s share of the investment × time = $ \\frac{2}{5} \\times (2,280,000 - 120,000x) $\n\nSet this equal to C’s investment × time:\n$$\n120,000(10 - x) = \\frac{2}{5}(2,280,000 - 120,000x)\n$$\n\nMultiply both sides by 5:\n$$\n600,000(10 - x) = 2(2,280,000 - 120,000x)\n$$\n$$\n6,000,000 - 600,000x = 4,560,000 - 240,000x\n$$\n\nBring all terms to one side:\n$$\n6,000,000 - 4,560,000 = 600,000x - 240,000x\n$$\n$$\n1,440,000 = 360,000x\n$$\n$$\nx = \\frac{1,440,000}{360,000} = 4\n$$\n\n### Conclusion:\nC joined **4 months after B**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 968,
+          "completion_tokens": 665
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the profit-sharing ratio and solve for the time C joined after B. The key steps involve:\n\n- Calculating the investment × time for A, B, and C.\n- Using the fact that C's share of the profit is Rs.150,000 out of a total of Rs.375,000, which means C's share is 40% of the total profit.\n- Setting up the equation based on the ratio of their investments × time.\n- Solving for the unknown time variable, which gives **x = 4**.\n\nThis means **C joined 4 months after B**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 969,
+          "completion_tokens": 146
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

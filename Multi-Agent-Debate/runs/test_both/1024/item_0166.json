@@ -1,0 +1,61 @@
+{
+  "row": 166,
+  "question": "Printer A and Printer B can each print 1⁄2 page per second. How long will it take both printers working together to print 100 pages?\nA)25 seconds\nB)50 seconds\nC)100 seconds\nD)200 seconds\nE)400 seconds",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Printer A prints $ \\frac{1}{2} $ page per second, and Printer B also prints $ \\frac{1}{2} $ page per second.  \nTogether, they print $ \\frac{1}{2} + \\frac{1}{2} = 1 $ page per second.  \n\nTo print 100 pages at 1 page per second, it will take $ 100 \\div 1 = 100 $ seconds.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 102
+        }
+      },
+      {
+        "content": "Printer A and Printer B each print $ \\frac{1}{2} $ page per second.  \nCombined, they print $ \\frac{1}{2} + \\frac{1}{2} = 1 $ page per second.  \n\nTo print 100 pages at a rate of 1 page per second, it will take $ 100 \\div 1 = 100 $ seconds.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 92
+        }
+      },
+      {
+        "content": "Printer A prints 1⁄2 page per second, and Printer B also prints 1⁄2 page per second.  \nCombined, they print $ \\frac{1}{2} + \\frac{1}{2} = 1 $ page per second.  \nTo print 100 pages, it will take $ \\frac{100}{1} = 100 $ seconds.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 87
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three arguments correctly calculate the combined printing rate of the two printers as 1 page per second. Since they need to print 100 pages, the time required is $ \\frac{100}{1} = 100 $ seconds.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 434,
+          "completion_tokens": 57
+        }
+      },
+      {
+        "content": "All the arguments correctly calculate the combined rate of the two printers as 1 page per second. Since they need to print 100 pages, the time required is $ \\frac{100}{1} = 100 $ seconds.  \n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 435,
+          "completion_tokens": 57
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the combined printing rate as 1 page per second and then determine that 100 pages will take 100 seconds. The reasoning is sound and consistent.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 435,
+          "completion_tokens": 48
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 234,
+  "question": "In a sale, a discount of 20% was available on all the articles. If Vinit purchased an article for Rs.4578 in the sale. What was the actual selling price of the article?\nA)s.5050\nB)s.5723\nC)s.5040\nD)s.4950\nE)s.4870",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "If a 20% discount was given, then the sale price is 80% of the actual selling price.\n\nLet the actual selling price be $ x $.\n\nThen:\n\n$$\n0.8x = 4578\n$$\n\n$$\nx = \\frac{4578}{0.8} = 5722.5\n$$\n\nThe closest option is **B) Rs.5723**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 125,
+          "completion_tokens": 98
+        }
+      },
+      {
+        "content": "To find the **actual selling price** before the 20% discount, we need to understand that the price Vinit paid (Rs. 4578) is the **discounted price**, i.e., 80% of the original price.\n\nLet the actual selling price be $ x $.\n\n$$\n80\\% \\text{ of } x = 4578\n$$\n$$\n0.8x = 4578\n$$\n$$\nx = \\frac{4578}{0.8} = 5722.5\n$$\n\nRounding to the nearest whole number, the actual selling price is **Rs. 5723**.\n\n**Check units and assumptions:**  \n- The discount is 20%, so the sale price is 80% of the original.  \n- The given price is the sale price, so we correctly reverse the calculation.  \n- The answer is in the same currency (Rs.), so units are consistent.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 126,
+          "completion_tokens": 218
+        }
+      },
+      {
+        "content": "To find the actual selling price before the 20% discount, we need to reverse the discount.\n\nIf the sale price is Rs. 4578 after a 20% discount, that means Rs. 4578 is 80% of the original price.\n\nLet the original price be $ x $.\n\n$$\n0.8x = 4578\n$$\n\n$$\nx = \\frac{4578}{0.8} = 5722.5\n$$\n\nThe closest option to Rs. 5722.5 is **B) Rs. 5723**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 126,
+          "completion_tokens": 141
+        }
+      }
+    ],
+    [
+      {
+        "content": "The given price (Rs. 4578) is the **discounted price**, which is 80% of the original price. To find the original price, we divide by 0.8:\n\n$$\nx = \\frac{4578}{0.8} = 5722.5\n$$\n\nThe closest option is **B) Rs. 5723**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 582,
+          "completion_tokens": 91
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly identify that the sale price of Rs. 4578 represents 80% of the original price. They also correctly set up the equation:\n\n$$\n0.8x = 4578\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{4578}{0.8} = 5722.5\n$$\n\nSince the options are in whole numbers, the closest value is **Rs. 5723**, which matches option **B**.\n\n**Check units and assumptions:**  \n- The discount is 20%, so the sale price is 80% of the original.  \n- The calculation is consistent and the answer is rounded appropriately.  \n- The units (currency) are consistent throughout.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 584,
+          "completion_tokens": 175
+        }
+      },
+      {
+        "content": "Both peers correctly identify that the sale price of Rs. 4578 represents 80% of the original price, and they correctly set up the equation $ 0.8x = 4578 $, leading to $ x = 5722.5 $. Since the options are in whole numbers, the closest and most reasonable choice is **B) Rs. 5723**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 583,
+          "completion_tokens": 91
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

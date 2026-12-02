@@ -1,0 +1,61 @@
+{
+  "row": 18,
+  "question": "An exam is given in a certain class. The average (arithmetic mean) of the highest score and the lowest score is equal to x. If the average score for the entire class is equal to y and there are z students in the class, where z > 5, then in terms of x, y, and z, what is the average score for the class excluding the highest and lowest scorers?\nA)(zy – 2x)/z\nB)(zy – 2)/z\nC)(zx – y)/(z – 2)\nD)(zy – 2x)/(z -2)\nE)(zy – x)/(z + 2)",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "We are given:\n\n- The **average of the highest and lowest scores** is $ x $, so:\n  $$\n  \\frac{\\text{highest} + \\text{lowest}}{2} = x \\Rightarrow \\text{highest} + \\text{lowest} = 2x\n  $$\n\n- The **average score for the entire class** is $ y $, and there are $ z $ students, so:\n  $$\n  \\text{Total score of all students} = zy\n  $$\n\nWe are to find the **average score for the class excluding the highest and lowest scorers**.\n\n- That means we are removing 2 students (highest and lowest), so we are left with $ z - 2 $ students.\n- The total score of the remaining $ z - 2 $ students is:\n  $$\n  zy - (\\text{highest} + \\text{lowest}) = zy - 2x\n  $$\n- So the average score of the remaining students is:\n  $$\n  \\frac{zy - 2x}{z - 2}\n  $$\n\n**Answer: D**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 243
+        }
+      },
+      {
+        "content": "We are given:\n\n- The **average of the highest and lowest scores** is $ x $, so:  \n  $$\n  \\frac{\\text{highest} + \\text{lowest}}{2} = x \\Rightarrow \\text{highest} + \\text{lowest} = 2x\n  $$\n\n- The **average score for the entire class** is $ y $, and there are $ z $ students, so:  \n  $$\n  \\text{Total score of all students} = zy\n  $$\n\nWe are asked to find the **average score for the class excluding the highest and lowest scorers**.\n\n- That means we are removing **2 students** (highest and lowest), so the number of students remaining is $ z - 2 $.\n- The total score of the remaining students is:  \n  $$\n  zy - (\\text{highest} + \\text{lowest}) = zy - 2x\n  $$\n\n- Therefore, the average score of the remaining students is:  \n  $$\n  \\frac{zy - 2x}{z - 2}\n  $$\n\n**Check units and assumptions:**\n- All terms are in the same unit (score).\n- The assumption that $ z > 5 $ ensures $ z - 2 > 0 $, so the denominator is valid.\n- The formula is consistent with the given information.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 297
+        }
+      },
+      {
+        "content": "We are given:\n\n- The **average of the highest and lowest scores** is **x**.\n- The **average score for the entire class** is **y**.\n- There are **z students** in the class, with **z > 5**.\n- We are to find the **average score for the class excluding the highest and lowest scorers**.\n\n---\n\n### Step 1: Total score for the entire class\nThe total score for all z students is:\n\n$$\n\\text{Total score} = zy\n$$\n\n---\n\n### Step 2: Total score of the highest and lowest scorers\nLet the highest score be $ H $ and the lowest score be $ L $. Then:\n\n$$\n\\frac{H + L}{2} = x \\Rightarrow H + L = 2x\n$$\n\n---\n\n### Step 3: Total score of the remaining students\nIf we exclude the highest and lowest scorers, we are left with $ z - 2 $ students. Their total score is:\n\n$$\n\\text{Remaining total score} = zy - (H + L) = zy - 2x\n$$\n\n---\n\n### Step 4: Average score of the remaining students\n$$\n\\text{Average score} = \\frac{zy - 2x}{z - 2}\n$$\n\n---\n\n### Final Answer:\n$$\n\\boxed{D}\n$$\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 296
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are given:\n\n- The **average of the highest and lowest scores** is $ x $, so:\n  $$\n  \\frac{\\text{highest} + \\text{lowest}}{2} = x \\Rightarrow \\text{highest} + \\text{lowest} = 2x\n  $$\n\n- The **average score for the entire class** is $ y $, and there are $ z $ students.\n\n- To find the **average score for the class excluding the highest and lowest scorers**, we remove 2 students, so we are left with $ z - 2 $ students.\n\n- The **total score of the entire class** is $ zy $.\n\n- The **total score of the remaining $ z - 2 $ students** is:\n  $$\n  zy - (\\text{highest} + \\text{lowest}) = zy - 2x\n  $$\n\n- Therefore, the **average score of the remaining students** is:\n  $$\n  \\frac{zy - 2x}{z - 2}\n  $$\n\nThis matches **option D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 234
+        }
+      },
+      {
+        "content": "We are given:\n\n- The **average of the highest and lowest scores** is $ x $, so:  \n  $$\n  \\frac{\\text{highest} + \\text{lowest}}{2} = x \\Rightarrow \\text{highest} + \\text{lowest} = 2x\n  $$\n\n- The **average score for the entire class** is $ y $, and there are $ z $ students.  \n  So, the **total score of the class** is $ zy $.\n\n- We are to find the **average score of the class excluding the highest and lowest scorers**, which means we are removing 2 students, leaving $ z - 2 $ students.\n\n- The **total score of the remaining students** is:  \n  $$\n  zy - (\\text{highest} + \\text{lowest}) = zy - 2x\n  $$\n\n- Therefore, the **average score of the remaining students** is:  \n  $$\n  \\frac{zy - 2x}{z - 2}\n  $$\n\nThis matches **option D**.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 236
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly derive the formula for the average score of the class excluding the highest and lowest scorers. They both show that:\n\n- The total score of the class is $ zy $.\n- The sum of the highest and lowest scores is $ 2x $.\n- Therefore, the total score of the remaining $ z - 2 $ students is $ zy - 2x $.\n- The average of these $ z - 2 $ students is $ \\frac{zy - 2x}{z - 2} $.\n\nThis matches **Option D**.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 130
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

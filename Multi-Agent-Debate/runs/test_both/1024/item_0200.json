@@ -1,0 +1,61 @@
+{
+  "row": 200,
+  "question": "The difference between simple interest and C.I. at the same rate for Rs.5000 for 2 years in Rs.72. The rate of interest is?\nA)10%\nB)12%\nC)6%\nD)8%\nE)4%",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the rate of interest be $ r\\% $ per annum.\n\n**Simple Interest (SI)** for 2 years:\n$$\nSI = \\frac{P \\times r \\times t}{100} = \\frac{5000 \\times r \\times 2}{100} = 100r\n$$\n\n**Compound Interest (CI)** for 2 years:\n$$\nCI = P\\left(1 + \\frac{r}{100}\\right)^2 - P = 5000\\left(1 + \\frac{r}{100}\\right)^2 - 5000\n$$\n\nGiven that:\n$$\nCI - SI = 72\n$$\n\nSubstitute:\n$$\n5000\\left(1 + \\frac{r}{100}\\right)^2 - 5000 - 100r = 72\n$$\n\nSimplify:\n$$\n5000\\left[\\left(1 + \\frac{r}{100}\\right)^2 - 1\\right] - 100r = 72\n$$\n\n$$\n5000\\left[\\frac{2r}{100} + \\frac{r^2}{10000}\\right] - 100r = 72\n$$\n\n$$\n5000 \\times \\frac{2r}{100} + 5000 \\times \\frac{r^2}{10000} - 100r = 72\n$$\n\n$$\n100r + \\frac{r^2}{2} - 100r = 72\n$$\n\n$$\n\\frac{r^2}{2} = 72\n$$\n\n$$\nr^2 = 144\n$$\n\n$$\nr = 12\n$$\n\n**Answer: B) 12%**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 99,
+          "completion_tokens": 430
+        }
+      },
+      {
+        "content": "To find the rate of interest, we use the formula for the difference between compound interest (C.I.) and simple interest (S.I.) for 2 years:\n\n$$\n\\text{Difference} = P \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - r \\right)\n$$\n\nGiven:\n- Principal (P) = Rs. 5000\n- Time (T) = 2 years\n- Difference = Rs. 72\n\nSubstitute into the formula:\n\n$$\n72 = 5000 \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - \\frac{r}{100} \\right)\n$$\n\nSimplify the expression inside the parentheses:\n\n$$\n\\left(1 + \\frac{r}{100}\\right)^2 - 1 - \\frac{r}{100} = \\left(1 + \\frac{2r}{100} + \\frac{r^2}{10000}\\right) - 1 - \\frac{r}{100} = \\frac{r}{100} + \\frac{r^2}{10000}\n$$\n\nSo:\n\n$$\n72 = 5000 \\left( \\frac{r}{100} + \\frac{r^2}{10000} \\right)\n$$\n\nDivide both sides by 5000:\n\n$$\n\\frac{72}{5000} = \\frac{r}{100} + \\frac{r^2}{10000}\n$$\n\n$$\n0.0144 = \\frac{r}{100} + \\frac{r^2}{10000}\n$$\n\nMultiply both sides by 10000 to eliminate denominators:\n\n$$\n144 = 100r + r^2\n$$\n\n$$\nr^2 + 100r - 144 = 0\n$$\n\nSolve the quadratic equation:\n\n$$\nr = \\frac{-100 \\pm \\sqrt{100^2 + 4 \\cdot 144}}{2} = \\frac{-100 \\pm \\sqrt{10000 + 576}}{2} = \\frac{-100 \\pm \\sqrt{10576}}{2}\n$$\n\n$$\n\\sqrt{10576} = 102.84\n$$\n\n$$\nr = \\frac{-100 + 102.84}{2} = \\frac{2.84}{2} = 1.42\n$$\n\nThis is not matching the options. Let's try plugging in the options directly.\n\nTry **r = 12%**:\n\n- S.I. = $ \\frac{5000 \\times 12 \\times 2}{100} = 1200 $\n- C.I. = $ 5000 \\left(1 + \\frac{12}{100}\\right)^2 - 5000 = 5000 \\times 1.2544 - 5000 = 6272 - 5000 = 1272 $\n- Difference = 1272 - 1200 = **72**\n\nThis matches the given difference.\n\n**Justification**: The rate of interest is 12%, as it satisfies the condition that the difference between C.I. and S.I. is Rs. 72.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 806
+        }
+      },
+      {
+        "content": "To find the rate of interest, we use the formula for the difference between compound interest (C.I.) and simple interest (S.I.) for 2 years:\n\n$$\n\\text{Difference} = P \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - r \\right)\n$$\n\nGiven:\n- Principal (P) = Rs. 5000\n- Time (T) = 2 years\n- Difference = Rs. 72\n\nSubstitute into the formula:\n\n$$\n72 = 5000 \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - \\frac{r}{100} \\right)\n$$\n\nSimplify the expression inside the parentheses:\n\n$$\n\\left(1 + \\frac{r}{100}\\right)^2 - 1 - \\frac{r}{100} = \\left(1 + \\frac{2r}{100} + \\frac{r^2}{10000}\\right) - 1 - \\frac{r}{100} = \\frac{r}{100} + \\frac{r^2}{10000}\n$$\n\nSo:\n\n$$\n72 = 5000 \\left( \\frac{r}{100} + \\frac{r^2}{10000} \\right)\n$$\n\nDivide both sides by 5000:\n\n$$\n\\frac{72}{5000} = \\frac{r}{100} + \\frac{r^2}{10000}\n$$\n\n$$\n0.0144 = \\frac{r}{100} + \\frac{r^2}{10000}\n$$\n\nMultiply both sides by 10000:\n\n$$\n144 = 100r + r^2\n$$\n\n$$\nr^2 + 100r - 144 = 0\n$$\n\nSolve the quadratic equation:\n\n$$\nr = \\frac{-100 \\pm \\sqrt{100^2 + 4 \\cdot 144}}{2} = \\frac{-100 \\pm \\sqrt{10000 + 576}}{2} = \\frac{-100 \\pm \\sqrt{10576}}{2}\n$$\n\n$$\n\\sqrt{10576} = 102.84\n$$\n\n$$\nr = \\frac{-100 + 102.84}{2} = \\frac{2.84}{2} = 1.42\n$$\n\nThis is not matching any of the options. Let's try plugging in the options:\n\n**Try r = 12%:**\n\n$$\n\\text{C.I.} = 5000 \\left(1 + \\frac{12}{100}\\right)^2 = 5000 \\times 1.2544 = 6272\n$$\n$$\n\\text{S.I.} = 5000 \\times \\frac{12}{100} \\times 2 = 1200\n$$\n$$\n\\text{Difference} = 6272 - 5000 - 1200 = 72\n$$\n\nThis matches the given difference.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 770
+        }
+      }
+    ],
+    [
+      {
+        "content": "The difference between compound interest and simple interest for 2 years is given as Rs. 72 on a principal of Rs. 5000. Using the formula:\n\n$$\n\\text{Difference} = P \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - \\frac{2r}{100} \\right)\n$$\n\nSubstituting $ P = 5000 $ and the difference = 72:\n\n$$\n72 = 5000 \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - \\frac{2r}{100} \\right)\n$$\n\nTesting $ r = 12\\% $:\n\n$$\n\\text{C.I.} = 5000 \\left(1 + \\frac{12}{100}\\right)^2 = 5000 \\times 1.2544 = 6272\n$$\n$$\n\\text{S.I.} = 5000 \\times \\frac{12}{100} \\times 2 = 1200\n$$\n$$\n\\text{Difference} = 6272 - 5000 - 1200 = 72\n$$\n\nThis matches the given difference.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 899,
+          "completion_tokens": 305
+        }
+      },
+      {
+        "content": "The difference between compound interest and simple interest for 2 years is given as Rs. 72 on a principal of Rs. 5000. Using the formula for the difference:\n\n$$\n\\text{Difference} = P \\left( \\left(1 + \\frac{r}{100}\\right)^2 - 1 - r \\right)\n$$\n\nSubstituting $ P = 5000 $ and solving for $ r $, we find that $ r = 12\\% $ satisfies the condition, as shown in the detailed calculation.\n\n**Justification**: The rate of interest is 12%, as it results in the correct difference of Rs. 72 between compound and simple interest.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 900,
+          "completion_tokens": 156
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly derive the rate of interest as 12%, using appropriate formulas and calculations. The key steps involve calculating the difference between compound interest and simple interest for 2 years and solving for the rate.\n\n**Justification**: The calculations confirm that a 12% rate of interest results in a difference of Rs. 72 between compound and simple interest for Rs. 5000 over 2 years.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 901,
+          "completion_tokens": 96
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

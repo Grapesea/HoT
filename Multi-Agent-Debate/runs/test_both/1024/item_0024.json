@@ -1,0 +1,61 @@
+{
+  "row": 24,
+  "question": "On a normal day Bill usually averages about 15 mph when riding his bicycle. On a windy day, his speed is reduced by 4 mph. How far can Bill travel on a windy day in 21 minutes? Round to the nearest hundredth.\nA)2 miles\nB)2.25 miles\nC)3.25 miles\nD)3.85 miles\nE)2.85 miles",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "On a normal day, Bill's speed is 15 mph. On a windy day, his speed is reduced by 4 mph, so his speed becomes:\n\n$$\n15 - 4 = 11 \\text{ mph}\n$$\n\nHe travels for 21 minutes, which is:\n\n$$\n\\frac{21}{60} = 0.35 \\text{ hours}\n$$\n\nDistance = speed × time:\n\n$$\n11 \\times 0.35 = 3.85 \\text{ miles}\n$$\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 130,
+          "completion_tokens": 120
+        }
+      },
+      {
+        "content": "To solve this problem, we need to determine how far Bill can travel on a windy day in 21 minutes.\n\n### Step 1: Determine Bill's speed on a windy day\n- On a normal day, Bill's speed = 15 mph\n- On a windy day, his speed is reduced by 4 mph  \n  → Windy day speed = 15 mph - 4 mph = **11 mph**\n\n### Step 2: Convert time from minutes to hours\n- 21 minutes = 21/60 hours = **0.35 hours**\n\n### Step 3: Use the formula for distance\n$$\n\\text{Distance} = \\text{Speed} \\times \\text{Time}\n$$\n$$\n\\text{Distance} = 11 \\, \\text{mph} \\times 0.35 \\, \\text{hours} = 3.85 \\, \\text{miles}\n$$\n\n### Final Answer:\n**3.85 miles**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 131,
+          "completion_tokens": 218
+        }
+      },
+      {
+        "content": "To solve this, we first determine Bill's speed on a windy day:\n\n- Normal speed: 15 mph  \n- Wind reduces speed by 4 mph → **15 - 4 = 11 mph**\n\nNext, convert 21 minutes to hours:\n\n- 21 minutes = $ \\frac{21}{60} = 0.35 $ hours\n\nNow calculate the distance:\n\n- Distance = speed × time  \n- Distance = $ 11 \\times 0.35 = 3.85 $ miles\n\n**Answer: D) 3.85 miles**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 131,
+          "completion_tokens": 131
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculate Bill's reduced speed as 11 mph and convert 21 minutes to 0.35 hours. Using the formula **Distance = Speed × Time**, they compute:\n\n$$\n11 \\times 0.35 = 3.85 \\text{ miles}\n$$\n\nThis matches option **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 625,
+          "completion_tokens": 76
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate Bill's reduced speed as 11 mph and convert 21 minutes to 0.35 hours. Using the formula **Distance = Speed × Time**, they compute:\n\n$$\n11 \\times 0.35 = 3.85 \\text{ miles}\n$$\n\nThis matches option D.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 626,
+          "completion_tokens": 79
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate Bill's speed on a windy day as **11 mph** and convert **21 minutes** to **0.35 hours**. Using the formula **Distance = Speed × Time**, they compute:\n\n$$\n11 \\times 0.35 = 3.85 \\text{ miles}\n$$\n\nThis matches option **D**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 626,
+          "completion_tokens": 87
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

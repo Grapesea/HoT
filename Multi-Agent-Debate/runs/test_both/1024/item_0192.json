@@ -1,0 +1,61 @@
+{
+  "row": 192,
+  "question": "A two digit number exceeds the sum of the digits of that number by 18. If the digit at the unit's place is double the digit in the ten's place, what is the number?\nA)12\nB)24\nC)42\nD)48\nE)49",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the two-digit number be represented as $10x + y$, where $x$ is the tens digit and $y$ is the units digit.\n\nWe are given two conditions:\n\n1. The number exceeds the sum of its digits by 18:\n   $$\n   10x + y = (x + y) + 18\n   $$\n   Simplify:\n   $$\n   10x + y = x + y + 18 \\Rightarrow 9x = 18 \\Rightarrow x = 2\n   $$\n\n2. The digit at the unit's place is double the digit in the ten's place:\n   $$\n   y = 2x\n   $$\n   Since $x = 2$, then $y = 4$.\n\nSo the number is:\n$$\n10x + y = 10(2) + 4 = 24\n$$\n\n**Answer: B) 24**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 208
+        }
+      },
+      {
+        "content": "Let the two-digit number be represented as $10x + y$, where $x$ is the tens digit and $y$ is the units digit.\n\nWe are given two conditions:\n\n1. The number exceeds the sum of its digits by 18:\n   $$\n   10x + y = (x + y) + 18\n   $$\n   Simplify:\n   $$\n   10x + y = x + y + 18 \\Rightarrow 9x = 18 \\Rightarrow x = 2\n   $$\n\n2. The digit at the unit's place is double the digit in the ten's place:\n   $$\n   y = 2x\n   $$\n   Since $x = 2$, then:\n   $$\n   y = 2 \\times 2 = 4\n   $$\n\nSo the number is:\n$$\n10x + y = 10(2) + 4 = 24\n$$\n\n**Check:**\n- Sum of digits: $2 + 4 = 6$\n- Number: $24$\n- Difference: $24 - 6 = 18$ ✅\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 256
+        }
+      },
+      {
+        "content": "Let the two-digit number be represented as $10x + y$, where $x$ is the tens digit and $y$ is the units digit.\n\nWe are given two conditions:\n\n1. The number exceeds the sum of its digits by 18:\n   $$\n   10x + y = (x + y) + 18\n   $$\n   Simplify:\n   $$\n   10x + y = x + y + 18 \\Rightarrow 9x = 18 \\Rightarrow x = 2\n   $$\n\n2. The digit at the unit's place is double the digit in the ten's place:\n   $$\n   y = 2x\n   $$\n   Since $x = 2$, then $y = 4$.\n\nSo the number is:\n$$\n10x + y = 10(2) + 4 = 24\n$$\n\n**Answer: B) 24**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 208
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly solve the problem using algebraic representation and logical deduction. The key steps are:\n\n- Represent the number as $10x + y$.\n- Use the condition that the number exceeds the sum of its digits by 18:  \n  $$\n  10x + y = (x + y) + 18 \\Rightarrow 9x = 18 \\Rightarrow x = 2\n  $$\n- Use the second condition that the unit's digit is double the tens digit:  \n  $$\n  y = 2x = 4\n  $$\n- Therefore, the number is $10x + y = 10(2) + 4 = 24$.\n\n**Check:**  \n- Sum of digits: $2 + 4 = 6$  \n- Difference: $24 - 6 = 18$ ✅\n\n**Answer: B) 24**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 206
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the equations and solve them step by step. The key steps are:\n\n- Representing the number as $10x + y$\n- Using the condition that the number exceeds the sum of its digits by 18:  \n  $$\n  10x + y = (x + y) + 18 \\Rightarrow 9x = 18 \\Rightarrow x = 2\n  $$\n- Using the condition that the unit's digit is double the tens digit:  \n  $$\n  y = 2x = 4\n  $$\n- Therefore, the number is $10(2) + 4 = 24$\n\nThis matches option **B**.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 799,
+          "completion_tokens": 161
+        }
+      },
+      {
+        "content": "Both peers correctly solve the problem using the same method and arrive at the same answer, **24**, which satisfies all given conditions:\n\n- The number is **24**.\n- The sum of its digits is **2 + 4 = 6**.\n- The difference between the number and the sum of its digits is **24 - 6 = 18**, which matches the condition.\n- The unit's digit (4) is **double** the tens digit (2).\n\nAll steps are logically sound and consistent.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 798,
+          "completion_tokens": 112
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

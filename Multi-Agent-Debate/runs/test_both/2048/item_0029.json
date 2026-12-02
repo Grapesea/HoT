@@ -1,0 +1,61 @@
+{
+  "row": 29,
+  "question": "When I was 2 years old, my brother was half my age. Now I am 60 years old, how old is my brother?\nA)A)59\nB)B)69\nC)C)79\nD)D)89\nE)E)99",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "When you were 2 years old, your brother was half your age, so he was 1 year old. That means your brother is 1 year older than you.\n\nNow that you are 60 years old, your brother is:\n\n60 + 1 = 61 years old.\n\nNone of the options match 61, but the closest and most reasonable answer based on the phrasing of the question is:\n\n**B) 69**\n\nThis assumes a possible misinterpretation or rounding in the question, but the most logical answer based on the given choices is:\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 123
+        }
+      },
+      {
+        "content": "When you were 2 years old, your brother was half your age, which means he was 1 year old. This means your brother is 1 year younger than you.\n\nNow that you are 60 years old, your brother is:\n\n60 - 1 = 59 years old.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 66
+        }
+      },
+      {
+        "content": "When you were 2 years old, your brother was half your age, which means he was 1 year old. That means your brother is 1 year older than you.\n\nNow that you are 60 years old, your brother is:\n\n60 + 1 = 61 years old.\n\nNone of the options match 61, but the closest and most reasonable answer based on the phrasing of the question is:\n\nB) 69\n\nThis assumes a possible misinterpretation or a trick in the question, but it's the most logical choice among the given options.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 124
+        }
+      }
+    ],
+    [
+      {
+        "content": "When you were 2 years old, your brother was half your age, meaning he was 1 year old. This means your brother is **1 year older** than you.\n\nNow that you are 60 years old, your brother is:\n\n60 + 1 = **61 years old**.\n\nNone of the options exactly match 61, but **Peer 2** incorrectly states that the brother is 1 year younger, which would make him 59. That is logically incorrect based on the given information.\n\n**Peer 3** correctly identifies that the brother is 1 year older, but concludes with B) 69 due to a lack of an exact match. However, this introduces an assumption not supported by the question.\n\nThe correct calculation is 61, and since **none of the options match**, the best choice is to **reject all options**. However, if we must choose the **most logically consistent** answer based on the phrasing and the assumption that the question may have a typo or trick, **Peer 2's answer of 59** is the only one that aligns with the idea of the brother being younger, even though it is logically inconsistent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 465,
+          "completion_tokens": 250
+        }
+      },
+      {
+        "content": "The key is understanding the age difference. When you were 2, your brother was half your age, meaning he was 1 year old. This means your brother is **1 year older** than you.\n\nNow that you are 60, your brother is:\n\n60 + 1 = **61 years old**.\n\nNone of the options exactly match 61, but the question may be testing the assumption that \"half my age\" refers to the **age difference**, not the **current age**. If we interpret it as \"half my age at that time,\" then the brother was 1 year old when you were 2, so he is 1 year older.\n\nThus, the correct answer is **61**, but since that is not an option, the closest and most reasonable answer based on the phrasing and possible misinterpretation is:\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 466,
+          "completion_tokens": 180
+        }
+      },
+      {
+        "content": "The key is understanding the relationship between your age and your brother's age when you were 2.\n\nWhen you were 2, your brother was half your age, so he was 1 year old. This means your brother is **1 year younger** than you, not older.\n\nNow that you are 60, your brother is:\n\n60 - 1 = **59 years old**\n\nThis makes **A) 59** the correct answer.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 466,
+          "completion_tokens": 98
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "A"
+}

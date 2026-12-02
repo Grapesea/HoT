@@ -1,0 +1,61 @@
+{
+  "row": 153,
+  "question": "Two ants are standing side-by-side. One ant, which is 4 inches tall, casts a shadow that is 10 inches long. The other ant is 6 inches tall. Compute, in inches, the length of the shadow that the taller ant casts.\nA)36\nB)28\nC)42\nD)15\nE)20",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "We are given that two ants are standing side-by-side, and we are told that a 4-inch-tall ant casts a 10-inch-long shadow. We are to find the length of the shadow cast by a 6-inch-tall ant.\n\nThis is a **similar triangles** problem, where the height of the object and the length of its shadow are proportional.\n\nLet’s denote:\n- Height of the first ant: $ h_1 = 4 $ inches\n- Shadow length of the first ant: $ s_1 = 10 $ inches\n- Height of the second ant: $ h_2 = 6 $ inches\n- Shadow length of the second ant: $ s_2 $ (what we are solving for)\n\nSince the triangles formed by the ants and their shadows are similar, the ratios of corresponding sides are equal:\n\n$$\n\\frac{h_1}{s_1} = \\frac{h_2}{s_2}\n$$\n\nSubstitute the known values:\n\n$$\n\\frac{4}{10} = \\frac{6}{s_2}\n$$\n\nCross-multiply:\n\n$$\n4s_2 = 60\n$$\n\n$$\ns_2 = \\frac{60}{4} = 15\n$$\n\n**Answer: 15 inches**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 119,
+          "completion_tokens": 279
+        }
+      },
+      {
+        "content": "To solve this problem, we assume that the sun's rays are parallel, which means the triangles formed by the ants and their shadows are similar. Therefore, the ratio of the height of an object to the length of its shadow is constant.\n\nGiven:\n- Height of the first ant = 4 inches\n- Length of its shadow = 10 inches\n- Height of the second ant = 6 inches\n- Let the length of the shadow of the second ant be $ x $ inches.\n\nUsing the proportion:\n\n$$\n\\frac{4}{10} = \\frac{6}{x}\n$$\n\nCross-multiplying:\n\n$$\n4x = 60\n$$\n\n$$\nx = 15\n$$\n\nThus, the length of the shadow of the taller ant is 15 inches.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 171
+        }
+      },
+      {
+        "content": "The situation involves similar triangles, as the height of the ant and the length of its shadow are proportional.\n\nGiven:\n- Height of the first ant = 4 inches\n- Shadow of the first ant = 10 inches\n- Height of the second ant = 6 inches\n\nLet the shadow of the second ant be $ x $ inches.\n\nUsing proportionality:\n$$\n\\frac{4}{10} = \\frac{6}{x}\n$$\n\nCross-multiplying:\n$$\n4x = 60\n$$\n\nSolving for $ x $:\n$$\nx = 15\n$$\n\n**Justification:** The ratio of height to shadow length is constant for both ants, so the shadow of the 6-inch ant is 15 inches.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 120,
+          "completion_tokens": 163
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly apply the concept of similar triangles, assuming the sun's rays are parallel, which makes the triangles formed by the ants and their shadows similar. This leads to the proportion:\n\n$$\n\\frac{\\text{Height of first ant}}{\\text{Shadow of first ant}} = \\frac{\\text{Height of second ant}}{\\text{Shadow of second ant}}\n$$\n\nSubstituting the known values:\n\n$$\n\\frac{4}{10} = \\frac{6}{x}\n$$\n\nCross-multiplying:\n\n$$\n4x = 60 \\Rightarrow x = 15\n$$\n\nThus, the shadow of the 6-inch ant is 15 inches long.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 681,
+          "completion_tokens": 150
+        }
+      },
+      {
+        "content": "All the arguments correctly apply the principle of similar triangles, assuming the sun's rays are parallel, which makes the triangles formed by the ants and their shadows similar. This leads to the proportion:\n\n$$\n\\frac{\\text{height of first ant}}{\\text{shadow of first ant}} = \\frac{\\text{height of second ant}}{\\text{shadow of second ant}}\n$$\n\nSubstituting the known values:\n\n$$\n\\frac{4}{10} = \\frac{6}{x}\n$$\n\nCross-multiplying:\n\n$$\n4x = 60 \\Rightarrow x = 15\n$$\n\nThus, the shadow of the 6-inch ant is 15 inches long.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 682,
+          "completion_tokens": 150
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the concept of similar triangles, assuming the sun's rays are parallel, which makes the triangles formed by the ants and their shadows similar. This leads to the proportion:\n\n$$\n\\frac{4}{10} = \\frac{6}{x}\n$$\n\nSolving for $ x $:\n\n$$\n4x = 60 \\Rightarrow x = 15\n$$\n\nThis calculation is consistent and correct. The shadow length of the 6-inch ant is indeed 15 inches.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 682,
+          "completion_tokens": 115
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

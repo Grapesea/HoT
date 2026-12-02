@@ -1,0 +1,61 @@
+{
+  "row": 246,
+  "question": "Alice wants to put up fencing around three sides of her rectangular yard and leave one side of 10 meters unfenced. If the yard has an area of 240 square meters, how many meters of fencing does she need?\nA)58\nB)62\nC)66\nD)70\nE)74",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "Let the dimensions of the rectangular yard be:\n\n- Length = $ x $ meters\n- Width = $ y $ meters\n\nAlice is fencing **three sides** of the yard and leaving **one side of 10 meters unfenced**. This implies that the unfenced side is either the **length** or the **width**, and it is 10 meters.\n\nWe are also given that the **area** of the yard is:\n\n$$\nx \\cdot y = 240 \\quad \\text{(1)}\n$$\n\nNow, we consider the two cases for the unfenced side:\n\n---\n\n### **Case 1: The unfenced side is the length $ x = 10 $ meters**\n\nThen the fencing is required for:\n\n- One length $ x = 10 $\n- Two widths $ y $\n\nSo total fencing needed:\n\n$$\nF = x + 2y = 10 + 2y\n$$\n\nFrom equation (1):\n\n$$\nx \\cdot y = 240 \\Rightarrow 10y = 240 \\Rightarrow y = 24\n$$\n\nThen:\n\n$$\nF = 10 + 2(24) = 10 + 48 = 58\n$$\n\n---\n\n### **Case 2: The unfenced side is the width $ y = 10 $ meters**\n\nThen the fencing is required for:\n\n- Two lengths $ x $\n- One width $ y = 10 $\n\nSo total fencing needed:\n\n$$\nF = 2x + y = 2x + 10\n$$\n\nFrom equation (1):\n\n$$\nx \\cdot y = 240 \\Rightarrow x \\cdot 10 = 240 \\Rightarrow x = 24\n$$\n\nThen:\n\n$$\nF = 2(24) + 10 = 48 + 10 = 58\n$$\n\n---\n\nIn both cases, the total fencing required is **58 meters**.\n\n### ✅ Final Answer: **A) 58**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 113,
+          "completion_tokens": 435
+        }
+      },
+      {
+        "content": "To solve this problem, we need to determine the total length of fencing required for three sides of a rectangular yard, with one side of 10 meters left unfenced.\n\n### Step 1: Understand the setup\n- The yard is **rectangular**.\n- One side of **10 meters** is **unfenced**.\n- Fencing is required for the **other three sides**.\n- The **area** of the yard is **240 square meters**.\n\nLet’s define:\n- Let the **length** of the side that is **unfenced** be **10 meters**.\n- Let the **width** of the yard be **w** meters.\n\n### Step 2: Use the area formula\n$$\n\\text{Area} = \\text{length} \\times \\text{width}\n$$\n$$\n240 = 10 \\times w \\Rightarrow w = \\frac{240}{10} = 24 \\text{ meters}\n$$\n\n### Step 3: Calculate the fencing required\nFencing is needed for:\n- One **length** (10 meters)\n- Two **widths** (24 meters each)\n\n$$\n\\text{Total fencing} = 10 + 2 \\times 24 = 10 + 48 = 58 \\text{ meters}\n$$\n\n### Step 4: Final Answer\n**A) 58**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 114,
+          "completion_tokens": 306
+        }
+      },
+      {
+        "content": "We are told that Alice wants to fence **three sides** of a **rectangular yard**, and one side of **10 meters** is **unfenced**. The **area** of the yard is **240 square meters**.\n\nLet’s define the sides of the rectangle:\n\n- Let the **length** be **L** meters.\n- Let the **width** be **W** meters.\n\nWe are told that **one side of 10 meters is unfenced**. This could mean that either the **length** or the **width** is 10 meters. Let's consider both cases.\n\n---\n\n### **Case 1: Length = 10 meters**\n\nThen the **width** is:\n\n$$\n\\text{Area} = L \\times W = 10 \\times W = 240 \\Rightarrow W = \\frac{240}{10} = 24 \\text{ meters}\n$$\n\nShe is fencing **three sides**: two widths and one length.\n\n$$\n\\text{Fencing needed} = 2W + L = 2(24) + 10 = 48 + 10 = 58 \\text{ meters}\n$$\n\n---\n\n### **Case 2: Width = 10 meters**\n\nThen the **length** is:\n\n$$\n\\text{Area} = L \\times W = L \\times 10 = 240 \\Rightarrow L = \\frac{240}{10} = 24 \\text{ meters}\n$$\n\nShe is fencing **three sides**: two lengths and one width.\n\n$$\n\\text{Fencing needed} = 2L + W = 2(24) + 10 = 48 + 10 = 58 \\text{ meters}\n$$\n\n---\n\nIn both cases, the amount of fencing needed is **58 meters**.\n\n---\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 114,
+          "completion_tokens": 407
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the dimensions of the rectangular yard be:\n\n- One side (say, the width) is **10 meters** (unfenced).\n- The area is **240 square meters**, so the other side (length) is:\n\n$$\n\\text{Length} = \\frac{240}{10} = 24 \\text{ meters}\n$$\n\nAlice is fencing **three sides**: two lengths and one width.\n\n$$\n\\text{Fencing required} = 2 \\times 24 + 10 = 48 + 10 = 58 \\text{ meters}\n$$\n\n---\n\n**FINAL: A**",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 712,
+          "completion_tokens": 138
+        }
+      },
+      {
+        "content": "The problem states that Alice is fencing **three sides** of a **rectangular yard** and **leaving one side of 10 meters unfenced**. The **area** of the yard is **240 square meters**.\n\n### Key Assumptions:\n- The **unfenced side** is one of the **lengths** or **widths**.\n- The **area** is given by $ A = L \\times W = 240 $.\n- If the **unfenced side is a width**, then $ W = 10 $, and $ L = \\frac{240}{10} = 24 $.\n- Fencing is required for: **2 lengths** and **1 width**.\n\n### Calculation:\n$$\n\\text{Fencing} = 2L + W = 2(24) + 10 = 48 + 10 = 58 \\text{ meters}\n$$\n\nThis matches the result from the previous reasoning.\n\n### Justification:\nThe setup and calculations are consistent with the given information. The assumption that the unfenced side is a width is valid, and the area and fencing formula are applied correctly.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 713,
+          "completion_tokens": 255
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly identify that the unfenced side is one of the widths (10 meters), and use the area formula $ A = L \\times W $ to find the length $ L = 24 $ meters. They then calculate the total fencing required for the three sides: $ 2L + W = 2(24) + 10 = 58 $ meters.\n\nThis is consistent with the problem statement and calculations.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 714,
+          "completion_tokens": 101
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

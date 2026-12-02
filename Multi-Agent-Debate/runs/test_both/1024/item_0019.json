@@ -1,0 +1,61 @@
+{
+  "row": 19,
+  "question": "[5 + ? × 19 - 15 - 7]/[13 × 13 - 156] = 6\nA)4\nB)4.5\nC)5\nD)5.5\nE)6.5",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "We are given the equation:\n\n$$\n\\frac{5 + ? \\times 19 - 15 - 7}{13 \\times 13 - 156} = 6\n$$\n\n### Step 1: Simplify the denominator\n$$\n13 \\times 13 = 169\n$$\n$$\n169 - 156 = 13\n$$\n\nSo the equation becomes:\n$$\n\\frac{5 + ? \\times 19 - 15 - 7}{13} = 6\n$$\n\n### Step 2: Simplify the numerator\n$$\n5 - 15 - 7 = -17\n$$\nSo the equation becomes:\n$$\n\\frac{? \\times 19 - 17}{13} = 6\n$$\n\n### Step 3: Multiply both sides by 13\n$$\n? \\times 19 - 17 = 78\n$$\n\n### Step 4: Solve for ?\n$$\n? \\times 19 = 78 + 17 = 95\n$$\n$$\n? = \\frac{95}{19} = 5\n$$\n\n### Final Answer:\n**C) 5**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 99,
+          "completion_tokens": 278
+        }
+      },
+      {
+        "content": "We are given the equation:\n\n$$\n\\frac{5 + ? \\times 19 - 15 - 7}{13 \\times 13 - 156} = 6\n$$\n\n### Step 1: Simplify the denominator\n$$\n13 \\times 13 = 169\n$$\n$$\n169 - 156 = 13\n$$\n\nSo the equation becomes:\n$$\n\\frac{5 + ? \\times 19 - 15 - 7}{13} = 6\n$$\n\n### Step 2: Simplify the numerator\n$$\n5 - 15 - 7 = -17\n$$\nSo the equation becomes:\n$$\n\\frac{? \\times 19 - 17}{13} = 6\n$$\n\n### Step 3: Multiply both sides by 13\n$$\n? \\times 19 - 17 = 78\n$$\n\n### Step 4: Solve for ?\n$$\n? \\times 19 = 78 + 17 = 95\n$$\n$$\n? = \\frac{95}{19} = 5\n$$\n\n### Final Answer:\n**C) 5**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 278
+        }
+      },
+      {
+        "content": "We are given the equation:\n\n$$\n\\frac{5 + ? \\times 19 - 15 - 7}{13 \\times 13 - 156} = 6\n$$\n\n### Step 1: Simplify the denominator\n$$\n13 \\times 13 = 169\n$$\n$$\n169 - 156 = 13\n$$\n\nSo the equation becomes:\n$$\n\\frac{5 + ? \\times 19 - 15 - 7}{13} = 6\n$$\n\n### Step 2: Simplify the numerator\n$$\n5 - 15 - 7 = -17\n$$\nSo the equation becomes:\n$$\n\\frac{? \\times 19 - 17}{13} = 6\n$$\n\n### Step 3: Multiply both sides by 13\n$$\n? \\times 19 - 17 = 78\n$$\n\n### Step 4: Solve for ?\n$$\n? \\times 19 = 78 + 17 = 95\n$$\n$$\n? = \\frac{95}{19} = 5\n$$\n\n### Final Answer:\n**C) 5**\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 278
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers have followed the same correct steps:\n\n1. Simplified the denominator: $13 \\times 13 - 156 = 169 - 156 = 13$.\n2. Simplified the numerator: $5 - 15 - 7 = -17$, so the expression becomes $? \\times 19 - 17$.\n3. Set up the equation: $\\frac{? \\times 19 - 17}{13} = 6$.\n4. Solved: $? \\times 19 - 17 = 78$, then $? \\times 19 = 95$, so $? = \\frac{95}{19} = 5$.\n\nAll steps are logically sound and lead to the correct answer.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 974,
+          "completion_tokens": 178
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 followed the same correct steps:\n\n1. Simplified the denominator: $13 \\times 13 - 156 = 169 - 156 = 13$.  \n2. Simplified the numerator: $5 - 15 - 7 = -17$, so the expression becomes $? \\times 19 - 17$.  \n3. Set up the equation: $\\frac{? \\times 19 - 17}{13} = 6$.  \n4. Multiplied both sides by 13: $? \\times 19 - 17 = 78$.  \n5. Solved for $? \\times 19 = 95$, so $? = \\frac{95}{19} = 5$.  \n\nAll steps are valid and lead to the correct answer.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 975,
+          "completion_tokens": 192
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 have followed the same correct steps:\n\n1. Simplified the denominator: $13 \\times 13 - 156 = 169 - 156 = 13$.\n2. Simplified the numerator: $5 - 15 - 7 = -17$, so the expression becomes $ ? \\times 19 - 17 $.\n3. Set up the equation: $ \\frac{? \\times 19 - 17}{13} = 6 $.\n4. Solved for $ ? $: $ ? \\times 19 - 17 = 78 $, so $ ? \\times 19 = 95 $, and $ ? = \\frac{95}{19} = 5 $.\n\nAll steps are logically sound and mathematically correct.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 975,
+          "completion_tokens": 192
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

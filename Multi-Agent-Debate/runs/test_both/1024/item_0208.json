@@ -1,0 +1,61 @@
+{
+  "row": 208,
+  "question": "900 + 5 × 12 = ?\nA)820\nB)202\nC)420\nD)209\nE)960",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Following the order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n5 × 12 = 60\n\nThen we add 900:\n\n900 + 60 = 960\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 82,
+          "completion_tokens": 54
+        }
+      },
+      {
+        "content": "Following the order of operations (PEMDAS/BODMAS), we first perform the multiplication before the addition:\n\n$ 5 \\times 12 = 60 $\n\nThen add:\n\n$ 900 + 60 = 960 $\n\n**Justification:** The multiplication is done first, then the addition. The result is 960.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 83,
+          "completion_tokens": 79
+        }
+      },
+      {
+        "content": "Let's solve the expression step by step:\n\n900 + 5 × 12\n\nAccording to the order of operations (PEMDAS/BODMAS), we perform multiplication before addition:\n\n5 × 12 = 60\n\nNow add:\n\n900 + 60 = 960\n\nSo the correct answer is **E) 960**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 83,
+          "completion_tokens": 84
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly apply the order of operations (PEMDAS/BODMAS), performing the multiplication before the addition. \n\n5 × 12 = 60  \n900 + 60 = 960  \n\nThe correct answer is **E) 960**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 346,
+          "completion_tokens": 70
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly apply the order of operations (PEMDAS/BODMAS), performing the multiplication before the addition. \n\n$ 5 \\times 12 = 60 $, then $ 900 + 60 = 960 $.\n\n**Justification:** The multiplication takes precedence over addition, leading to the correct result of 960.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 347,
+          "completion_tokens": 87
+        }
+      },
+      {
+        "content": "Both peers correctly apply the order of operations (PEMDAS/BODMAS), performing the multiplication first and then the addition. The calculation is:\n\n5 × 12 = 60  \n900 + 60 = 960  \n\nThus, the correct answer is **E) 960**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 347,
+          "completion_tokens": 71
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

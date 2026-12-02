@@ -1,0 +1,61 @@
+{
+  "row": 171,
+  "question": "Christopher and Jonathan were having bets. They decide that a coin will be flipped twenty times and each time it turns heads, Christopher will give $2 to Jonathan and each time it turns out to be Tails, Jonathan will give 3$ to Christopher. After flipping for twenty times none of the both won or lost any amount.\nHow many times did the coin landed on Heads ?\nA)10\nB)23\nC)16\nD)18\nE)12",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let the number of **Heads** be $ x $, and the number of **Tails** be $ y $.\n\nWe are told:\n\n- Total flips: $ x + y = 20 $\n- Christopher gives $2 to Jonathan for each Head → Net loss for Christopher: $ 2x $\n- Jonathan gives $3 to Christopher for each Tail → Net gain for Christopher: $ 3y $\n- After 20 flips, **Christopher neither won nor lost any amount**, so:\n\n$$\n3y - 2x = 0\n$$\n\nNow solve the system:\n\n1. $ x + y = 20 $\n2. $ 3y = 2x $\n\nFrom (2): $ y = \\frac{2x}{3} $\n\nSubstitute into (1):\n\n$$\nx + \\frac{2x}{3} = 20 \\\\\n\\frac{3x + 2x}{3} = 20 \\\\\n\\frac{5x}{3} = 20 \\\\\nx = \\frac{60}{5} = 12\n$$\n\nSo, the number of **Heads** is **12**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 141,
+          "completion_tokens": 249
+        }
+      },
+      {
+        "content": "To solve this, let's define:\n\n- Let $ H $ be the number of **Heads**.\n- Let $ T $ be the number of **Tails**.\n\nWe are told:\n\n- The coin was flipped **20 times**, so:  \n  $$\n  H + T = 20\n  $$\n\n- For each **Head**, Christopher gives $2 to Jonathan → Net change for Christopher: **-2** per Head.\n- For each **Tail**, Jonathan gives $3 to Christopher → Net change for Christopher: **+3** per Tail.\n\nWe are told that **after 20 flips, Christopher neither won nor lost any amount**, so the **net change is 0**.\n\nSo, the total change in money for Christopher is:\n\n$$\n-2H + 3T = 0\n$$\n\nNow we have two equations:\n\n1. $ H + T = 20 $\n2. $ -2H + 3T = 0 $\n\nLet’s solve this system.\n\nFrom equation (1):  \n$$\nT = 20 - H\n$$\n\nSubstitute into equation (2):\n\n$$\n-2H + 3(20 - H) = 0 \\\\\n-2H + 60 - 3H = 0 \\\\\n-5H + 60 = 0 \\\\\n5H = 60 \\\\\nH = 12\n$$\n\nSo, the coin landed on **Heads 12 times**.\n\n**Check units and assumptions:**\n- Units are consistent (number of flips, dollars).\n- Assumptions are reasonable (no other factors affecting the outcome, fair coin, etc.).\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 142,
+          "completion_tokens": 352
+        }
+      },
+      {
+        "content": "Let's denote:\n\n- $ H $ = number of Heads\n- $ T $ = number of Tails\n\nWe know:\n- Total flips = 20 → $ H + T = 20 $\n- Christopher gives $2 to Jonathan for each Head → Net loss for Christopher = $ 2H $\n- Jonathan gives $3 to Christopher for each Tail → Net gain for Christopher = $ 3T $\n- After 20 flips, Christopher neither won nor lost any amount → Net change = 0\n\nSo:\n$$\n3T - 2H = 0\n$$\n\nNow solve the system of equations:\n\n1. $ H + T = 20 $\n2. $ 3T = 2H $\n\nFrom equation (2): $ T = \\frac{2H}{3} $\n\nSubstitute into equation (1):\n$$\nH + \\frac{2H}{3} = 20 \\\\\n\\frac{3H + 2H}{3} = 20 \\\\\n\\frac{5H}{3} = 20 \\\\\n5H = 60 \\\\\nH = 12\n$$\n\nSo, the coin landed on Heads **12 times**.\n\n**Answer: E)12**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 142,
+          "completion_tokens": 262
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let $ H $ be the number of **Heads** and $ T $ be the number of **Tails**.\n\nWe are given:\n- Total flips: $ H + T = 20 $\n- For each **Head**, Christopher loses $2 → Net loss for Christopher: $ 2H $\n- For each **Tail**, Jonathan loses $3 → Net loss for Jonathan: $ 3T $\n\nSince no one won or lost money overall, the total net loss for Christopher equals the total net gain for Jonathan:\n$$\n2H = 3T\n$$\n\nNow solve the system:\n1. $ H + T = 20 $\n2. $ 2H = 3T $\n\nFrom (2): $ T = \\frac{2H}{3} $\n\nSubstitute into (1):\n$$\nH + \\frac{2H}{3} = 20 \\\\\n\\frac{3H + 2H}{3} = 20 \\\\\n\\frac{5H}{3} = 20 \\\\\n5H = 60 \\\\\nH = 12\n$$\n\nSo, the coin landed on **Heads 12 times**.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 248
+        }
+      },
+      {
+        "content": "Let’s analyze the problem again:\n\n- Let $ H $ be the number of **Heads**.\n- Let $ T $ be the number of **Tails**.\n\nWe are told:\n\n1. Total flips: $ H + T = 20 $\n2. For each **Head**, Christopher gives $2 to Jonathan → Net loss for Christopher: $ 2H $\n3. For each **Tail**, Jonathan gives $3 to Christopher → Net gain for Christopher: $ 3T $\n\nSince no one won or lost money overall, the net change is zero:\n\n$$\n3T - 2H = 0 \\quad \\text{(Net gain = Net loss)}\n$$\n\nNow solve the system:\n\n1. $ H + T = 20 $\n2. $ 3T = 2H $\n\nFrom (2): $ T = \\frac{2H}{3} $\n\nSubstitute into (1):\n\n$$\nH + \\frac{2H}{3} = 20 \\\\\n\\frac{3H + 2H}{3} = 20 \\\\\n\\frac{5H}{3} = 20 \\\\\n5H = 60 \\\\\nH = 12\n$$\n\nSo, the number of **Heads** is **12**.\n\n**Check units and assumptions:**\n- Units are consistent (number of flips, dollars).\n- Assumptions are reasonable (fair coin, no external factors).\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 799,
+          "completion_tokens": 304
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly set up the equations and solve them to find that the number of **Heads** is **12**. The key equations are:\n\n- $ H + T = 20 $\n- $ 3T = 2H $\n\nSolving these gives $ H = 12 $, which matches the answer **E**.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 798,
+          "completion_tokens": 83
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

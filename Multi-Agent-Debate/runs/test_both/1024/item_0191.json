@@ -1,0 +1,61 @@
+{
+  "row": 191,
+  "question": "A pen company produces very fine quality of writing pens. Company knows that on average 10% of the produced pens are always defective so are rejected before packing. Company promises to deliver 7200 pens to its wholesaler at Rs. 10 each. It estimates the overall profit on all the manufactured pens to be 25%. What is the manufactured cost of each pen?\nA)Rs. 6\nB)Rs. 7.2\nC)Rs. 5.6\nD)Rs. 8\nE)None of these",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "To find the **manufactured cost of each pen**, we need to determine the **total cost** of producing all pens and then divide by the number of pens produced.\n\n---\n\n### Step 1: Understand the profit structure\n\n- The company **promises to deliver 7200 pens** to the wholesaler.\n- It **estimates an overall profit of 25%** on all the manufactured pens.\n- The **selling price per pen is Rs. 10**.\n\nLet’s denote:\n- $ C $ = total cost of manufacturing all pens\n- $ S $ = total selling price = $ 7200 \\times 10 = Rs. 72,000 $\n- Profit = 25% of total cost = $ 0.25C $\n\nSo, the total selling price is:\n$$\nS = C + 0.25C = 1.25C\n$$\n\n$$\n72,000 = 1.25C\n$$\n\n$$\nC = \\frac{72,000}{1.25} = 57,600\n$$\n\n---\n\n### Step 2: Find the cost per pen\n\nThe company **produces more than 7200 pens** because 10% are defective and rejected.\n\nLet $ x $ be the total number of pens produced.\n\n$$\nx - 0.10x = 7200 \\Rightarrow 0.90x = 7200 \\Rightarrow x = \\frac{7200}{0.90} = 8000\n$$\n\nSo, the company produces **8000 pens**.\n\nTotal cost = Rs. 57,600\n\nCost per pen = $ \\frac{57,600}{8000} = Rs. 7.2 $\n\n---\n\n### Final Answer:\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 158,
+          "completion_tokens": 413
+        }
+      },
+      {
+        "content": "To find the **manufactured cost of each pen**, we need to consider the **profit margin** and the **defective rate**.\n\n### Step-by-step:\n\n1. **Total pens promised to wholesaler**: 7200  \n2. **Defective rate**: 10% → 10% of total pens are defective and rejected.  \n   - So, defective pens = 10% of 7200 = 720  \n   - Therefore, **good pens** = 7200 - 720 = **6480**\n\n3. **Revenue from selling 7200 pens at Rs. 10 each**:  \n   $$\n   \\text{Revenue} = 7200 \\times 10 = \\text{Rs. } 72,000\n   $$\n\n4. **Profit is 25% of total cost**.  \n   Let the **total cost of manufacturing all pens** be $ C $.  \n   Then, profit = 25% of $ C $, so:  \n   $$\n   \\text{Revenue} = \\text{Cost} + \\text{Profit} = C + 0.25C = 1.25C\n   $$\n\n5. **Solve for total cost $ C $**:  \n   $$\n   1.25C = 72,000 \\Rightarrow C = \\frac{72,000}{1.25} = \\text{Rs. } 57,600\n   $$\n\n6. **Total number of pens manufactured**:  \n   Since 10% are defective, the total number of pens manufactured is:  \n   $$\n   \\frac{6480}{0.9} = 7200\n   $$\n\n7. **Manufactured cost per pen**:  \n   $$\n   \\frac{57,600}{7200} = \\text{Rs. } 8\n   $$\n\n### Justification:\n- We accounted for the defective rate and calculated the total cost based on the profit margin.\n- The revenue is based on the number of pens promised, not the number of good pens.\n- The cost is spread over all manufactured pens, not just the good ones.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 159,
+          "completion_tokens": 498
+        }
+      },
+      {
+        "content": "To find the **manufactured cost of each pen**, we need to consider the **profit percentage** and the **total revenue**.\n\n### Given:\n- **Number of pens to be delivered**: 7200  \n- **Selling price per pen**: Rs. 10  \n- **Profit percentage**: 25%  \n- **Defective pens**: 10% of total manufactured pens (so 90% are good and delivered)\n\nLet’s denote:\n- **Total manufactured pens** = $ x $\n- **Good pens** = $ 0.9x $\n- **Defective pens** = $ 0.1x $\n\nSince the company delivers **7200 good pens**, we have:\n$$\n0.9x = 7200 \\Rightarrow x = \\frac{7200}{0.9} = 8000\n$$\n\nSo, the company **manufactured 8000 pens**.\n\n### Total revenue from selling 7200 pens:\n$$\n7200 \\times 10 = Rs. 72,000\n$$\n\n### Profit is 25%, so:\n$$\n\\text{Profit} = 25\\% \\text{ of total cost}\n$$\n$$\n\\text{Revenue} = \\text{Cost} + \\text{Profit} = \\text{Cost} + 0.25 \\times \\text{Cost} = 1.25 \\times \\text{Cost}\n$$\n\nSo:\n$$\n1.25 \\times \\text{Cost} = 72,000 \\Rightarrow \\text{Cost} = \\frac{72,000}{1.25} = 57,600\n$$\n\n### Total cost for 8000 pens = Rs. 57,600  \n### Cost per pen = $ \\frac{57,600}{8000} = Rs. 7.2 $\n\n### Final Answer:\n**B) Rs. 7.2**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 159,
+          "completion_tokens": 447
+        }
+      }
+    ],
+    [
+      {
+        "content": "To determine the **manufactured cost of each pen**, we need to:\n\n1. **Account for defective pens**: 10% of all manufactured pens are defective and rejected.  \n   - Let total manufactured pens = $ x $  \n   - Good pens = $ 0.90x $  \n   - Given: $ 0.90x = 7200 \\Rightarrow x = \\frac{7200}{0.90} = 8000 $  \n   - So, **8000 pens** were manufactured.\n\n2. **Calculate total revenue**:  \n   - Selling price per pen = Rs. 10  \n   - Total revenue = $ 7200 \\times 10 = Rs. 72,000 $\n\n3. **Use profit percentage to find total cost**:  \n   - Profit = 25% of cost  \n   - So, revenue = 125% of cost  \n   - $ 1.25 \\times \\text{Total Cost} = 72,000 \\Rightarrow \\text{Total Cost} = \\frac{72,000}{1.25} = Rs. 57,600 $\n\n4. **Find cost per pen**:  \n   - $ \\frac{57,600}{8000} = Rs. 7.2 $\n\n---\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 304
+        }
+      },
+      {
+        "content": "To determine the **manufactured cost of each pen**, we need to account for the **defective rate** and the **profit margin**.\n\n### Step-by-step:\n\n1. **Number of pens delivered to wholesaler**: 7200  \n2. **Defective rate**: 10% → 10% of total pens are defective.  \n   - Let total number of pens produced = $ x $  \n   - $ 0.90x = 7200 \\Rightarrow x = \\frac{7200}{0.90} = 8000 $  \n   - So, the company produces **8000 pens**.\n\n3. **Revenue from selling 7200 pens**:  \n   - Selling price per pen = Rs. 10  \n   - Total revenue = $ 7200 \\times 10 = Rs. 72,000 $\n\n4. **Profit margin = 25%** → Profit = 25% of cost  \n   - Let total cost = $ C $  \n   - $ C + 0.25C = 72,000 \\Rightarrow 1.25C = 72,000 \\Rightarrow C = \\frac{72,000}{1.25} = 57,600 $\n\n5. **Total cost for 8000 pens = Rs. 57,600**  \n   - Cost per pen = $ \\frac{57,600}{8000} = Rs. 7.2 $\n\n### Justification:\n- The defective pens are not sold, so the cost is spread over all manufactured pens.\n- The profit is calculated on the total cost, not on the revenue.\n- The calculation aligns with the given data and assumptions.\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 399
+        }
+      },
+      {
+        "content": "Peer 1 correctly calculates the total number of pens produced (8000) by accounting for the 10% defect rate. They also correctly calculate the total cost based on the 25% profit margin and divide by the total number of pens produced (8000), arriving at **Rs. 7.2 per pen**.\n\nPeer 2 appears to have made a mistake in reasoning. They claim the final answer is **D) Rs. 8**, but this is inconsistent with the correct calculation. The profit margin is based on the total cost, not just the good pens, and the total number of pens produced is 8000, not 7200.\n\n**Correct calculation:**\n- Total revenue = 7200 pens × Rs. 10 = Rs. 72,000\n- Profit = 25% of cost → Revenue = 125% of cost\n- Total cost = 72,000 / 1.25 = Rs. 57,600\n- Total pens produced = 7200 / 0.90 = 8000\n- Cost per pen = 57,600 / 8000 = **Rs. 7.2**\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 280
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

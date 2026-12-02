@@ -1,0 +1,61 @@
+{
+  "row": 97,
+  "question": "A man divides Rs 8600 among 5 sons, 4 daughters and 2 nephews. If each daughter receives four times as much as each nephew, and each son receives five as much as each nephew. How much does each daughter receive ?\nA)Rs 400\nB)Rs 500\nC)Rs 600\nD)Rs 700\nE)Rs 800",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "Let the amount each nephew receives be **x**.\n\nThen:\n- Each daughter receives **4x**\n- Each son receives **5x**\n\nThere are:\n- 5 sons\n- 4 daughters\n- 2 nephews\n\nTotal amount distributed:\n\n$$\n5(5x) + 4(4x) + 2(x) = 25x + 16x + 2x = 43x\n$$\n\nGiven that the total amount is **Rs 8600**:\n\n$$\n43x = 8600 \\Rightarrow x = \\frac{8600}{43} = 200\n$$\n\nEach daughter receives **4x = 4 × 200 = Rs 800**\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 133,
+          "completion_tokens": 169
+        }
+      },
+      {
+        "content": "Let the amount each nephew receives be **x**.\n\nThen:\n- Each daughter receives **4x**\n- Each son receives **5x**\n\nThere are:\n- 5 sons\n- 4 daughters\n- 2 nephews\n\nTotal amount distributed =  \n$ 5(5x) + 4(4x) + 2(x) = 25x + 16x + 2x = 43x $\n\nGiven total amount = Rs 8600  \nSo,  \n$ 43x = 8600 $  \n$ x = \\frac{8600}{43} = 200 $\n\nEach daughter receives:  \n$ 4x = 4 \\times 200 = 800 $\n\n**Check units and assumptions:**  \n- All amounts are in rupees (Rs), consistent.  \n- The relationships between the shares are clearly defined and applied correctly.  \n- Total amount matches the sum of all shares.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 213
+        }
+      },
+      {
+        "content": "Let the amount each nephew receives be **x**.\n\nThen:\n- Each daughter receives **4x**\n- Each son receives **5x**\n\nThere are:\n- 5 sons\n- 4 daughters\n- 2 nephews\n\nTotal amount distributed =  \n$ 5 \\times 5x + 4 \\times 4x + 2 \\times x = 25x + 16x + 2x = 43x $\n\nGiven total amount = Rs 8600  \nSo,  \n$ 43x = 8600 $  \n$ x = \\frac{8600}{43} = 200 $\n\nEach daughter receives = $ 4x = 4 \\times 200 = 800 $\n\n**Answer: E) Rs 800**\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 134,
+          "completion_tokens": 180
+        }
+      }
+    ],
+    [
+      {
+        "content": "All the previous solutions correctly set up the problem, solve for $ x $, and compute the amount each daughter receives as $ 4x = 800 $. The logic is sound, the calculations are correct, and the answer matches the given options.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 709,
+          "completion_tokens": 58
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly set up the problem, define variables, and solve for the amount each daughter receives. The calculations are consistent and accurate.\n\n- Let each nephew receive **x**.\n- Each daughter receives **4x**, each son receives **5x**.\n- Total distribution: $5(5x) + 4(4x) + 2(x) = 25x + 16x + 2x = 43x$.\n- Given total = Rs 8600 → $43x = 8600$ → $x = 200$.\n- Each daughter receives $4x = 4 \\times 200 = 800$.\n\n**Justification:** The setup and calculations are correct, and the final answer matches the given options.\n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 710,
+          "completion_tokens": 182
+        }
+      },
+      {
+        "content": "The problem defines the relationships between the shares of the sons, daughters, and nephews clearly. Letting the nephew's share be **x**, the daughter's share is **4x**, and the son's share is **5x**. With 5 sons, 4 daughters, and 2 nephews, the total amount distributed is:\n\n$$\n5(5x) + 4(4x) + 2(x) = 25x + 16x + 2x = 43x\n$$\n\nGiven that the total is **Rs 8600**, we solve:\n\n$$\n43x = 8600 \\Rightarrow x = \\frac{8600}{43} = 200\n$$\n\nEach daughter receives **4x = 4 × 200 = Rs 800**.\n\nAll calculations are consistent and correct.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 709,
+          "completion_tokens": 194
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 217,
+  "question": "On dividing 2272 and 875 by a 3-digit number N, we get the same remainder. The sum of the digits of N is:\nA)10\nB)11\nC)12\nD)13\nE)14",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are given that dividing **2272** and **875** by a **3-digit number N** gives the **same remainder**. We are to find the **sum of the digits of N**.\n\n---\n\n### Step 1: Understand the condition\n\nLet the remainder be **r**. Then:\n\n$$\n2272 = aN + r \\\\\n875 = bN + r\n$$\n\nSubtracting the two equations:\n\n$$\n2272 - 875 = (a - b)N \\\\\n1397 = (a - b)N\n$$\n\nSo, **N** is a **factor of 1397**.\n\n---\n\n### Step 2: Factor 1397\n\nWe factor 1397:\n\n$$\n1397 \\div 11 = 127 \\quad \\text{(since } 11 \\times 127 = 1397)\n$$\n\nSo, the factors of 1397 are:\n\n$$\n1, 11, 127, 1397\n$$\n\nWe are looking for a **3-digit number N**, so the only valid factor is:\n\n$$\nN = 127\n$$\n\n---\n\n### Step 3: Check the sum of the digits of N\n\n$$\n1 + 2 + 7 = 10\n$$\n\n---\n\n### ✅ Final Answer:\n\n**A) 10**\n\n---\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 320
+        }
+      },
+      {
+        "content": "We are told that dividing **2272** and **875** by a **3-digit number N** gives the **same remainder**. Let's analyze this.\n\nLet the remainder be **r**. Then:\n\n$$\n2272 = aN + r \\\\\n875 = bN + r\n$$\n\nSubtracting the two equations:\n\n$$\n2272 - 875 = (a - b)N \\\\\n1397 = (a - b)N\n$$\n\nSo, **N** is a **3-digit divisor** of **1397**.\n\nNow, we factor **1397** to find its divisors.\n\nTry dividing 1397 by small primes:\n\n- 1397 ÷ 11 = 127 (exactly)\n- 127 is a prime number\n\nSo, the prime factorization of **1397** is:\n\n$$\n1397 = 11 \\times 127\n$$\n\nNow, we look for **3-digit divisors** of 1397. The divisors are:\n\n- 1, 11, 127, 1397\n\nOnly **127** is a **3-digit number**.\n\nSo, **N = 127**\n\nNow, check the sum of the digits of **127**:\n\n$$\n1 + 2 + 7 = 10\n$$\n\n**Justification**: The difference between the two numbers gives a multiple of N, and the only 3-digit divisor of that difference is 127. The sum of its digits is 10.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 101,
+          "completion_tokens": 364
+        }
+      },
+      {
+        "content": "We are given that dividing 2272 and 875 by a 3-digit number $ N $ gives the **same remainder**. Let's denote this remainder as $ r $.\n\nThis means:\n\n$$\n2272 \\equiv r \\pmod{N} \\quad \\text{and} \\quad 875 \\equiv r \\pmod{N}\n$$\n\nSubtracting the two congruences:\n\n$$\n2272 - 875 \\equiv 0 \\pmod{N}\n$$\n\n$$\n1397 \\equiv 0 \\pmod{N}\n$$\n\nSo, $ N $ is a divisor of 1397.\n\nNow, we factorize 1397:\n\n$$\n1397 \\div 11 = 127 \\quad \\text{(since } 11 \\times 127 = 1397)\n$$\n\nSo, the divisors of 1397 are: 1, 11, 127, 1397\n\nWe are looking for a **3-digit number** $ N $, so the only valid divisor is:\n\n$$\nN = 127\n$$\n\nNow, check the sum of the digits of $ N = 127 $:\n\n$$\n1 + 2 + 7 = 10\n$$\n\n**Answer: A) 10**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 101,
+          "completion_tokens": 310
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are told that dividing **2272** and **875** by a **3-digit number N** gives the **same remainder**. Let the remainder be $ r $. Then:\n\n$$\n2272 \\equiv r \\pmod{N} \\quad \\text{and} \\quad 875 \\equiv r \\pmod{N}\n$$\n\nSubtracting the two congruences:\n\n$$\n2272 - 875 = 1397 \\equiv 0 \\pmod{N}\n$$\n\nSo, $ N $ must be a **divisor of 1397**. Factoring 1397:\n\n$$\n1397 = 11 \\times 127\n$$\n\nThe divisors of 1397 are: **1, 11, 127, 1397**. Among these, the only **3-digit number** is **127**.\n\nNow, check the sum of the digits of $ N = 127 $:\n\n$$\n1 + 2 + 7 = 10\n$$\n\n**Answer: A) 10**\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 790,
+          "completion_tokens": 258
+        }
+      },
+      {
+        "content": "We are told that dividing **2272** and **875** by a **3-digit number N** gives the **same remainder**. Let the remainder be **r**. Then:\n\n$$\n2272 = aN + r \\\\\n875 = bN + r\n$$\n\nSubtracting the two equations:\n\n$$\n2272 - 875 = (a - b)N \\Rightarrow 1397 = (a - b)N\n$$\n\nSo, **N** must be a **3-digit divisor** of **1397**. Factoring 1397:\n\n$$\n1397 = 11 \\times 127\n$$\n\nThe only **3-digit divisor** is **127**. Now, check the sum of the digits of **127**:\n\n$$\n1 + 2 + 7 = 10\n$$\n\n**Justification**: The difference between the two numbers gives a multiple of N, and the only 3-digit divisor of that difference is 127. The sum of its digits is 10.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 791,
+          "completion_tokens": 246
+        }
+      },
+      {
+        "content": "The key idea is that if dividing 2272 and 875 by a number $ N $ gives the same remainder, then their difference must be divisible by $ N $. So:\n\n$$\n2272 - 875 = 1397\n$$\n\nThis means $ N $ must be a divisor of 1397. Factoring 1397:\n\n$$\n1397 = 11 \\times 127\n$$\n\nThe only 3-digit divisor is $ 127 $. The sum of its digits is:\n\n$$\n1 + 2 + 7 = 10\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 791,
+          "completion_tokens": 143
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

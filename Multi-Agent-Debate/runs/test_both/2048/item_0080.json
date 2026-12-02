@@ -1,0 +1,61 @@
+{
+  "row": 80,
+  "question": "Arjun and Sajal are friends, each has some money. If Arun gives $30 to Sajal, the Sajal will have twice the money left with Arjun. But, if Sajal gives $10 to Arjun, Arjun will have thrice as much as is left with Sajal. How much money does each have?\nA)62, 35\nB)62, 34\nC)34, 62\nD)42, 62\nE)62, 42",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "Let the amount of money Arjun has be $ A $, and the amount Sajal has be $ S $.\n\n### Case 1: Arjun gives $30 to Sajal  \nThen Arjun has $ A - 30 $, and Sajal has $ S + 30 $.  \nAccording to the problem:  \n$$\nS + 30 = 2(A - 30)\n$$\n\n### Case 2: Sajal gives $10 to Arjun  \nThen Arjun has $ A + 10 $, and Sajal has $ S - 10 $.  \nAccording to the problem:  \n$$\nA + 10 = 3(S - 10)\n$$\n\n---\n\n### Solve the system of equations:\n\nFrom Case 1:  \n$$\nS + 30 = 2(A - 30) \\Rightarrow S + 30 = 2A - 60 \\Rightarrow S = 2A - 90 \\tag{1}\n$$\n\nFrom Case 2:  \n$$\nA + 10 = 3(S - 10) \\Rightarrow A + 10 = 3S - 30 \\Rightarrow A = 3S - 40 \\tag{2}\n$$\n\nSubstitute (1) into (2):  \n$$\nA = 3(2A - 90) - 40 \\Rightarrow A = 6A - 270 - 40 \\Rightarrow A = 6A - 310\n$$\n\n$$\n-5A = -310 \\Rightarrow A = 62\n$$\n\nNow substitute $ A = 62 $ into (1):  \n$$\nS = 2(62) - 90 = 124 - 90 = 34\n$$\n\nSo, Arjun has $62$, and Sajal has $34$.\n\n---\n\n**Answer: B) 62, 34**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 162,
+          "completion_tokens": 433
+        }
+      },
+      {
+        "content": "Let the amount of money Arjun has be $ A $, and the amount Sajal has be $ S $.\n\n### Case 1: Arjun gives $30 to Sajal  \nThen Arjun has $ A - 30 $, and Sajal has $ S + 30 $.  \nAccording to the problem:  \n$$\nS + 30 = 2(A - 30)\n$$\n\n### Case 2: Sajal gives $10 to Arjun  \nThen Arjun has $ A + 10 $, and Sajal has $ S - 10 $.  \nAccording to the problem:  \n$$\nA + 10 = 3(S - 10)\n$$\n\n---\n\n### Step 1: Solve the first equation  \n$$\nS + 30 = 2(A - 30)  \n\\Rightarrow S + 30 = 2A - 60  \n\\Rightarrow S = 2A - 90 \\tag{1}\n$$\n\n### Step 2: Solve the second equation  \n$$\nA + 10 = 3(S - 10)  \n\\Rightarrow A + 10 = 3S - 30  \n\\Rightarrow A = 3S - 40 \\tag{2}\n$$\n\n---\n\n### Step 3: Substitute (1) into (2)  \nFrom (1): $ S = 2A - 90 $  \nSubstitute into (2):  \n$$\nA = 3(2A - 90) - 40  \n\\Rightarrow A = 6A - 270 - 40  \n\\Rightarrow A = 6A - 310  \n\\Rightarrow -5A = -310  \n\\Rightarrow A = 62\n$$\n\nNow substitute $ A = 62 $ into (1):  \n$$\nS = 2(62) - 90 = 124 - 90 = 34\n$$\n\nSo, Arjun has $62, and Sajal has $34.\n\n---\n\n### Check the options:\n- A) 62, 35 → No  \n- B) 62, 34 → ✅  \n- C) 34, 62 → No  \n- D) 42, 62 → No  \n- E) 62, 42 → No\n\n---\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 163,
+          "completion_tokens": 527
+        }
+      },
+      {
+        "content": "Let's denote:\n\n- Arjun's money = $ A $\n- Sajal's money = $ S $\n\n### Case 1: Arjun gives $30 to Sajal  \nThen:\n- Arjun has $ A - 30 $\n- Sajal has $ S + 30 $\n\nAccording to the problem:\n$$\nS + 30 = 2(A - 30)\n$$\n\n### Case 2: Sajal gives $10 to Arjun  \nThen:\n- Arjun has $ A + 10 $\n- Sajal has $ S - 10 $\n\nAccording to the problem:\n$$\nA + 10 = 3(S - 10)\n$$\n\n---\n\n### Solve the system of equations:\n\n**Equation 1:**\n$$\nS + 30 = 2(A - 30) \\\\\nS + 30 = 2A - 60 \\\\\nS = 2A - 90 \\tag{1}\n$$\n\n**Equation 2:**\n$$\nA + 10 = 3(S - 10) \\\\\nA + 10 = 3S - 30 \\\\\nA = 3S - 40 \\tag{2}\n$$\n\nNow substitute Equation (1) into Equation (2):\n\n$$\nA = 3(2A - 90) - 40 \\\\\nA = 6A - 270 - 40 \\\\\nA = 6A - 310 \\\\\n-5A = -310 \\\\\nA = 62\n$$\n\nNow substitute $ A = 62 $ into Equation (1):\n\n$$\nS = 2(62) - 90 = 124 - 90 = 34\n$$\n\nSo:\n- Arjun has $62$\n- Sajal has $34$\n\n---\n\n### Check the options:\n- A) 62, 35 → No\n- B) 62, 34 → ✅\n- C) 34, 62 → No\n- D) 42, 62 → No\n- E) 62, 42 → No\n\n---\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 163,
+          "completion_tokens": 480
+        }
+      }
+    ],
+    [
+      {
+        "content": "Let the amount of money Arjun has be $ A $, and the amount Sajal has be $ S $.\n\n### Case 1: Arjun gives $30 to Sajal  \nThen Arjun has $ A - 30 $, and Sajal has $ S + 30 $.  \nAccording to the problem:  \n$$\nS + 30 = 2(A - 30)\n$$\n\n### Case 2: Sajal gives $10 to Arjun  \nThen Arjun has $ A + 10 $, and Sajal has $ S - 10 $.  \nAccording to the problem:  \n$$\nA + 10 = 3(S - 10)\n$$\n\nNow solve the system of equations:\n\n1. $ S + 30 = 2(A - 30) $  \n2. $ A + 10 = 3(S - 10) $\n\nFrom (1):  \n$$\nS + 30 = 2A - 60 \\Rightarrow S = 2A - 90\n$$\n\nSubstitute into (2):  \n$$\nA + 10 = 3(2A - 90 - 10) = 3(2A - 100) = 6A - 300\n$$\n\n$$\nA + 10 = 6A - 300 \\Rightarrow -5A = -310 \\Rightarrow A = 62\n$$\n\nNow substitute $ A = 62 $ into $ S = 2A - 90 $:  \n$$\nS = 2(62) - 90 = 124 - 90 = 34\n$$\n\nSo, Arjun has $62$, and Sajal has $34$.\n\n---\n\n### Check the options:\n- A) 62, 35 → No  \n- B) 62, 34 → ✅  \n- C) 34, 62 → No  \n- D) 42, 62 → No  \n- E) 62, 42 → No\n\n---\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 981,
+          "completion_tokens": 471
+        }
+      },
+      {
+        "content": "Let the amount of money Arjun has be $ A $, and the amount Sajal has be $ S $.\n\n### Case 1: Arjun gives $30 to Sajal  \nThen Arjun has $ A - 30 $, and Sajal has $ S + 30 $.  \nAccording to the problem:  \n$$\nS + 30 = 2(A - 30)\n$$\n\n### Case 2: Sajal gives $10 to Arjun  \nThen Arjun has $ A + 10 $, and Sajal has $ S - 10 $.  \nAccording to the problem:  \n$$\nA + 10 = 3(S - 10)\n$$\n\nNow solve the system of equations:\n\nFrom Case 1:  \n$$\nS + 30 = 2A - 60 \\Rightarrow S = 2A - 90 \\tag{1}\n$$\n\nFrom Case 2:  \n$$\nA + 10 = 3S - 30 \\Rightarrow A = 3S - 40 \\tag{2}\n$$\n\nSubstitute (1) into (2):  \n$$\nA = 3(2A - 90) - 40 \\Rightarrow A = 6A - 270 - 40 \\Rightarrow A = 6A - 310\n$$\n\n$$\n-5A = -310 \\Rightarrow A = 62\n$$\n\nNow substitute $ A = 62 $ into (1):  \n$$\nS = 2(62) - 90 = 124 - 90 = 34\n$$\n\nSo, Arjun has $62$, and Sajal has $34$.\n\n---\n\n### Check the options:\n- A) 62, 35 → No  \n- B) 62, 34 → ✅  \n- C) 34, 62 → No  \n- D) 42, 62 → No  \n- E) 62, 42 → No\n\n---\n\n**FINAL: B**",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 983,
+          "completion_tokens": 461
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 arrive at the same conclusion: Arjun has $62 and Sajal has $34. This matches **Option B**.\n\n**Justification:**  \n- From Case 1: $ S + 30 = 2(A - 30) $  \n- From Case 2: $ A + 10 = 3(S - 10) $  \n- Solving these equations gives $ A = 62 $, $ S = 34 $, which corresponds to **Option B**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 982,
+          "completion_tokens": 121
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 50,
+  "question": "I have a money pouch containing Rs. 700. There are equal number of 25 paise coins, 50 paise coins and one rupee coins.\nHow many of each are there?\nA)453\nB)651\nC)400\nD)487\nE)286",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let the number of 25 paise coins, 50 paise coins, and one rupee coins be $ x $ each.\n\n- Value of 25 paise coins = $ 0.25x $\n- Value of 50 paise coins = $ 0.50x $\n- Value of one rupee coins = $ 1.00x $\n\nTotal value = $ 0.25x + 0.50x + 1.00x = 1.75x $\n\nGiven total value = Rs. 700\n\nSo:\n$$\n1.75x = 700\n$$\n$$\nx = \\frac{700}{1.75} = 400\n$$\n\nThus, there are 400 of each type of coin.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 114,
+          "completion_tokens": 183
+        }
+      },
+      {
+        "content": "Let the number of 25 paise coins, 50 paise coins, and one rupee coins be $ x $ each.\n\n- Value of 25 paise coins = $ 0.25x $ rupees  \n- Value of 50 paise coins = $ 0.50x $ rupees  \n- Value of one rupee coins = $ 1.00x $ rupees  \n\nTotal value = $ 0.25x + 0.50x + 1.00x = 1.75x $ rupees\n\nGiven total value = Rs. 700  \nSo, $ 1.75x = 700 $  \nSolving for $ x $:  \n$ x = \\frac{700}{1.75} = 400 $\n\nThus, there are 400 of each type of coin.\n\n**Check units and assumptions:**  \n- All values are in rupees, and the units are consistent.  \n- The assumption that there are equal numbers of each type of coin is valid based on the problem statement.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 115,
+          "completion_tokens": 244
+        }
+      },
+      {
+        "content": "Let the number of 25 paise coins, 50 paise coins, and one rupee coins be $ x $ each.\n\n- Value of 25 paise coins = $ 0.25x $\n- Value of 50 paise coins = $ 0.50x $\n- Value of one rupee coins = $ 1.00x $\n\nTotal value = $ 0.25x + 0.50x + 1.00x = 1.75x $\n\nGiven total value = Rs. 700\n\nSo:\n$$\n1.75x = 700\n$$\n$$\nx = \\frac{700}{1.75} = 400\n$$\n\nThus, there are 400 of each type of coin.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 115,
+          "completion_tokens": 183
+        }
+      }
+    ],
+    [
+      {
+        "content": "The problem states that there are equal numbers of 25 paise, 50 paise, and one rupee coins, and the total value is Rs. 700.\n\nLet the number of each type of coin be $ x $.\n\n- Value of 25 paise coins = $ 0.25x $  \n- Value of 50 paise coins = $ 0.50x $  \n- Value of one rupee coins = $ 1.00x $\n\nTotal value = $ 0.25x + 0.50x + 1.00x = 1.75x $\n\nGiven:  \n$$\n1.75x = 700\n$$\n$$\nx = \\frac{700}{1.75} = 400\n$$\n\nThus, there are 400 coins of each type.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 717,
+          "completion_tokens": 197
+        }
+      },
+      {
+        "content": "The calculation is correct. The total value of the coins is $ 0.25x + 0.50x + 1.00x = 1.75x $, and setting this equal to 700 gives $ x = 400 $. This means there are 400 coins of each type.\n\n**Check units and assumptions:**  \n- All values are in rupees, and the units are consistent.  \n- The assumption that there are equal numbers of each type of coin is valid based on the problem statement.\n\n**FINAL: C**",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 719,
+          "completion_tokens": 122
+        }
+      },
+      {
+        "content": "Both peers correctly set up the equation and solve for $ x $, finding that $ x = 400 $. The calculations are consistent, and the units are properly handled (all values are in rupees). The assumption of equal numbers of each coin type is explicitly stated in the problem.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 718,
+          "completion_tokens": 63
+        }
+      }
+    ]
+  ],
+  "first_vote": "C",
+  "final_vote": "C"
+}

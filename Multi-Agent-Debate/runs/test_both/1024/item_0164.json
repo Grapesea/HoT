@@ -1,0 +1,61 @@
+{
+  "row": 164,
+  "question": "Sharon works for 5 hours to earn enough tips to buy an ice cream cake, while Karen works for 4. After how many hours will they be able to buy the cake together?\nA)1 hour\nB)2 hours\nC)3 hours\nD)4 hours\nE)5 hours",
+  "gold": "C",
+  "rounds": [
+    [
+      {
+        "content": "Let’s assume the cost of the ice cream cake is **C**.\n\n- Sharon earns enough in **5 hours**, so her hourly rate is **C/5**.\n- Karen earns enough in **4 hours**, so her hourly rate is **C/4**.\n\nTogether, their combined hourly rate is:\n\n$$\n\\frac{C}{5} + \\frac{C}{4} = \\frac{4C + 5C}{20} = \\frac{9C}{20}\n$$\n\nSo, together, they earn **9C/20** per hour.\n\nTo find how many hours (**t**) it takes for them to earn **C**, we solve:\n\n$$\n\\frac{9C}{20} \\cdot t = C\n$$\n\nDivide both sides by **C**:\n\n$$\n\\frac{9t}{20} = 1\n$$\n\nMultiply both sides by 20:\n\n$$\n9t = 20\n$$\n\nDivide by 9:\n\n$$\nt = \\frac{20}{9} \\approx 2.22 \\text{ hours}\n$$\n\nSo, they can buy the cake together in **approximately 2.22 hours**, which is **less than 3 hours**.\n\nThus, the correct answer is:\n\n**B) 2 hours**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 284
+        }
+      },
+      {
+        "content": "To solve this, we need to determine how much Sharon and Karen earn per hour and then find how long it will take them together to earn enough to buy the cake.\n\nLet’s assume the cost of the ice cream cake is **C**.\n\n- Sharon earns enough in **5 hours**, so her hourly rate is **C / 5**.\n- Karen earns enough in **4 hours**, so her hourly rate is **C / 4**.\n\nCombined, their hourly earning rate is:\n\n$$\n\\frac{C}{5} + \\frac{C}{4} = \\frac{4C + 5C}{20} = \\frac{9C}{20}\n$$\n\nSo together, they earn **9C/20** per hour.\n\nTo find how many hours (**t**) it takes for them to earn **C**, we set up the equation:\n\n$$\n\\frac{9C}{20} \\cdot t = C\n$$\n\nSolving for **t**:\n\n$$\nt = \\frac{C}{\\frac{9C}{20}} = \\frac{20}{9} \\approx 2.22 \\text{ hours}\n$$\n\nThis is approximately **2.22 hours**, which is **less than 3 hours**.\n\nThus, the correct answer is **B) 2 hours**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 285
+        }
+      },
+      {
+        "content": "Sharon earns enough tips in 5 hours to buy the cake, so her rate is **1 cake per 5 hours**.  \nKaren earns enough tips in 4 hours to buy the cake, so her rate is **1 cake per 4 hours**.\n\nCombined, their rates are:  \n$$\n\\frac{1}{5} + \\frac{1}{4} = \\frac{4 + 5}{20} = \\frac{9}{20} \\text{ cakes per hour}\n$$\n\nTo buy 1 cake together, time required is:  \n$$\n\\frac{1}{\\frac{9}{20}} = \\frac{20}{9} \\approx 2.22 \\text{ hours}\n$$\n\nThe closest option is **2 hours**.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 171
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly calculate the combined work rate of Sharon and Karen. Sharon's rate is $ \\frac{1}{5} $ cake per hour, and Karen's rate is $ \\frac{1}{4} $ cake per hour. Together, their combined rate is:\n\n$$\n\\frac{1}{5} + \\frac{1}{4} = \\frac{4 + 5}{20} = \\frac{9}{20} \\text{ cakes per hour}\n$$\n\nTo buy **1 cake**, the time required is:\n\n$$\n\\frac{1}{\\frac{9}{20}} = \\frac{20}{9} \\approx 2.22 \\text{ hours}\n$$\n\nSince the question asks \"after how many hours\" and the closest whole number is **2 hours**, the correct answer is:\n\n**B) 2 hours**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 684,
+          "completion_tokens": 188
+        }
+      },
+      {
+        "content": "All the peer solutions correctly calculate the combined work rate of Sharon and Karen. Sharon's rate is $ \\frac{1}{5} $ cake per hour, and Karen's rate is $ \\frac{1}{4} $ cake per hour. Adding these gives:\n\n$$\n\\frac{1}{5} + \\frac{1}{4} = \\frac{4 + 5}{20} = \\frac{9}{20} \\text{ cakes per hour}\n$$\n\nTo find the time to buy 1 cake together:\n\n$$\nt = \\frac{1}{\\frac{9}{20}} = \\frac{20}{9} \\approx 2.22 \\text{ hours}\n$$\n\nSince the question asks \"after how many hours\" and the closest whole number is **2 hours**, the correct answer is:\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 685,
+          "completion_tokens": 181
+        }
+      },
+      {
+        "content": "Both peers correctly calculate the combined hourly rate of Sharon and Karen and solve for the time required to earn the cost of the cake. The result is approximately **2.22 hours**, which is **less than 3 hours** but **more than 2 hours**. Since the question asks \"after how many hours\" and the options are whole numbers, the most appropriate answer is the **smallest whole number greater than 2.22**, which is **3 hours**.\n\nFINAL: C",
+        "choice": "C",
+        "usage": {
+          "prompt_tokens": 686,
+          "completion_tokens": 102
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

@@ -1,0 +1,61 @@
+{
+  "row": 90,
+  "question": "In how many ways can a teacher in a kindergarten school arrange a group of 3 children (Susan, Tim and Zen) on 3 identical chairs in a straight line so that Susan is on the left of Tim?\nA)7\nB)3\nC)2\nD)1\nE)6",
+  "gold": "B",
+  "rounds": [
+    [
+      {
+        "content": "We are asked to find the number of ways to arrange 3 children — Susan, Tim, and Zen — on 3 **identical** chairs in a straight line, with the condition that **Susan is on the left of Tim**.\n\n### Step 1: Total number of arrangements\nSince the chairs are **identical**, the only thing that matters is the **order** of the children. So we are essentially counting the number of **permutations** of 3 children.\n\nTotal permutations of 3 children = $3! = 6$\n\n### Step 2: Apply the condition\nWe are told that **Susan must be on the left of Tim**. In any permutation of the 3 children, Susan and Tim can be in **two possible relative positions**:\n- Susan is to the left of Tim\n- Tim is to the left of Susan\n\nThese two cases are equally likely, so exactly **half** of the total permutations will have Susan to the left of Tim.\n\nSo, number of valid arrangements = $ \\frac{6}{2} = 3 $\n\n### Final Answer:\n**B) 3**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 234
+        }
+      },
+      {
+        "content": "To solve this problem, we are asked to find the number of ways to arrange 3 children — Susan, Tim, and Zen — on 3 **identical** chairs in a straight line, with the condition that **Susan is on the left of Tim**.\n\n---\n\n### Step 1: Total number of arrangements\nSince the chairs are **identical**, the only thing that matters is the **order** of the children, not the chairs themselves.\n\nThere are 3 children, so the total number of permutations is:\n\n$$\n3! = 6\n$$\n\nThese are the 6 possible arrangements of the 3 children:\n\n1. Susan, Tim, Zen  \n2. Susan, Zen, Tim  \n3. Tim, Susan, Zen  \n4. Tim, Zen, Susan  \n5. Zen, Susan, Tim  \n6. Zen, Tim, Susan  \n\n---\n\n### Step 2: Apply the condition\nWe are told that **Susan must be on the left of Tim**. Let's count how many of the 6 permutations satisfy this condition.\n\n- **Susan, Tim, Zen** → ✅  \n- **Susan, Zen, Tim** → ✅  \n- **Tim, Susan, Zen** → ❌ (Tim is left of Susan)  \n- **Tim, Zen, Susan** → ❌ (Tim is left of Susan)  \n- **Zen, Susan, Tim** → ✅  \n- **Zen, Tim, Susan** → ❌ (Tim is left of Susan)  \n\nSo, only **3** of the 6 permutations satisfy the condition that **Susan is on the left of Tim**.\n\n---\n\n### Step 3: Final Answer\nThus, the number of valid arrangements is **3**.\n\n---\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 360
+        }
+      },
+      {
+        "content": "We are asked to find the number of ways to arrange 3 children — Susan, Tim, and Zen — on 3 **identical** chairs in a straight line, with the condition that **Susan is on the left of Tim**.\n\n### Step 1: Total number of arrangements\nSince the chairs are **identical**, the only thing that matters is the **order** of the children, not the chairs.\n\nThere are 3 children, so the total number of permutations is:\n\n$$\n3! = 6\n$$\n\n### Step 2: Apply the condition\nWe are told that **Susan must be on the left of Tim**. In any arrangement of the 3 children, Susan and Tim can be in **two** possible relative positions:\n- Susan is to the left of Tim\n- Tim is to the left of Susan\n\nThese two are equally likely, so exactly **half** of the total arrangements will have Susan to the left of Tim.\n\n$$\n\\frac{6}{2} = 3\n$$\n\n### Step 3: Final Answer\nSo, the number of valid arrangements is **3**.\n\n### FINAL: B",
+        "choice": null,
+        "usage": {
+          "prompt_tokens": 105,
+          "completion_tokens": 237
+        }
+      }
+    ],
+    [
+      {
+        "content": "We are asked to find the number of ways to arrange 3 children — Susan, Tim, and Zen — on 3 **identical** chairs in a straight line, with the condition that **Susan is on the left of Tim**.\n\n### Step 1: Total number of arrangements\nThere are 3 children, so the total number of permutations is $3! = 6$.\n\n### Step 2: Apply the condition\nWe are only interested in the arrangements where **Susan is to the left of Tim**. In any permutation of the 3 children, either **Susan is to the left of Tim** or **Tim is to the left of Susan**. These two cases are equally likely.\n\nSo, exactly **half** of the 6 permutations will satisfy the condition that Susan is to the left of Tim.\n\n$$\n\\frac{6}{2} = 3\n$$\n\n### Final Answer:\n**3**\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 596,
+          "completion_tokens": 194
+        }
+      },
+      {
+        "content": "All three peers correctly identify that there are 3! = 6 total permutations of the 3 children. Since the chairs are **identical**, the arrangement is determined purely by the **order** of the children, not by the chairs themselves.\n\nThe condition is that **Susan is on the left of Tim**. In half of the permutations, Susan will be to the left of Tim, and in the other half, Tim will be to the left of Susan. Therefore, exactly **3** of the 6 permutations satisfy the condition.\n\nThis reasoning is sound and consistent across all three peers.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 597,
+          "completion_tokens": 124
+        }
+      },
+      {
+        "content": "Both peer arguments correctly identify that there are 3 valid arrangements where Susan is to the left of Tim. Since there are 3! = 6 total permutations of 3 children, and in exactly half of them Susan is to the left of Tim, the number of valid arrangements is 3.\n\nFINAL: B",
+        "choice": "B",
+        "usage": {
+          "prompt_tokens": 597,
+          "completion_tokens": 64
+        }
+      }
+    ]
+  ],
+  "first_vote": "B",
+  "final_vote": "B"
+}

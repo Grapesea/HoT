@@ -1,0 +1,61 @@
+{
+  "row": 223,
+  "question": "The manufacturer of tyres is offering a 20% discount on the price of its tubeless tyres. Some retailers are offering additional discounts. If a retailer offers an additional 20% discount, then what is the total discount available at that retailer?\nA)10%\nB)25%\nC)28%\nD)30%\nE)36%",
+  "gold": "E",
+  "rounds": [
+    [
+      {
+        "content": "To find the total discount when a 20% discount is followed by an additional 20% discount, we calculate the combined effect:\n\n- First discount: 20% off the original price.\n- Second discount: 20% off the already discounted price.\n\nLet the original price be $ P $.\n\nAfter the first discount, the price becomes:  \n$ P \\times (1 - 0.20) = P \\times 0.80 $\n\nAfter the second discount, the price becomes:  \n$ P \\times 0.80 \\times (1 - 0.20) = P \\times 0.80 \\times 0.80 = P \\times 0.64 $\n\nSo the final price is 64% of the original price, meaning the total discount is:  \n$ 100\\% - 64\\% = 36\\% $\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 117,
+          "completion_tokens": 199
+        }
+      },
+      {
+        "content": "To determine the total discount, we need to calculate the combined effect of two successive discounts: a 20% discount followed by an additional 20% discount.\n\nLet’s assume the original price of the tyre is $100.\n\n- After the first 20% discount:  \n  $100 × (1 - 0.20) = 100 × 0.80 = 80$\n\n- After the additional 20% discount on the already discounted price:  \n  $80 × (1 - 0.20) = 80 × 0.80 = 64$\n\nSo, the final price is $64, which means the total discount is:  \n$100 - 64 = 36$\n\nTherefore, the total discount is **36%**.\n\n**Check units and assumptions:**  \n- The discounts are applied successively, not simultaneously.  \n- The original price is assumed to be $100 for simplicity.  \n- The question asks for the total discount, not the final price.  \n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 118,
+          "completion_tokens": 235
+        }
+      },
+      {
+        "content": "The original discount is 20%. An additional 20% discount is applied on the already discounted price. This is a successive discount.\n\nLet the original price be $100.  \nAfter a 20% discount, the price becomes $80.  \nAn additional 20% discount on $80 is $16.  \nSo the final price is $64, which means the total discount is $36.\n\nThus, the total discount is 36%.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 118,
+          "completion_tokens": 106
+        }
+      }
+    ],
+    [
+      {
+        "content": "The total discount is calculated by applying successive discounts:  \n- First discount: 20% off the original price.  \n- Second discount: 20% off the new price after the first discount.  \n\nUsing $100 as the original price:  \n- After first discount: $100 × 0.80 = $80  \n- After second discount: $80 × 0.80 = $64  \n\nTotal discount = $100 - $64 = $36 → 36% discount.  \n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 602,
+          "completion_tokens": 120
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly calculate the total discount by applying the successive discounts on the reduced price. The first discount reduces the price to 80% of the original, and the second discount further reduces it to 80% of that, resulting in 64% of the original price. Therefore, the total discount is 100% - 64% = 36%.\n\n**Check units and assumptions:**  \n- The discounts are applied successively, not simultaneously.  \n- The original price is assumed to be $100 for simplicity.  \n- The question asks for the total discount, not the final price.  \n\n**FINAL: E**",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 604,
+          "completion_tokens": 141
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly calculate the total discount by applying the successive discounts on the reduced price. The first discount reduces the price to 80% of the original, and the second discount further reduces it to 80% of that, resulting in 64% of the original price. Therefore, the total discount is 100% - 64% = 36%.\n\nFINAL: E",
+        "choice": "E",
+        "usage": {
+          "prompt_tokens": 603,
+          "completion_tokens": 89
+        }
+      }
+    ]
+  ],
+  "first_vote": "E",
+  "final_vote": "E"
+}

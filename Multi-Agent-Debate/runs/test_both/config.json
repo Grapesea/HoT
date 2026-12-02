@@ -1,0 +1,19 @@
+{
+  "dataset_sha256": "de41581881ef95c5588c44ddc701c77fd480839241dd422a0d181262af24520c",
+  "model": "Qwen3-8B",
+  "roles": [
+    "Solve directly.",
+    "Check units and assumptions.",
+    "Check the options independently."
+  ],
+  "budgets": [
+    1024,
+    2048
+  ],
+  "temperature": 0,
+  "enable_thinking": false,
+  "round2_excerpt_bytes": 540,
+  "prompt": "Give a short justification. End with a separate line: FINAL: A (use your chosen letter).",
+  "review": "Recheck the arguments and give your own answer. Give a short justification. End with a separate line: FINAL: A (use your chosen letter).",
+  "runner_sha256": "29ded511dd2fe9550ee8fd3800090a81d347a96561393c2cb69f679858e7a007"
+}

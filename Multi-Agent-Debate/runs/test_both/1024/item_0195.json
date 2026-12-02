@@ -1,0 +1,61 @@
+{
+  "row": 195,
+  "question": "An electric pole, 14 metres high, casts a shadow of 10 metres. Find the height of a tree that casts a shadow of 15 metres under similar conditions.\nA)21\nB)22\nC)20\nD)23\nE)24",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "We are given that an electric pole 14 metres high casts a shadow of 10 metres. This forms a right triangle where the pole is the vertical side and the shadow is the horizontal side.\n\nThe height of the tree and its shadow will form a similar triangle under the same conditions (same angle of elevation of the sun), so the ratio of height to shadow length will be the same.\n\n$$\n\\frac{\\text{Height of pole}}{\\text{Shadow of pole}} = \\frac{\\text{Height of tree}}{\\text{Shadow of tree}}\n$$\n\n$$\n\\frac{14}{10} = \\frac{h}{15}\n$$\n\nSolving for $ h $:\n\n$$\nh = \\frac{14 \\times 15}{10} = \\frac{210}{10} = 21\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 186
+        }
+      },
+      {
+        "content": "This is a problem involving similar triangles, where the ratio of the height of an object to the length of its shadow remains constant under similar conditions.\n\nGiven:\n- Height of electric pole = 14 m\n- Length of its shadow = 10 m\n- Length of tree's shadow = 15 m\n\nWe are to find the height of the tree.\n\n**Step 1:** Find the ratio of height to shadow length for the electric pole:\n$$\n\\text{Ratio} = \\frac{14}{10} = 1.4\n$$\n\n**Step 2:** Apply the same ratio to the tree's shadow:\n$$\n\\text{Height of tree} = 1.4 \\times 15 = 21\n$$\n\n**Justification:** The triangles formed by the pole and its shadow, and the tree and its shadow, are similar, so the ratio of corresponding sides is constant.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 196
+        }
+      },
+      {
+        "content": "This is a problem involving similar triangles. The ratio of the height of the pole to the length of its shadow is the same as the ratio of the height of the tree to the length of its shadow.\n\nGiven:\n- Height of pole = 14 m\n- Length of pole's shadow = 10 m\n- Length of tree's shadow = 15 m\n\nLet the height of the tree be $ h $.\n\nUsing the proportion:\n$$\n\\frac{14}{10} = \\frac{h}{15}\n$$\n\nSolving for $ h $:\n$$\nh = \\frac{14 \\times 15}{10} = \\frac{210}{10} = 21\n$$\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 161
+        }
+      }
+    ],
+    [
+      {
+        "content": "All three peers correctly identify the problem as involving similar triangles and apply the correct proportion:\n\n$$\n\\frac{\\text{Height of pole}}{\\text{Length of pole's shadow}} = \\frac{\\text{Height of tree}}{\\text{Length of tree's shadow}}\n$$\n\nSubstituting the known values:\n\n$$\n\\frac{14}{10} = \\frac{h}{15}\n$$\n\nSolving for $ h $:\n\n$$\nh = \\frac{14 \\times 15}{10} = 21\n$$\n\nThis confirms the height of the tree is 21 metres.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 635,
+          "completion_tokens": 136
+        }
+      },
+      {
+        "content": "All the arguments correctly apply the principle of similar triangles, where the ratio of height to shadow length remains constant. Using the given values:\n\n$$\n\\frac{14}{10} = \\frac{h}{15}\n$$\n\nSolving for $ h $:\n\n$$\nh = \\frac{14 \\times 15}{10} = 21\n$$\n\nThis confirms the height of the tree is 21 metres.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 636,
+          "completion_tokens": 98
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 correctly apply the concept of similar triangles, using the proportional relationship between the height of an object and the length of its shadow. The key idea is that the ratio of height to shadow length remains constant under similar lighting conditions.\n\nUsing the given values:\n\n$$\n\\frac{14}{10} = \\frac{h}{15}\n$$\n\nSolving for $ h $:\n\n$$\nh = \\frac{14 \\times 15}{10} = 21\n$$\n\nThis confirms that the height of the tree is 21 metres.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 636,
+          "completion_tokens": 129
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}

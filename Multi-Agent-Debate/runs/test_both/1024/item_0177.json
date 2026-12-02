@@ -1,0 +1,61 @@
+{
+  "row": 177,
+  "question": "Sachin was twice as old as Ajay 10 years back. How old is Ajay today if Sachin will be 40 years old in 10 years\nA)18\nB)25\nC)15\nD)20\nE)21",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "Let's solve this step by step.\n\nLet Sachin's current age be $ S $, and Ajay's current age be $ A $.\n\nWe are told:\n\n1. Sachin will be 40 years old in 10 years:\n   $$\n   S + 10 = 40 \\Rightarrow S = 30\n   $$\n\n2. 10 years ago, Sachin was twice as old as Ajay:\n   $$\n   S - 10 = 2(A - 10)\n   $$\n\nSubstitute $ S = 30 $ into the second equation:\n$$\n30 - 10 = 2(A - 10) \\Rightarrow 20 = 2(A - 10)\n$$\n\nDivide both sides by 2:\n$$\n10 = A - 10 \\Rightarrow A = 20\n$$\n\nSo, Ajay is 20 years old today.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 103,
+          "completion_tokens": 205
+        }
+      },
+      {
+        "content": "Let's analyze the problem step by step:\n\n- Sachin will be 40 years old in 10 years → Sachin is currently **30 years old**.\n- 10 years ago, Sachin was **20 years old**.\n- At that time, Sachin was **twice as old as Ajay** → Ajay was **10 years old** 10 years ago.\n- Therefore, Ajay is currently **20 years old**.\n\n**Check units and assumptions:**\n- All ages are in years, consistent.\n- The time frame is clearly defined (10 years ago and in 10 years), so no ambiguity.\n- The relationship \"twice as old\" is correctly applied.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 158
+        }
+      },
+      {
+        "content": "Let's solve the problem step by step.\n\nWe are told:\n\n- Sachin will be 40 years old in 10 years.  \n  So, Sachin's current age = 40 - 10 = **30 years**.\n\n- 10 years ago, Sachin was twice as old as Ajay.  \n  So, 10 years ago, Sachin was 30 - 10 = **20 years old**.\n\n- At that time, Sachin was twice as old as Ajay, so Ajay was:  \n  $ \\frac{20}{2} = 10 $ years old 10 years ago.\n\n- Therefore, Ajay's current age = 10 + 10 = **20 years**.\n\n**Answer: D) 20**\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 178
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 correctly break down the problem and arrive at the same conclusion: Ajay is currently 20 years old. The logic is sound, with clear steps and consistent reasoning.\n\n**Justification:**  \n- Sachin's current age is 30 (since he will be 40 in 10 years).  \n- 10 years ago, Sachin was 20, and Ajay was half that age, so 10.  \n- Therefore, Ajay is now 20 years old.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 690,
+          "completion_tokens": 119
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly solve the problem using consistent logic and arithmetic. The key steps are:\n\n- Sachin's current age = 30 (since he will be 40 in 10 years).\n- 10 years ago, Sachin was 20.\n- At that time, Ajay was half of that, so 10 years old.\n- Therefore, Ajay is currently 20 years old.\n\n**Check units and assumptions:**  \n- All ages are in years, consistent.  \n- Time frames are clearly defined and applied correctly.  \n- The relationship \"twice as old\" is correctly interpreted.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 692,
+          "completion_tokens": 140
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 have correctly solved the problem using logical steps and consistent reasoning. The key steps are:\n\n- Determining Sachin's current age from the information that he will be 40 in 10 years.\n- Using the age relationship 10 years ago to find Ajay's age at that time.\n- Adding 10 years to Ajay's age from 10 years ago to get his current age.\n\nAll calculations are accurate and consistent.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 691,
+          "completion_tokens": 103
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

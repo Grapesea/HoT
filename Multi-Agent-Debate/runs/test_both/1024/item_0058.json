@@ -1,0 +1,61 @@
+{
+  "row": 58,
+  "question": "There is well of depth 30m and frog is at bottom of the well. He jumps 3m up one day and falls back 2m down the same day. How many days will it take for the frog to come out of the well?\nA)25 days\nB)26 days\nC)27 days\nD)28 days\nE)29 days",
+  "gold": "D",
+  "rounds": [
+    [
+      {
+        "content": "The frog makes a net gain of 1 meter per day (3m up, 2m down). On the last day, the frog will jump out without falling back.\n\nSo, the frog needs to climb 27 meters with the net gain, and on the 28th day, it will jump 3m and escape.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 76
+        }
+      },
+      {
+        "content": "The frog starts at the bottom of a 30-meter well. Each day, it jumps up 3 meters and then slips back 2 meters, resulting in a **net gain of 1 meter per day**.\n\nHowever, on the final day, when the frog reaches or exceeds the top of the well, it will **not slip back**.\n\nSo, we consider the frog's progress:\n\n- For the first 27 days, the frog gains 1 meter per day:  \n  $ 27 \\text{ days} \\times 1 \\text{ m/day} = 27 \\text{ meters} $\n\n- On the **28th day**, the frog jumps 3 meters from 27 meters, reaching **30 meters**, and escapes the well.\n\nThus, the frog escapes on the **28th day**.\n\n**Justification**: The net gain is 1 meter per day, but the final jump of 3 meters allows the frog to escape without slipping back.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 211
+        }
+      },
+      {
+        "content": "The frog climbs 3 meters up and then slides back 2 meters, so the net gain per day is 1 meter. However, on the final day, when the frog reaches or exceeds the top of the well, it won't slide back.\n\nSo, after 27 days, the frog will have climbed 27 meters (27 days × 1 meter net gain per day). On the 28th day, the frog jumps 3 meters and escapes the well (since it only needs to climb 3 meters to get out of the 30-meter well).\n\nThus, the frog escapes on the **28th day**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 138
+        }
+      }
+    ],
+    [
+      {
+        "content": "The frog gains 1 meter per day, but on the final day, it jumps 3 meters and escapes without slipping back. After 27 days, it has climbed 27 meters. On the 28th day, it jumps 3 meters and escapes.\n\n**FINAL: D**",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 62
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 3 correctly analyze the problem by recognizing the **net gain of 1 meter per day** and the **exception on the final day** when the frog escapes without slipping back.\n\nThe key is to determine how many meters the frog needs to climb **before** the final jump. Since the well is 30 meters deep, the frog only needs to reach **27 meters** to be able to jump out on the next day (because it can jump 3 meters from 27 to 30 meters and escape).\n\nSo, with a net gain of 1 meter per day, it takes **27 days** to reach 27 meters. On the **28th day**, the frog jumps 3 meters and escapes.\n\n**Justification**: The frog reaches 27 meters in 27 days, then escapes on the 28th day.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 188
+        }
+      },
+      {
+        "content": "Both peers correctly analyze the problem. The frog makes a net gain of 1 meter per day, except on the final day when it jumps out without slipping back. \n\nTo escape the 30-meter well, the frog needs to reach or exceed 30 meters. On the 27th day, the frog would have climbed 27 meters (27 days × 1 meter net gain). On the 28th day, it jumps 3 meters, reaching 30 meters and escaping.\n\nThus, the correct answer is **28 days**.\n\nFINAL: D",
+        "choice": "D",
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 121
+        }
+      }
+    ]
+  ],
+  "first_vote": "D",
+  "final_vote": "D"
+}

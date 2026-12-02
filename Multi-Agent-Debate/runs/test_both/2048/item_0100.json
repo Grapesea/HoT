@@ -1,0 +1,61 @@
+{
+  "row": 100,
+  "question": "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?\nA)90\nB)80\nC)95\nD)100\nE)85",
+  "gold": "A",
+  "rounds": [
+    [
+      {
+        "content": "The ratio of red sweets to green sweets is 3:4. This means for every 3 red sweets, there are 4 green sweets.\n\nGiven that there are 120 green sweets, we can find how many \"groups\" of 4 green sweets there are:\n\n$$\n\\frac{120}{4} = 30\n$$\n\nSo there are 30 groups. Each group corresponds to 3 red sweets:\n\n$$\n30 \\times 3 = 90\n$$\n\nTherefore, there are **90 red sweets**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 107,
+          "completion_tokens": 122
+        }
+      },
+      {
+        "content": "The ratio of red sweets to green sweets is 3:4. This means for every 3 red sweets, there are 4 green sweets.\n\nGiven that there are 120 green sweets, we can find how many \"groups\" of 4 green sweets are in 120:\n\n$$\n\\frac{120}{4} = 30\n$$\n\nSo there are 30 groups. Each group corresponds to 3 red sweets:\n\n$$\n30 \\times 3 = 90\n$$\n\nTherefore, there are 90 red sweets.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 125
+        }
+      },
+      {
+        "content": "The ratio of red sweets to green sweets is 3:4. This means for every 3 red sweets, there are 4 green sweets.\n\nGiven that there are 120 green sweets, we can find how many \"groups\" of 4 green sweets there are:\n\n$$\n\\frac{120}{4} = 30\n$$\n\nSo there are 30 groups. Each group corresponds to 3 red sweets:\n\n$$\n30 \\times 3 = 90\n$$\n\nTherefore, there are 90 red sweets.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 121
+        }
+      }
+    ],
+    [
+      {
+        "content": "Both Peer 2 and Peer 3 use the same correct reasoning: they correctly interpret the ratio 3:4 as 3 parts red to 4 parts green, calculate the number of groups in 120 green sweets, and then apply that to find the number of red sweets.\n\nThe calculation is accurate:  \n$$\n\\frac{120}{4} = 30 \\quad \\text{(groups of green sweets)}\n$$  \n$$\n30 \\times 3 = 90 \\quad \\text{(red sweets)}\n$$\n\nThus, the correct answer is **90**.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 522,
+          "completion_tokens": 129
+        }
+      },
+      {
+        "content": "The ratio of red to green sweets is 3:4, meaning for every 4 green sweets, there are 3 red sweets. With 120 green sweets, we divide by 4 to find the number of groups:  \n$$\n\\frac{120}{4} = 30\n$$  \nEach group has 3 red sweets, so:  \n$$\n30 \\times 3 = 90\n$$  \nThus, there are 90 red sweets.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 523,
+          "completion_tokens": 107
+        }
+      },
+      {
+        "content": "Both Peer 1 and Peer 2 use the same correct reasoning: they correctly interpret the ratio 3:4 as 3 parts red to 4 parts green, calculate the number of groups in 120 green sweets (which is 30), and then multiply by 3 to find the number of red sweets (90). The calculations are accurate and consistent.\n\nFINAL: A",
+        "choice": "A",
+        "usage": {
+          "prompt_tokens": 523,
+          "completion_tokens": 81
+        }
+      }
+    ]
+  ],
+  "first_vote": "A",
+  "final_vote": "A"
+}
