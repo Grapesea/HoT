@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv*/
+.pytest_cache/
+verifier/models/
+verifier/cache/
+predictions.jsonl
+report.json
+verifier/predictions.jsonl
+verifier/report.json
+*.log

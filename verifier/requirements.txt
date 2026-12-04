@@ -1,0 +1,5 @@
+torch==2.8.0
+transformers==4.57.3
+vllm==0.10.2
+logits-processor-zoo>=0.2.0
+huggingface_hub>=0.34.0,<1.0
