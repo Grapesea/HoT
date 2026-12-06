@@ -1,0 +1,31 @@
+{
+  "name": "p3_cascade_real",
+  "description": "自适应级联（真实分数）：SC@10 → 只在有分歧时验证 → 只在验证后仍低置信时升级辩论。Verifier 用 ThinkPRM 的 n10 真实评分。辩论候选暂无评分产物，因此不接 verifier 裁判。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"}
+    },
+    "verifier": {
+      "kind": "predictions",
+      "path": "verifier/results/sc_aqua_test254/n10_predictions.jsonl"
+    },
+    "debate": {
+      "source": {"kind": "archive", "path": "Multi-Agent-Debate/runs/test_both"},
+      "budget": 2048
+    }
+  },
+  "steps": [
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}},
+    {"id": "verify", "use": "verifier", "when": "disagree"},
+    {"id": "debate", "use": "debate", "when": "low_confidence", "params": {"rounds": 2}}
+  ],
+  "gates": {
+    "disagree": {"top1_share_lt": 0.9},
+    "low_confidence": {"max_path_score_lt": 0.9},
+    "accept": {"margin_gte": 0.5, "max_path_score_gte": 0.9}
+  },
+  "budget": {"max_tokens_per_question": 60000, "max_calls_per_question": 30},
+  "fallback": "last_non_null"
+}

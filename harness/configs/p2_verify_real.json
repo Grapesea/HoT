@@ -1,0 +1,21 @@
+{
+  "name": "p2_verify_real",
+  "description": "真实打分回放：SC@10 候选 → Verifier 的 n10_predictions.jsonl。分数由 ThinkPRM-1.5B 实际算出，因此这是真实验证器结果。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"}
+    },
+    "verifier": {
+      "kind": "predictions",
+      "path": "verifier/results/sc_aqua_test254/n10_predictions.jsonl"
+    }
+  },
+  "steps": [
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}},
+    {"id": "verify", "use": "verifier"}
+  ],
+  "gates": {},
+  "budget": {"max_tokens_per_question": 60000, "max_calls_per_question": 30}
+}

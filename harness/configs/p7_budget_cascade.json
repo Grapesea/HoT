@@ -1,0 +1,64 @@
+{
+  "name": "p7_budget_cascade",
+  "description": "预算级联：先用 SC@10 + ThinkPRM 打分，只把「验证后仍然低置信」的题升级到 SC@40。目标是用明显低于 N=40 的成本逼近 N=40 的准确率。",
+  "dataset": {
+    "path": "self-consistency/data/aqua-test-26b64ed.json",
+    "split": "test"
+  },
+  "sources": {
+    "sc10": {
+      "plugin": "self_consistency",
+      "source": {
+        "kind": "candidates",
+        "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"
+      }
+    },
+    "verifier10": {
+      "plugin": "verifier",
+      "kind": "predictions",
+      "path": "verifier/results/sc_aqua_test254/n10_predictions.jsonl"
+    },
+    "sc40": {
+      "plugin": "self_consistency",
+      "source": {
+        "kind": "candidates",
+        "path": "self-consistency/exports/sc_test_n40_candidates.jsonl"
+      }
+    }
+  },
+  "steps": [
+    {
+      "id": "sc10",
+      "use": "sc10",
+      "params": {
+        "n": 10
+      }
+    },
+    {
+      "id": "verify10",
+      "use": "verifier10",
+      "when": "disagree"
+    },
+    {
+      "id": "sc40",
+      "use": "sc40",
+      "when": "low_confidence",
+      "params": {
+        "n": 40
+      }
+    }
+  ],
+  "gates": {
+    "low_confidence": {
+      "max_path_score_lt": 0.9
+    },
+    "disagree": {
+      "top1_share_lt": 0.9
+    }
+  },
+  "budget": {
+    "max_tokens_per_question": 120000,
+    "max_calls_per_question": 60
+  },
+  "fallback": "last_non_null"
+}

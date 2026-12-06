@@ -1,0 +1,21 @@
+{
+  "name": "p5_retrieval_slot",
+  "description": "演示第 4 个模块的插槽：retrieval → sc10 → verify。当前 retrieval 是 NullRetriever，返回空片段；组员交付后把 sources.retrieval 换成真实实现即可，其余配置不变。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "retrieval": {"kind": "null"},
+    "self_consistency": {
+      "source": {"kind": "archive", "path": "self-consistency/runs/paper_aqua_test254_seed42/summary.json"}
+    },
+    "verifier": {"kind": "mock"}
+  },
+  "steps": [
+    {"id": "retrieval", "use": "retrieval", "params": {"k": 4}},
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}},
+    {"id": "verify", "use": "verifier", "when": "disagree"}
+  ],
+  "gates": {
+    "disagree": {"top1_share_lt": 0.9}
+  },
+  "budget": {"max_tokens_per_question": 60000, "max_calls_per_question": 30}
+}

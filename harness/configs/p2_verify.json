@@ -1,0 +1,17 @@
+{
+  "name": "p2_verify",
+  "description": "静态全量验证（对照）：SC@10 后无条件送 Verifier，用它的加权投票定答案。注意 Verifier 当前是 mock，只能验证管线，不能出报告数字。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "archive", "path": "self-consistency/runs/paper_aqua_test254_seed42/summary.json"}
+    },
+    "verifier": {"kind": "mock"}
+  },
+  "steps": [
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}},
+    {"id": "verify", "use": "verifier"}
+  ],
+  "gates": {},
+  "budget": {"max_tokens_per_question": 60000, "max_calls_per_question": 30}
+}

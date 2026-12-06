@@ -1,0 +1,15 @@
+{
+  "name": "p1_sc10",
+  "description": "纯 Self-Consistency @10，复现存档的 85.83%",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "archive", "path": "self-consistency/runs/paper_aqua_test254_seed42/summary.json"}
+    }
+  },
+  "steps": [
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}}
+  ],
+  "gates": {},
+  "budget": {}
+}

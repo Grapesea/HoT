@@ -1,0 +1,15 @@
+{
+  "name": "p1_sc40",
+  "description": "纯 Self-Consistency @40，复现存档的 87.40%（当前最强基线）",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "archive", "path": "self-consistency/runs/paper_aqua_test254_seed42/summary.json"}
+    }
+  },
+  "steps": [
+    {"id": "sc40", "use": "self_consistency", "params": {"n": 40}}
+  ],
+  "gates": {},
+  "budget": {}
+}
