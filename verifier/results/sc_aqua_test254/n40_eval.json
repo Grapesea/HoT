@@ -1,0 +1,2306 @@
+{
+  "n_questions": 254,
+  "accuracy": {
+    "majority_voting": 0.8740157480314961,
+    "weighted_voting": 0.8740157480314961,
+    "best_of_n": 0.8740157480314961
+  },
+  "candidate_coverage": 0.952755905511811,
+  "token_usage": {
+    "prompt_tokens": 5744045,
+    "completion_tokens": 10332748,
+    "total_tokens": 16076793,
+    "mean_tokens_per_question": 63294.46062992126,
+    "n_scored_paths": 10160,
+    "n_truncated_paths": 861,
+    "truncation_rate": 0.08474409448818898
+  },
+  "details": [
+    {
+      "id": "aqua_test_0000",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0001",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0002",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0003",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0004",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0005",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0006",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0007",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0008",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0009",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0010",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0011",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0012",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0013",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0014",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0015",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0016",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0017",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0018",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0019",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0020",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0021",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0022",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0023",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0024",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0025",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0026",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0027",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0028",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0029",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0030",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0031",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0032",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0033",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0034",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0035",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0036",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0037",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0038",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0039",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0040",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0041",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0042",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0043",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0044",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0045",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0046",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0047",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0048",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0049",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0050",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0051",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0052",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0053",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0054",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0055",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0056",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0057",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0058",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0059",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0060",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0061",
+      "gold": "D",
+      "answers": {
+        "majority_voting": null,
+        "weighted_voting": null,
+        "best_of_n": null
+      }
+    },
+    {
+      "id": "aqua_test_0062",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0063",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0064",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0065",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0066",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0067",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0068",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0069",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0070",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0071",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0072",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0073",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0074",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0075",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0076",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0077",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0078",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0079",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0080",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0081",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0082",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0083",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0084",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0085",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0086",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0087",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0088",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0089",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0090",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0091",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0092",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0093",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0094",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0095",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0096",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0097",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0098",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0099",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0100",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0101",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0102",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0103",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0104",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0105",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0106",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0107",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0108",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0109",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0110",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0111",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0112",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0113",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0114",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0115",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0116",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0117",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0118",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0119",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0120",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0121",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0122",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0123",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0124",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0125",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0126",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0127",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0128",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0129",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0130",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0131",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0132",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0133",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0134",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0135",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0136",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0137",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0138",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0139",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0140",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0141",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0142",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0143",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0144",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0145",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0146",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0147",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0148",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0149",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0150",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0151",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0152",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0153",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0154",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0155",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0156",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0157",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0158",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0159",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0160",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0161",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0162",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0163",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0164",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0165",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0166",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0167",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0168",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0169",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0170",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0171",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0172",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0173",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0174",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0175",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0176",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0177",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0178",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0179",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0180",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0181",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0182",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0183",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0184",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0185",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0186",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0187",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0188",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0189",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0190",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0191",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0192",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0193",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0194",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0195",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0196",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0197",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0198",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0199",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0200",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0201",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0202",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0203",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0204",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0205",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0206",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0207",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0208",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0209",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0210",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0211",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0212",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0213",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0214",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0215",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0216",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0217",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0218",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0219",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0220",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0221",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0222",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0223",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0224",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0225",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0226",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0227",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0228",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0229",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0230",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0231",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0232",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0233",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0234",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0235",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0236",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0237",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0238",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "B",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0239",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0240",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0241",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0242",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0243",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0244",
+      "gold": "C",
+      "answers": {
+        "majority_voting": "C",
+        "weighted_voting": "C",
+        "best_of_n": "C"
+      }
+    },
+    {
+      "id": "aqua_test_0245",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0246",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0247",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0248",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0249",
+      "gold": "D",
+      "answers": {
+        "majority_voting": "D",
+        "weighted_voting": "D",
+        "best_of_n": "D"
+      }
+    },
+    {
+      "id": "aqua_test_0250",
+      "gold": "E",
+      "answers": {
+        "majority_voting": "E",
+        "weighted_voting": "E",
+        "best_of_n": "E"
+      }
+    },
+    {
+      "id": "aqua_test_0251",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    },
+    {
+      "id": "aqua_test_0252",
+      "gold": "B",
+      "answers": {
+        "majority_voting": "B",
+        "weighted_voting": "B",
+        "best_of_n": "B"
+      }
+    },
+    {
+      "id": "aqua_test_0253",
+      "gold": "A",
+      "answers": {
+        "majority_voting": "A",
+        "weighted_voting": "A",
+        "best_of_n": "A"
+      }
+    }
+  ]
+}

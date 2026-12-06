@@ -613,6 +613,13 @@ class RuntimeAndExperimentTests(NoDiskCacheTests):
             report = evaluate(root / 'output', root / 'labels')
             self.assertEqual(report['accuracy'], dict(majority_voting=0, weighted_voting=0, best_of_n=1))
             self.assertEqual(report['candidate_coverage'], 1)
+            # Also accept flat top-level rows (id/question/options/paths) as exported by self-consistency.
+            flat_row = {**question, 'paths': paths}
+            (root / 'flat_input').write_text(json.dumps(flat_row) + '\n')
+            with patch('verifier.runtime.load_official', return_value=RecordingStub()):
+                run({}, root / 'flat_input', root / 'flat_output')
+            flat_report = evaluate(root / 'flat_output', root / 'labels')
+            self.assertEqual(flat_report['accuracy'], report['accuracy'])
 
     def test_cached_timing_and_generation_identity(self):
         model = OfficialStub()
