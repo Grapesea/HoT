@@ -1,0 +1,6 @@
+{
+  "verifier": {"model": "launch/ThinkPRM-1.5B"},
+  "runtime": {"gpu_memory_gb": 18.0, "max_model_len": 40960},
+  "scoring": {"splitter": "structured"},
+  "selection": {"method": "weighted_voting"}
+}
