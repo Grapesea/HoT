@@ -30,7 +30,7 @@ def run(config, input_path, output_path):
     # Exclusive creation avoids silently replacing previous experiments.
     with Path(output_path).open('x', encoding='utf-8') as output, Verifier(config) as verifier:
         for item in read_jsonl(input_path):
-            q = item['question']
+            q = item['question'] if isinstance(item.get('question'), dict) else item
             # Forward only inference inputs, never evaluation labels/rationales.
             question = {k: q[k] for k in ('id', 'question', 'options') if k in q}
             paths = [{k: p[k] for k in ('path_id', 'prompt_id', 'reasoning', 'answer') if k in p}
