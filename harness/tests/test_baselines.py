@@ -46,6 +46,20 @@ class BaselineReproduction(unittest.TestCase):
         summary = self._run("p6_ircot.json")
         self.assertEqual(summary["correct"], 212)
 
+    def test_sc_ircot_ensemble(self):
+        """SC@10 + IRCoT 两条异质来源合并计票。"""
+        summary = self._run("p10_sc_ircot_ensemble.json")
+        self.assertEqual(summary["correct"], 220)
+
+    def test_hero_ensemble(self):
+        """SC@40 锚 + IRCoT + 辩论，来源级加权投票。"""
+        summary = self._run("p12_hetero_ensemble.json")
+        self.assertEqual(summary["correct"], 223)
+
+    def test_escalate_ircot(self):
+        summary = self._run("p11_escalate_ircot.json")
+        self.assertEqual(summary["correct"], 219)
+
     def test_debate_1024(self):
         summary = self._run("p4_debate_1024.json")
         self.assertEqual(summary["correct"], 207)

@@ -1,0 +1,30 @@
+{
+  "name": "p12_hetero_ensemble",
+  "description": "异质来源集成（每个来源只投一票，可加权）：SC@40 为锚（权重 10），叠加 IRCoT nor_qa（权重 2）与辩论（权重 1）。三种来源的提示与解码策略都不同，错误相关性低；AQuA test 上 223/254（87.80%），比最好的单一来源 SC@40（222）多 1 题。零 GPU 成本，全部离线回放。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "sc40": {
+      "plugin": "self_consistency",
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n40_candidates.jsonl"}
+    },
+    "ircot": {"source": {"kind": "predictions",
+                         "path": "ircot/results/aqua_test254/predictions.json"}},
+    "debate": {
+      "source": {"kind": "archive", "path": "Multi-Agent-Debate/runs/test_both"},
+      "budget": 2048
+    },
+    "vote": {"from": ["sc40", "ircot", "debate"], "mode": "source",
+             "weights": {"sc40": 10, "ircot": 2, "debate": 1}}
+  },
+  "steps": [
+    {"id": "sc40", "use": "sc40", "params": {"n": 40}},
+    {"id": "ircot", "use": "ircot"},
+    {"id": "debate", "use": "debate", "params": {"rounds": 2}},
+    {"id": "merge", "use": "vote", "params": {"from": ["sc40", "ircot", "debate"],
+                                              "mode": "source",
+                                              "weights": {"sc40": 10, "ircot": 2, "debate": 1}}}
+  ],
+  "gates": {},
+  "budget": {}
+}

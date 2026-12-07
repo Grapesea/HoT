@@ -53,18 +53,37 @@ def _newest(paths):
     return sorted(paths, key=lambda p: (p.stat().st_mtime_ns, p.name))[-1]
 
 
+_DIR_PATTERNS = ("prediction__*.json", "predictions.json", "prediction_*.json")
+
+
 def _resolve_prediction_file(path: str):
+    """接受三种写法：具体文件、目录（自动找最新预测）、通配符。
+
+    目录下优先找 ``prediction__*.json``（模块 ``predict.py`` 的产物），
+    其次 ``predictions.json``（``ircot/results/<run>/`` 归档的写法）。
+    """
     target = layout.resolve(path)
     if target.is_dir():
-        candidates = list(target.glob("prediction__*.json"))
-        if candidates:
-            return _newest(candidates)
-        raise FileNotFoundError(f"{target} 下没有 prediction__*.json（先在 ircot/ 下跑 nor_qa predict）")
+        for pattern in _DIR_PATTERNS:
+            candidates = list(target.glob(pattern))
+            if candidates:
+                return _newest(candidates)
+        found = [p for p in target.rglob("*.json") if "prediction" in p.name.lower()]
+        if found:
+            return _newest(found)
+        raise FileNotFoundError(
+            f"{target} 下没有预测文件（先在 ircot/ 下跑 nor_qa predict，或指向 results/ 归档）")
     if any(char in str(path) for char in "*?["):
         candidates = list(target.parent.glob(target.name))
+        if not candidates:
+            # 通配符出现在目录部分时（如 ircot/results/*/predictions.json），从仓库根再匹配一次
+            try:
+                candidates = [p for p in layout.ROOT.glob(str(path)) if p.is_file()]
+            except (ValueError, OSError):
+                candidates = []
         if candidates:
             return _newest(candidates)
-        raise FileNotFoundError(f"没有匹配 {path} 的文件")
+        raise FileNotFoundError(f"没有匹配 {path} 的文件；已在 {target.parent} 与仓库根各试一次")
     if not target.is_file():
         raise FileNotFoundError(
             f"找不到 IRCoT prediction 文件：{target}（先按 ircot/README.md 跑 nor_qa predict）")

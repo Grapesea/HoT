@@ -1,6 +1,6 @@
 # 测试指南
 
-一句话：**Harness 62 个测试；IRCoT 11 个测试；均不需要 GPU**。
+一句话：**Harness 73 个测试；IRCoT 11 个测试；均不需要 GPU**。
 
 ```bash
 python -m unittest discover -s harness/tests -t .
@@ -17,7 +17,7 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 1. 测试分六层，各证明一件事
+## 1. 测试分七层，各证明一件事
 
 | 层 | 文件 | 证明什么 | 数量 |
 |---|---|---|---:|
@@ -25,8 +25,22 @@ python -m unittest discover -s tests -v
 | **数据** | `test_baselines.test_dataset_alignment` | 254 题的行号、选项、答案与 SC 存档对齐（第 163 题 gold=D） | 1 |
 | **接线** | `test_verifier_wiring.py`、`test_debate_protocol.py`、`test_retrieval_slot.py`、`test_ircot_plugin.py` | 四个模块**真的**插上了，不是"长得像" | 19 |
 | **编排行为** | `test_runner.py`、`test_policy.py` | 门控会跳过、失败会回退、断点续跑不重复、非法门控会被拒 | 10 |
-| **端到端复现** | `test_baselines.py` | 回放存档后，五个基线与原模块公布的数字逐一相等，token 也能对上 | 6 |
-| **真实产物回放** | `test_replay_sources.py` | 候选原文、predictions 评分、外部插件三种新数据源都能正确加载与映射 | 9 |
+| **集成与投票** | `test_vote.py`、`test_debate_referee.py` | 路径级/来源级两种语义、平票规则、裁判只在该介入时介入 | 9 |
+| **端到端复现** | `test_baselines.py` | 回放存档后，各基线与原模块公布的数字逐一相等，token 也能对上 | 10 |
+| **真实产物回放** | `test_replay_sources.py`、`test_real_predictions.py`、`test_verifier_input_export.py` | 候选原文、真实 predictions、外部插件都能正确加载与映射 | 14 |
+
+回归断言里最硬的几条：
+
+| 策略 | 期望 | 依据 |
+|---|---:|---|
+| `p0_greedy` | 198 | SC 模块公布 77.95% |
+| `p1_sc10` / `p1_sc_candidates` | 218 | SC 模块 85.83%，两条路径互证 |
+| `p1_sc40` / `p1_sc40_candidates` | 222 | 87.40%，逐题与存档一致 |
+| `p6_ircot` | 212 | IRCoT `evaluate_aqua.py` 的 212 |
+| `p4_debate_1024` / `p4_debate_2048` | 207 / 211 | debate 模块 README |
+| `p3_cascade_real` / `p7_budget_cascade` | 221 | 真实 ThinkPRM 分数 |
+| `p8_debate_referee` | 217 | 辩论多数 211 + 裁判净 +6 |
+| `p12` / `p13` 异质集成 | 223 | 三来源投票 |
 
 最后一个是最硬的：`assertEqual(summary["correct"], 218)` 这种断言，任何人改坏了立刻红。
 

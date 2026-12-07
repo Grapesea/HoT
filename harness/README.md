@@ -3,7 +3,7 @@
 > 模块负责人：Harness / 编排（本组 5 人：4 人各做一个算法模块，1 人做编排与评测）
 > 对应选题：选题二「基于大语言模型的思维链推理」
 > 覆盖内容：多路径 + Self-Consistency、Verifier、Multi-Agent Debate、IRCoT 四类插件，以及 BONUS「agentic task 上的 harness engineering」
-> 状态：已实现。16 套策略可回放；62 项离线测试通过；AQuA test 254 题主结果见 [RESULTS.md](RESULTS.md)
+> 状态：已实现。20 套策略可回放；73 项离线测试通过；AQuA test 254 题主结果见 [RESULTS.md](RESULTS.md)
 
 ---
 
@@ -49,7 +49,7 @@ Harness 就是这一层：把三种能力包装成统一接口，用置信度门
 | 能力 | 状态 | 证据 |
 |---|---|---|
 | 统一契约与执行器 | 已实现 | `contracts.py`、`policy.py`、`runner.py`、`trace.py` |
-| 无 GPU 回放与真实产物评测 | 已实现 | 62 项测试，约 3 秒完成；SC / Verifier / Debate / IRCoT 均有回放入口 |
+| 无 GPU 回放与真实产物评测 | 已实现 | 73 项测试，约 3 秒完成；SC / Verifier / Debate / IRCoT 均有回放入口 |
 | 自适应级联 | 已实现 | `p3_cascade_real` 在 AQuA test 上 221/254，8,245 token/题 |
 | Debate referee | 已实现 | `p8_debate_referee` 相对多数投票 +6 题，McNemar `p=0.031` |
 | IRCoT 插件与完整 AQuA 评测 | 已实现 | `plugins/ircot.py`、`p6_ircot`、`ircot/RESULTS.md` |
@@ -512,11 +512,16 @@ harness/
 │   ├── debate.py           # 3×2 协议复刻 + archive / live
 │   ├── verifier.py         # library（真机）/ predictions（回放真实分数）/ mock
 │   ├── ircot.py            # 第 4 个模块：读 IRCoT 产出的 prediction JSON
+│   ├── vote.py             # 集成：路径级合并 / 来源级加权投票（含平票规则）
 │   ├── retrieval.py        # 通用检索插槽（NullRetriever）
 │   ├── external.py         # 外部插件加载器：任意模块零改码接入
 │   └── __init__.py         # 插件注册表
-├── configs/                # p0–p9 共 16 套策略
-└── tests/                  # 62 项测试，含基线复现与真实产物回放的硬断言
+├── tools/
+│   ├── analyze_sources.py  # 多来源对照：分歧率、谁在分歧时更常对、oracle 上限
+│   ├── export_verifier_inputs.py  # 候选 → verifier 能吃的 JSONL
+│   └── pull_update.ps1     # 备份 + fetch + 按目录推荐最新分支
+├── configs/                # p0–p13 共 20 套策略
+└── tests/                  # 73 项测试，含基线复现与真实产物回放的硬断言
 ```
 
 ### 12.2 跑起来
@@ -526,7 +531,8 @@ python -m harness policies                      # 看内置策略
 python -m harness run --policy harness/configs/p1_sc10.json
 python -m harness demo  --policy harness/configs/p3_cascade.json --question 114
 python -m harness compare --a harness/runs/p1_sc40 --b harness/runs/p3_cascade
-python -m unittest discover -s harness/tests -t .     # 62 项，约 3 秒
+python -m harness.tools.analyze_sources         # 四来源对照 + oracle 上限
+python -m unittest discover -s harness/tests -t .     # 73 项，约 3 秒
 ```
 
 测试怎么设计、每个测试证明什么、目标机器还需复核哪些 live 路径，见 [TESTING.md](TESTING.md)。
@@ -551,6 +557,10 @@ python -m unittest discover -s harness/tests -t .     # 62 项，约 3 秒
 | **`p7_budget_cascade`** | **221（87.01%）** | — | ✅ 低置信题升级到 SC@40 |
 | **`p8_debate_referee`** | **217（85.43%）** | 83.07% | ✅ 辩论 + 验证器裁判（仅无多数时介入，+6 题，p=0.031） |
 | **`p9_debate_verify_all`** | **217（85.43%）** | — | ✅ 辩论 + 全量验证（更贵，无额外收益） |
+| **`p10_sc_ircot_ensemble`** | **220（86.61%）** | — | ✅ SC@10 + IRCoT 路径级合并计票 |
+| **`p11_escalate_ircot`** | **219（86.22%）** | — | ✅ 分歧题升级到 IRCoT（只调用 43 题） |
+| **`p12_hetero_ensemble`** | **223（87.80%）** | — | ✅ 三来源加权（SC@40 锚），全场最高但最贵 |
+| **`p13_hetero_light`** | **223（87.80%）** | — | ✅ 三来源等权，与 p12 同分但只需 8,293 token/题 |
 
 **逐阶段归因**（`p3_cascade`）：
 
@@ -579,7 +589,7 @@ judge     no_valid_path   None  !所有路径都缺推理原文，无法评分  
 
 这张表就是 Verifier 作者在文档里要求「由 Harness 负责回退」的那件事，现在它真的发生了并且被记录下来了。
 
-### 12.5 结果解读（2026-12-06 verifier 真实评分到位后）
+### 12.5 结果解读（2026-12-07，四类模块全部到位后）
 
 **结论一：ThinkPRM 在 AQuA 上没有带来「重排」收益。**
 n10 上 `weighted_voting` = 220、`majority_voting` = 220、`best_of_n` = 218；
@@ -640,11 +650,43 @@ python -m harness compare --a harness/runs/p4_debate_2048 --b harness/runs/p8_de
 > 两批的裁判结论完全一致（+6 题、`p=0.031`、broke=0），说明增益不是截断造成的假象。
 > 评分是在**共享 4090（仅剩 7.4 GB 显存）** 上跑的，`max_model_len` 只能压到 8192。
 
+**结论六（2026-12-07 新）：异质来源集成——不用 PRM 也能追平级联。**
+
+SC、IRCoT、辩论三种来源的提示格式与解码策略都不同，错误相关性明显低于 SC 内部的多次采样。
+把每个来源的多数答案各投一票（`vote` 插件 `mode="source"`）：
+
+| 组合 | 准确率 | token/题 | 需要 PRM |
+|---|---:|---:|---|
+| SC@10 单独 | 218 | 3,834 | 否 |
+| SC@40 单独 | 222 | 16,732 | 否 |
+| **SC@10 + IRCoT + 辩论（等权，`p13`）** | **223** | **8,293** | **否** |
+| SC@40 + IRCoT + 辩论（10:2:1，`p12`） | 223 | 21,190 | 否 |
+| 自适应级联（`p3_cascade_real`） | 221 | 8,245 | 是 |
+
+同一份 8k token 预算，**纯投票的集成（223）比带 ThinkPRM 的级联（221）还高 2 题**，
+说明在 AQuA 上「换一种来源」比「给路径打分」更有效。
+
+> 口径提示：`p13` 的 223 含 6 道平票题回退到上一阶段答案（其中 2 道答对）；严格弃权是 221。
+> 平票规则由 `vote.ties` 控制（`abstain` / `first` / 指定阶段）。
+
+**分歧结构与上限**（`python -m harness.tools.analyze_sources`）：
+
+| 对比 | 一致率 | 分歧题 | 左边对 | 右边对 |
+|---|---:|---:|---:|---:|
+| SC@10 vs SC@40 | 96.85% | 8 | 0 | 4 |
+| SC@10 vs IRCoT | 88.58% | 29 | 13 | 7 |
+| SC@10 vs Debate | 87.01% | 33 | 16 | 9 |
+| IRCoT vs Debate | 86.22% | 35 | 12 | 11 |
+
+**Oracle 上限 228/254（89.76%）**：四个来源里至少一个答对的题数。最好的单一来源是 222，
+所以即便有完美选择器也只能再拿 6 题——AQuA 上「换编排」的空间已接近饱和，瓶颈在模型本身。
+
 **仍然存在的限制**：
 
 1. 评测只有 254 题，且 AQuA 本身偏算术，验证器的过程监督优势难以发挥；
 2. 12 道最难的题上两种方法都只有 33%，真正的瓶颈是模型能力而不是编排；
-3. 辩论候选的评分在 v2 仍有 10.6% 截断（v1 是 40.5%），两批结论一致，但绝对值仍可能有小幅偏差。
+3. 辩论候选的评分在 v2 仍有 10.6% 截断（v1 是 40.5%），两批结论一致，但绝对值仍可能有小幅偏差；
+4. IRCoT 的来源没有逐题 token，涉及它的策略成本列只统计了其它来源。
 
 ---
 
@@ -668,7 +710,34 @@ python -m harness run --policy harness/configs/p6_ircot.json
 
 `p6_ircot` 默认读取已归档的 `ircot/results/aqua_test254/predictions.json`，按题号尾数映射到统一数据层；答案解析复用 `ircot/metrics/aqua_choice.py`，避免两套正则口径。新跑实验时也可把 source 改成 `ircot/predictions/` 目录，插件会选择最新的 `prediction__*.json`。
 
-### 13.1 一致性检查清单
+### 13.1 AQuA 结果与口径
+
+| 指标 | 结果 |
+|---|---:|
+| 正确题数 | **212 / 254（83.46%）** |
+| 成功解析选项 | 245 / 254（96.46%） |
+| 明确选错 | 33 |
+| 无显式选项 / 生成截断 | 9（不猜答案，计错） |
+| 缺题 | 0 |
+
+与同项目基线对比：greedy CoT 77.95%（198）→ **IRCoT `nor_qa` 83.46%（212）** → SC@10 85.83% → SC@40 87.40%。
+单路径下 IRCoT 比 greedy 高 14 题，差距来自**提示格式**（`nor_qa` 的四示例写法）而不是检索——
+AQuA 没有可检索语料，这条流水线里根本没有检索调用。
+
+### 13.2 知识密集型数据集上的检索结果
+
+`ircot_qa` + BM25 top-2 + 2 distractors，各 500 题（`ircot/results/`）：
+
+| 数据集 | EM | F1 | Precision | Recall |
+|---|---:|---:|---:|---:|
+| HotpotQA | 0.300 | 0.402 | 0.403 | 0.547 |
+| 2WikiMultiHopQA | 0.254 | 0.334 | 0.310 | 0.567 |
+| MuSiQue | 0.044 | 0.092 | — | — |
+
+这三组才是「检索增强多跳推理」的实际证据：MuSiQue 的 EM 只有 4.4%，
+说明多跳检索对 8B 模型仍是明显短板，也是报告里最该展开分析的负结果。
+
+### 13.3 一致性检查清单
 
 1. prediction 的 254 个题号必须完整覆盖 AQuA test；
 2. 返回的答案必须是 A–E 或显式解析失败，不能猜测；

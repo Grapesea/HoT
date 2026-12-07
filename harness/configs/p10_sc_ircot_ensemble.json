@@ -1,0 +1,22 @@
+{
+  "name": "p10_sc_ircot_ensemble",
+  "description": "异质提示集成：SC@10（同一提示采样 10 条）+ IRCoT nor_qa（另一套提示 1 条）合并计票。两者错误来源不同，合起来投票可能优于任何单独一方。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "sc10": {
+      "plugin": "self_consistency",
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"}
+    },
+    "ircot": {"source": {"kind": "predictions",
+                         "path": "ircot/results/aqua_test254/predictions.json"}},
+    "vote": {"from": ["sc10", "ircot"]}
+  },
+  "steps": [
+    {"id": "sc10", "use": "sc10", "params": {"n": 10}},
+    {"id": "ircot", "use": "ircot"},
+    {"id": "merge", "use": "vote", "params": {"from": ["sc10", "ircot"]}}
+  ],
+  "gates": {},
+  "budget": {}
+}

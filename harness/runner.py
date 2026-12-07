@@ -134,6 +134,8 @@ class Runner:
                 **step.params,
                 "stage_id": step.id,
                 "paths": state.latest_paths(),
+                # 按阶段 id 暴露此前所有阶段的路径，供 vote / 集成类插件跨阶段取用
+                "all_paths": {sid: list(ps) for sid, ps in state.paths.items()},
                 "context": state.context,
             }
             try:

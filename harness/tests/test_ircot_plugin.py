@@ -60,6 +60,14 @@ class IrcotPredictionsTest(unittest.TestCase):
         self.assertFalse(outcome.ok)
         self.assertEqual(outcome.status, "error")
 
+    def test_directory_with_archived_predictions(self):
+        """ircot/results/<run>/ 的归档写法：目录下只有一个 predictions.json。"""
+        with run_tmp() as tmp:
+            (tmp / "predictions.json").write_text(json.dumps(PREDICTIONS), encoding="utf-8")
+            source = IrcotPredictions(str(tmp))
+        self.assertEqual(source.file.name, "predictions.json")
+        self.assertEqual(source.run(self.questions[0], {}).answer, "D")
+
     def test_normalise_choice_matches_module_rules(self):
         self.assertEqual(normalise_choice("The correct choice is option D."), "D")
         self.assertEqual(normalise_choice("The answer is a number."), None)

@@ -1,0 +1,22 @@
+{
+  "name": "p11_escalate_ircot",
+  "description": "低成本升级：SC@10 内部一致（top1_share ≥ 0.9）就直接采纳，只有分歧题才调用 IRCoT 这条另一套提示的路径。等价于用第三方的提示补 SC 的盲点，且不需要 GPU 训练。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "sc10": {
+      "plugin": "self_consistency",
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"}
+    },
+    "ircot": {"source": {"kind": "predictions",
+                         "path": "ircot/results/aqua_test254/predictions.json"}}
+  },
+  "steps": [
+    {"id": "sc10", "use": "sc10", "params": {"n": 10}},
+    {"id": "ircot", "use": "ircot", "when": "disagree"}
+  ],
+  "gates": {
+    "disagree": {"top1_share_lt": 0.9}
+  },
+  "budget": {}
+}

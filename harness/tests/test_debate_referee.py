@@ -11,7 +11,14 @@ from harness.runner import run_dataset
 
 from .support import run_tmp
 
-PREDICTIONS = layout.ROOT / "verifier" / "results" / "sc_aqua_test254" / "debate_predictions.jsonl"
+PREDICTIONS_DIR = layout.ROOT / "verifier" / "results" / "sc_aqua_test254"
+# 优先用 v2（截断率 10.6%），退回 v1（40.5%）——两者裁判结论一致
+PREDICTIONS = next(
+    (p for p in (PREDICTIONS_DIR / "debate_predictions_v2.jsonl",
+                 PREDICTIONS_DIR / "debate_predictions_v1.jsonl",
+                 PREDICTIONS_DIR / "debate_predictions.jsonl") if p.exists()),
+    PREDICTIONS_DIR / "debate_predictions_v2.jsonl",
+)
 
 
 @unittest.skipUnless(PREDICTIONS.exists(), "辩论候选评分产物尚未就位")

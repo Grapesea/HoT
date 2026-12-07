@@ -6,6 +6,7 @@ from .ircot import IrcotPlugin
 from .retrieval import NullRetriever
 from .self_consistency import SelfConsistencyPlugin
 from .verifier import VerifierPlugin
+from .vote import VotePlugin
 
 REGISTRY = {
     "self_consistency": SelfConsistencyPlugin,
@@ -13,6 +14,7 @@ REGISTRY = {
     "verifier": VerifierPlugin,
     "retrieval": NullRetriever,
     "ircot": IrcotPlugin,
+    "vote": VotePlugin,
 }
 
 
@@ -27,4 +29,4 @@ def build(use: str, cfg: dict, ctx):
 
 
 __all__ = ["REGISTRY", "build", "SelfConsistencyPlugin", "DebatePlugin",
-           "VerifierPlugin", "NullRetriever", "IrcotPlugin"]
+           "VerifierPlugin", "NullRetriever", "IrcotPlugin", "VotePlugin"]
