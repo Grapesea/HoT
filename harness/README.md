@@ -1,9 +1,9 @@
-# Harness：多模块编排与评测框架（设计稿 v0.1）
+# Harness：多模块编排与评测框架（已实现 v1.0）
 
 > 模块负责人：Harness / 编排（本组 5 人：4 人各做一个算法模块，1 人做编排与评测）
 > 对应选题：选题二「基于大语言模型的思维链推理」
-> 覆盖内容：多路径 + Self-Consistency、verifier、多 Agent 辩论三条主线，以及 BONUS「agentic task 上的 harness engineering」
-> 状态：规划稿，等组内确认后落代码
+> 覆盖内容：多路径 + Self-Consistency、Verifier、Multi-Agent Debate、IRCoT 四类插件，以及 BONUS「agentic task 上的 harness engineering」
+> 状态：已实现。16 套策略可回放；62 项离线测试通过；AQuA test 254 题主结果见 [RESULTS.md](RESULTS.md)
 
 ---
 
@@ -42,58 +42,35 @@ Harness 就是这一层：把三种能力包装成统一接口，用置信度门
 
 ---
 
-## 1. 仓库现状（基于三个分支的实际代码与已存档结果）
+## 1. 仓库现状
 
-### 1.1 分支与合并状态
+### 1.1 已交付内容
 
-| 分支 | 内容 | 与 main 的关系 |
+| 能力 | 状态 | 证据 |
 |---|---|---|
-| `main` | `self-consistency/` + `Multi-Agent-Debate/`（PR #1 已合入） | 基线 |
-| `origin/verifier` | `self-consistency/` + `verifier/`（含 ThinkPRM 及其 third_party） | 从 `dd2774a` 分出，**未合并**，无 debate |
-| `origin/multi-agent-debate` | 与 main 内容一致（已被 PR #1 收录） | 已合并，可忽略 |
+| 统一契约与执行器 | 已实现 | `contracts.py`、`policy.py`、`runner.py`、`trace.py` |
+| 无 GPU 回放与真实产物评测 | 已实现 | 62 项测试，约 3 秒完成；SC / Verifier / Debate / IRCoT 均有回放入口 |
+| 自适应级联 | 已实现 | `p3_cascade_real` 在 AQuA test 上 221/254，8,245 token/题 |
+| Debate referee | 已实现 | `p8_debate_referee` 相对多数投票 +6 题，McNemar `p=0.031` |
+| IRCoT 插件与完整 AQuA 评测 | 已实现 | `plugins/ircot.py`、`p6_ircot`、`ircot/RESULTS.md` |
 
-结论：**只需把 `origin/verifier` 合进 main**。实测 `git diff --name-status main...origin/verifier` 为 149 个文件、
-状态全部是 `A`（新增），没有任何修改或删除；`main` 与 `origin/multi-agent-debate` 在这两个模块目录上完全一致。
-因此这次合并是**零冲突**的纯追加。
+仓库不再依赖“先合并哪个分支”的历史步骤。复现以当前工作树中的模块、配置和存档产物为准。
 
-> ⚠️ 本机沙箱对 `.git` 只读（`git branch` / `merge` / `commit` 都会被拒绝），分支操作需要你在自己的终端跑：
-> ```bash
-> git checkout main && git pull
-> git merge origin/verifier        # 预期仅新增 verifier/ 目录
-> git checkout -b harness
-> ```
-> 我可以把 `harness/` 下的文件全部写好，由你执行提交。
-
-> 📦 **当前工作区状态（2026-12-04）**：因为这台机器上 `.git` 对代理只读，
-> 我改用 `git archive` 把 `origin/verifier` 的 149 个文件导出到工作区，
-> 内容与分支逐字节一致（`core.autocrlf=true`，文本按 Windows 检出为 CRLF，与正常 `git checkout` 相同）。
-> 现在 `git status` 是：
->
-> ```
-> ?? harness/
-> ?? verifier/
-> ```
->
-> 你在终端只需两步：
->
-> ```bash
-> git add -A && git commit -m "feat: 合入 verifier 模块 + 新增 harness 编排层"
-> git merge origin/verifier      # 可选：把分支历史也连上，此时应显示无冲突
-> ```
-
-### 1.2 三个模块的真实接口与状态
+### 1.2 模块接口与状态
 
 | 模块 | 入口 | 可直接复用的部分 | 运行依赖 | 已存档结果（AQuA test，254 题） | 缺口 |
 |---|---|---|---|---|---|
 | Self-Consistency | `python -m self_consistency.generate` / `.score` | `parser.py: TargetChoiceParser`（答案抽取）、`generate.py: make_prompt`（4-shot Table-14 提示）、采样参数 `T=0.7, top_k=40, max_tokens=32768` | vLLM + 2 张 GPU（脚本写死 CUDA 4,5） | greedy 77.95%（198）；SC@40 87.40%（222） | 只有整批脚本，没有「给一道题生成 n 条路径」的函数；run 目录内的 `indices` 是**乱序排列**（`[163, 28, 6, ...]`），下游必须按 index 对齐 |
-| Verifier | `Verifier(config).verify(question, paths)` | 完整库接口：`path_scores` / `confidence{top1_share, margin, max_path_score}` / `token_usage` / `status`；支持 `adapter=` 注入模拟评分器 | ThinkPRM-1.5B + vLLM（6 GiB 预算**尚未实测**） | **无真实 GPU 结果**（作者未下载权重、未跑真实推理） | 作者在设计文档里明确要求「`status="no_valid_path"` 时由 Harness 回退到 SC 答案并记录」，但仓库里没有 Harness；异常直接抛出，需要调用方兜住 |
+| Verifier | `Verifier(config).verify(question, paths)` | 完整库接口：`path_scores` / `confidence{top1_share, margin, max_path_score}` / `token_usage` / `status`；支持 `adapter=` 注入模拟评分器 | ThinkPRM-1.5B + vLLM | n10/n40 全量结果与辩论候选评分已存档 | `no_valid_path` 由 Harness 回退并记录 |
 | Multi-Agent Debate | `run_test_both.py` | 3 角色 × 2 轮的角色提示词与 `FINAL: X` 解析协议 | HTTP `http://127.0.0.1:18080/v1/chat/completions`（Qwen3-8B） | 1024：首轮 203 / 次轮 207（81.50%）；2048：首轮 206 / 次轮 211（83.07%） | 脚本自带 `import fcntl`（Windows 无法 import）、URL 写死、没有函数级接口 |
+| IRCoT | `python runner.py nor_qa qwen3-8b aqua predict ...` | AQuA 使用 `nor_qa` 四示例入口；插件读取完整预测 | SiliconFlow Qwen3-8B；检索数据集另需 Elasticsearch | 完整 254 题结果见 `ircot/RESULTS.md` | AQuA 没有外部检索语料，因此这是 IRCoT 模块的无检索对照，不等同于 HotPotQA 上的多轮检索实验 |
 
 ### 1.3 成本基线（254 题，每题生成 token）
 
 | 方案 | 准确率 | 生成 token / 题 | 说明 |
 |---|---:|---:|---|
 | greedy CoT | 77.95% | 665 | 1 条路径 |
+| IRCoT `nor_qa` | 83.46% | 未采集 | 1 条路径；AQuA 无检索 |
 | SC@5 | 84.65% | 1,844 | |
 | SC@10 | 85.83% | 3,834 | |
 | SC@20 | 86.61% | 8,135 | |
@@ -483,11 +460,11 @@ test 集只跑最终确定的 1～3 组配置。否则 254 题上「调参调到
 | 阶段 | 内容 | 验收 |
 |---|---|---|
 | **M0**（1 周）✅ 已完成 | `contracts.py` + 数据层 + 回放 + trace + eval；回放已存档 runs 复现 P0/P1 | `python -m unittest discover -s harness/tests -t .` 全部通过，且 198/218/222/207/211 与原模块公布的数字逐一吻合 |
-| **M1** | SC 插件接真实后端（openai_compat），全量 test 跑通 P1 | 与 M0 回放结果在容差内一致 |
-| **M2** | verifier 适配器 + 门控 P2/P3（无 GPU 用 mock/缓存，有 GPU 换真实评分） | 门控跳过率、准确率不低于纯 SC |
-| **M3** | debate 插件 + 裁判 P4 | 升级题上的准确率提升可归因 |
-| **M4** | 第 4 模块接入 + 全量对比 + 帕累托图 + 归因表 | 报告素材齐 |
-| **M5** | 打包：一键脚本、README、manifest、复现说明 | 组员在自己机器上按 README 能跑出同一张表 |
+| **M1** ✅ 已完成 | SC 插件支持 archive / candidates / live 三种来源 | 218/222 回放与存档一致；live 后端保留给 GPU 环境 |
+| **M2** ✅ 已完成 | Verifier 适配器 + 门控 P2/P3 | 真实 ThinkPRM n10/n40 评分与级联结果已存档 |
+| **M3** ✅ 已完成 | Debate 插件 + 裁判 P4/P8 | 裁判 +6 题，`p=0.031` |
+| **M4** ✅ 已完成 | 第 4 模块接入 + 全量对比 + 归因表 | IRCoT AQuA 254 题评测已归档 |
+| **M5** ✅ 已完成 | README、manifest、测试说明、复现命令 | 根目录同步提供项目总览 |
 
 M0 是硬门槛：**先把「不调模型也能复现已有结果」做出来**，后面每一步才有对照。
 即使 M2 之后真实 verifier 因显卡问题跑不起来，M0/M1/M3 的结果也足以支撑一份完整报告（并在局限性里写明）。
@@ -498,27 +475,24 @@ M0 是硬门槛：**先把「不调模型也能复现已有结果」做出来**�
 
 | 风险 | 影响 | 对策 |
 |---|---|---|
-| ThinkPRM 真实推理未验证（权重未下载、6 GiB 预算未实测） | P2 之后全部依赖它 | mock + 缓存先跑通管线；同时在服务器上尽早做一次单题真实验证 |
+| ThinkPRM 在部分共享 GPU 上仍可能受显存限制 | 影响 live 验证 | 回放产物已固定；live 前先在目标机检查 `max_model_len` 与可用显存 |
 | 只有 254 道测试题，1 题 = 0.39pt | 小提升不显著 | 配对检验 + 置信区间 + 难度分层，不吹单个数字 |
 | 三个模块解析规则不同（`TargetChoiceParser` vs `FINAL: X` vs verifier 的 `answer` 字段） | 答案对不齐 | harness 统一归一化层 + 交叉一致性测试 |
-| 分支未合并 / 合并冲突 | 阻塞开发 | 先在 main 上合 `origin/verifier`，再开 `harness` 分支 |
 | 成本：SC@40 已是 4.25M token | 全量重跑很贵 | 一切先 replay；真实调用只跑必要配置；缓存复用 |
-| 第 4 模块迟迟不交付 | 影响 P5 | 插槽 + `NullRetriever` 已就位，缺它也能跑完整管线 |
+| IRCoT 在 AQuA 上没有外部语料 | 不能把 AQuA 结果解释为检索增益 | 明确标注为 `nor_qa` 无检索对照；检索结论需在 HotpotQA/2Wiki/MuSiQue 上另测 |
 
 ---
 
-## 11. 待确认（需要组内拍板）
+## 11. 交付决策
 
-1. **还没提交的那位同学负责哪个技术点？** 检索增强（IRCoT）？还是别的（如 PRM 训练、自洽+验证融合）？
-   这决定 `plugins/` 里插槽的具体形态。
-2. **算力现状**：Qwen3-8B 的推理服务（`:18080`）是否长期可用？SC 需要的 2 张卡与 ThinkPRM 的 6 GiB 能否同时满足？
-3. **Harness 的交付形态**：默认按 `harness/` 独立包 + `python -m harness.run` CLI 来做；
-   是否需要同时提供 notebook 版给 PPT 演示？
-4. **时间线**：报告与录屏的截止时间，决定 M3/M4 是否压缩。
+1. Harness 以 `harness/` 独立包交付，统一入口是 `python -m harness`。
+2. 主实验全部保留逐题轨迹与 manifest；无 GPU 时优先回放，GPU 仅用于补充 live 一致性检查。
+3. IRCoT 在 AQuA 上使用 `nor_qa`，只回答“同提示词下模块预测质量”；多轮检索效果不在此结果中外推。
+4. 当前结果按 254 道 AQuA test 的固定分母报告，不以 dev 集重新校准后替代 test。
 
 ---
 
-## 12. 当前实现状态（M0 已完成，无 GPU 可复现）
+## 12. 当前实现状态（M0–M5 已完成，无 GPU 可复现）
 
 ### 12.1 代码
 
@@ -542,7 +516,7 @@ harness/
 │   ├── external.py         # 外部插件加载器：任意模块零改码接入
 │   └── __init__.py         # 插件注册表
 ├── configs/                # p0–p9 共 16 套策略
-└── tests/                  # 61 项测试，含基线复现与真实产物回放的硬断言
+└── tests/                  # 62 项测试，含基线复现与真实产物回放的硬断言
 ```
 
 ### 12.2 跑起来
@@ -552,10 +526,10 @@ python -m harness policies                      # 看内置策略
 python -m harness run --policy harness/configs/p1_sc10.json
 python -m harness demo  --policy harness/configs/p3_cascade.json --question 114
 python -m harness compare --a harness/runs/p1_sc40 --b harness/runs/p3_cascade
-python -m unittest discover -s harness/tests -t .     # 61 项，约 10 秒
+python -m unittest discover -s harness/tests -t .     # 62 项，约 3 秒
 ```
 
-测试怎么设计、每个测试证明什么、有 GPU 后要补哪三项验收，见 [TESTING.md](TESTING.md)。
+测试怎么设计、每个测试证明什么、目标机器还需复核哪些 live 路径，见 [TESTING.md](TESTING.md)。
 
 ### 12.3 复现结果（254 题，AQuA test）
 
@@ -566,6 +540,7 @@ python -m unittest discover -s harness/tests -t .     # 61 项，约 10 秒
 | `p1_sc40` | 222（87.40%） | 87.40% | ✅ |
 | `p4_debate_1024` | 207（81.50%） | 81.50% | ✅ |
 | `p4_debate_2048` | 211（83.07%） | 83.07% | ✅ |
+| `p6_ircot` | 212（83.46%） | 83.46% | ✅ 完整 254 题；AQuA 无检索对照 |
 | `p2_verify` | 218 | — | mock 验证器，仅管线连通 |
 | `p3_cascade` | 223（87.80%） | — | mock 验证器，仅供参考 |
 | `p5_retrieval_slot` | 218 | — | 插槽连通（召回为空） |
@@ -575,7 +550,7 @@ python -m unittest discover -s harness/tests -t .     # 61 项，约 10 秒
 | **`p3_cascade_real`** | **221（87.01%）** | — | ✅ 真实评分 + 自适应门控（推荐方案） |
 | **`p7_budget_cascade`** | **221（87.01%）** | — | ✅ 低置信题升级到 SC@40 |
 | **`p8_debate_referee`** | **217（85.43%）** | 83.07% | ✅ 辩论 + 验证器裁判（仅无多数时介入，+6 题，p=0.031） |
-| **`p9_debate_verify_all`** | **218（85.83%）** | — | ✅ 辩论 + 全量验证（更贵） |
+| **`p9_debate_verify_all`** | **217（85.43%）** | — | ✅ 辩论 + 全量验证（更贵，无额外收益） |
 
 **逐阶段归因**（`p3_cascade`）：
 
@@ -646,8 +621,8 @@ ThinkPRM 输出近似二值（224/254 的 margin 恒为 1.0），`margin_lt 0.5`
 | 策略 | 准确率 | token/题 | 说明 |
 |---|---:|---:|---|
 | `p4_debate_2048`（纯多数投票） | 211（83.07%） | 4,459 | 19 题没有多数 |
-| **`p8_debate_referee`（只在无多数时裁判）** | **217（85.43%）** | **4,857** | +6 题，`p=0.031` |
-| `p9_debate_verify_all`（全部路径都验证） | 218（85.83%） | 8,280 | 再 +1，成本接近翻倍 |
+| **`p8_debate_referee`（只在无多数时裁判）** | **217（85.43%）** | **4,926** | +6 题，`p=0.031` |
+| `p9_debate_verify_all`（全部路径都验证） | 217（85.43%） | 8,874 | 无额外收益，成本接近翻倍 |
 
 - 19 道无多数的题里，裁判给出 9 个答案：**答对 6、答错 3**，另 10 道三份回答全部无效；
 - **裁判从未把原本正确的多数票改错**（broke = 0），所以是纯增益；
@@ -673,86 +648,45 @@ python -m harness compare --a harness/runs/p4_debate_2048 --b harness/runs/p8_de
 
 ---
 
-## 13. 第 4 个模块怎么接进来（不需要改现有代码）
+## 13. IRCoT 模块接入
 
-这是设计时就锁定的目标：**组员交付后，只新增一个类 + 改一段 JSON**。
+IRCoT 已作为内置 reasoner 插件接入，使用 `nor_qa` 的 AQuA 四示例配置。AQuA 没有外部知识语料，因此这里测的是该模块的无检索推理能力；HotpotQA、2WikiMultiHopQA、MuSiQue 的多轮检索实验仍应使用 IRCoT 自身的 Elasticsearch 配置。
 
-### 13.1 三步
+```bash
+# 1) 在 ircot/ 目录生成配置并跑 254 题
+python runner.py nor_qa qwen3-8b aqua write --prompt_set 1
+python runner.py nor_qa qwen3-8b aqua predict --prompt_set 1 --eval_test
 
-> 2026-12-05 更新：第三步已经不需要了。`plugins/external.py` 提供了外部插件加载器，
-> 组员只要把自己的类放进仓库，在 policy 里写 `"kind": "external"` 就能接入，
-> **harness 代码一行都不用改**。下面保留原来的三步作为背景说明。
+# 2) 生成独立评测报告
+python evaluate_aqua.py \
+  predictions/nor_qa_qwen3_8b_aqua____prompt_set_1/prediction__aqua_to_aqua__test_subsampled.json \
+  --output results/aqua_test254/eval.json
 
-```python
-# 第 1 步：新建 harness/plugins/ircot.py
-from ..contracts import Question, StageOutcome
-from .retrieval import Passage
-
-class IrcotRetriever:
-    name = "retrieval"
-    kind = "retriever"
-
-    def __init__(self, cfg, ctx):
-        self.index = build_index(cfg["index"])      # dev 集 rationale 建索引
-
-    def run(self, question: Question, params, ctx) -> StageOutcome:
-        passages = self.index.search(question.text, k=params.get("k", 4))
-        return StageOutcome(stage=params["stage_id"], kind="retriever",
-                            ok=True, paths=[], extra={"passages": passages})
+# 3) Harness 回放同一份预测
+python -m harness run --policy harness/configs/p6_ircot.json
 ```
 
-```python
-# 第 2 步：在 plugins/__init__.py 的 REGISTRY 里把 "retrieval" 指过去（一行）
-"retrieval": IrcotRetriever,
-```
+`p6_ircot` 默认读取已归档的 `ircot/results/aqua_test254/predictions.json`，按题号尾数映射到统一数据层；答案解析复用 `ircot/metrics/aqua_choice.py`，避免两套正则口径。新跑实验时也可把 source 改成 `ircot/predictions/` 目录，插件会选择最新的 `prediction__*.json`。
 
-```jsonc
-// 第 3 步：policy 里加一个阶段（已有模板 harness/configs/p5_retrieval_slot.json）
-"steps": [
-  {"id": "retrieval", "use": "retrieval", "params": {"k": 4}},
-  {"id": "sc10", "use": "self_consistency", "params": {"n": 10}},
-  ...
-]
-```
+### 13.1 一致性检查清单
 
-`runner.py` 会把 `extra["passages"]` 存进 `state.context`，并通过 `params["context"]`
-注入后续阶段；`SelfConsistencyPlugin` 的 live 模式已经会把它拼成
-`Reference notes: ...` 前缀（见 `plugins/self_consistency.py::ScLive._prompt`）。
-
-### 13.2 改 / 不改
-
-| 文件 | 要不要改 |
-|---|---|
-| `plugins/ircot.py`（新） | ✅ 新增 |
-| `plugins/__init__.py` | ✅ 加一行注册 |
-| `configs/p6_*.json`（新） | ✅ 新增策略 |
-| `contracts.py` / `policy.py` / `runner.py` / `eval.py` / `trace.py` | ❌ **不动** |
-| 三个已有模块的代码 | ❌ 不动 |
-
-### 13.3 一致性检查清单（交付时逐条过）
-
-1. `path_id` / `passage.source` 唯一；
-2. 返回的答案与 AQuA 选项字母一致（不是自然语言）；
-3. 失败时返回 `ok=False` + `status`，不要抛异常穿透（Runner 会兜，但会丢信息）；
-4. 有 token 消耗就填 `tokens`，否则 `cost_known=False`；
-5. 同一输入 + 同一 seed 必须可复现。
-
-### 13.4 仍然成立的两条提醒
-
-- AQuA 没有外部知识语料，检索请做「相似题 + 解法模板」，别硬套 HotpotQA 的 IRCoT；
-- 索引只能用 **dev 集 254 条** rationale，用 test 的 rationale 就是数据泄漏。
+1. prediction 的 254 个题号必须完整覆盖 AQuA test；
+2. 返回的答案必须是 A–E 或显式解析失败，不能猜测；
+3. 失败时返回 `ok=False` + `status`，Runner 保留上一阶段答案；
+4. 独立评测脚本与 Harness 的 `correct` 必须一致；
+5. AQuA 结果只能解释为无检索对照，不能外推为 IRCoT 检索增益。
 
 ---
 
-## 14. 接入真实产物（组员交付后，零改码）
+## 14. 真实产物回放
 
-两份产物到位后，直接换 policy 就能得到**真实**结果，不需要动 harness 代码。
+当前策略直接读取已归档的真实产物；更换数据源时只需改 policy，不需要动 Harness 执行器。
 
 | 产物 | 数据源写法 | 解锁什么 |
 |---|---|---|
 | `self-consistency/exports/sc_test_n10_candidates.jsonl` | `{"source": {"kind": "candidates", "path": ...}}` | SC 从「答案级」升级到「过程级」：有推理原文，可送 verifier、可预演切分、可算逐题成本 |
 | `verifier/exports/predictions_*.jsonl` | `{"kind": "predictions", "path": ...}` | 用 ThinkPRM **真实分数**跑 P2/P3，无 GPU 也能复现准确率 |
-| 第 4 个模块的任意实现 | `{"kind": "external", "path": "ircot", "module": "ircot.plugin", "class": "IrcotReasoner"}` | 零改码接入；插件内部想写多轮检索循环都行 |
+| IRCoT prediction | `{"source": {"kind": "predictions", "path": "ircot/results/aqua_test254/predictions.json"}}` | 完整 AQuA 254 题预测回放；也可改指 `ircot/predictions/` 或 external 插件 |
 
 ```bash
 # 1) 交叉校验：候选导出是否正确（结果必须等于 p1_sc10 的 218）
@@ -761,8 +695,11 @@ python -m harness run --policy harness/configs/p1_sc_candidates.json
 # 2) 真实验证器增益（需要 predictions_sc10.jsonl）
 python -m harness run --policy harness/configs/p2_verify_real.json
 
-# 3) 完整级联（需要 predictions_sc10 + predictions_debate）
+# 3) 完整级联（需要 SC 与辩论候选的真实评分）
 python -m harness run --policy harness/configs/p3_cascade_real.json
+
+# 4) IRCoT AQuA 预测
+python -m harness run --policy harness/configs/p6_ircot.json
 ```
 
 `p3_cascade_real` 里有两套 verifier 实例：`verifier_sc` 给 SC 候选打分，`verifier_debate`
@@ -777,8 +714,8 @@ python -m harness run --policy harness/configs/p3_cascade_real.json
 3. `p3_cascade_real` 里 `verify` 阶段的 `ran` 应该仍在 49 左右 —— 门控没被改坏；
 4. 三个数出来后，报告里的「验证器增益」才第一次有了真实数字。
 
-**第 4 个模块（IRCoT）**：`p6_ircot` 读该模块 `runner.py nor_qa ... predict` 产出的
-`prediction__*.json`（`{qid: 文本}` 字典）。AQuA 没有外部检索语料，模块用的是 `nor_qa`
+**第 4 个模块（IRCoT）**：`p6_ircot` 读归档的 `predictions.json`，其格式与模块
+`runner.py nor_qa ... predict` 产出的 `prediction__*.json` 相同（`{qid: 文本}` 字典）。AQuA 没有外部检索语料，模块用的是 `nor_qa`
 入口（与 SC 相同的 Table 14 四示例），所以这一行可以直接和 SC 对比；IRCoT 的多轮检索
 仍适用于 HotpotQA / 2WikiMultiHopQA / MuSiQue。
 

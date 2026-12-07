@@ -1,0 +1,33 @@
+{
+  "dataset": "AQuA test",
+  "split": "test",
+  "questions": 254,
+  "system": "nor_qa",
+  "experiment": "nor_qa_qwen3_8b_aqua",
+  "prompt_set": 1,
+  "model": "Qwen/Qwen3-8B",
+  "provider": "SiliconFlow",
+  "temperature": 0.0,
+  "max_new_tokens": 2048,
+  "enable_thinking": false,
+  "threads": 24,
+  "elapsed_seconds": 554,
+  "run_git_hash": "e23cb90bbb2a93d89a6e4dc65c1816147decd152",
+  "command": "python -m commaqa.inference.configurable_inference --config instantiated_configs/nor_qa_qwen3_8b_aqua____prompt_set_1.jsonnet --input processed_data/aqua/test_subsampled.jsonl --output predictions/nor_qa_qwen3_8b_aqua____prompt_set_1/prediction__aqua_to_aqua__test_subsampled.json --silent --threads 24",
+  "inputs": {
+    "ground_truth": "ircot/processed_data/aqua/test_subsampled.jsonl",
+    "ground_truth_sha256": "12f9b6be5f49c9ea0ba7339ca96bc2bbe6395ff2cc93e12d178b8c84a9681468"
+  },
+  "artifacts": {
+    "predictions_sha256": "82e37499260456337d842b1cb32b4259f3d12ed024bc0627e93875adf14e09c1",
+    "chains_sha256": "155043f615bf6695e5d34fc690eda576a7b7f9791df296d4983a871f07d51df9",
+    "config_sha256": "88ee2a4c37f756e62ef60f681052c4f678904533f044a9add15c4fffa25dbdb5"
+  },
+  "result": {
+    "correct": 212,
+    "accuracy": 0.8346456692913385,
+    "parsed": 245,
+    "parse_coverage": 0.9645669291338582,
+    "parse_failed": 9
+  }
+}

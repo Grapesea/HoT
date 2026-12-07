@@ -2,9 +2,22 @@
 
 This is the repository for our ACL 2023 paper ["Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions"](https://arxiv.org/abs/2212.10509).
 
+> 本仓库集成状态：已完成 AQuA test 254 题，以及 HotpotQA、2WikiMultiHopQA、MuSiQue 各 500 题 test 的 Qwen3-8B 评测；AQuA 同时接入 Harness 的 `p6_ircot` 回放策略。完整结果、固定预测和已知限制见 [RESULTS.md](RESULTS.md)。
+>
+> **评测边界：** AQuA 没有外部知识语料，因此使用 `nor_qa` 入口，与 Self-Consistency 共用四示例 CoT 提示；三套多跳数据使用 `ircot_qa` 和 Elasticsearch BM25 多轮检索。两类结果不能混为同一设置。
+
 ![IRCoT Main Figure](ircot.jpg?raw=true)
 
 # Installation
+
+本项目当前的 AQuA + SiliconFlow 路径已在 Python 3.12 上验证。只运行该路径时，可先安装精简依赖：
+
+```bash
+cd ircot
+python -m pip install -r requirements-hosted.txt
+```
+
+运行检索数据集时仍按上游完整环境安装：
 
 ```bash
 conda create -n ircot python=3.8.0 -y && conda activate ircot
@@ -52,8 +65,47 @@ Run AQuA with Qwen3-8B through SiliconFlow:
 
 ```bash
 python runner.py nor_qa qwen3-8b aqua write --prompt_set 1
-python runner.py nor_qa qwen3-8b aqua predict --prompt_set 1
+python runner.py nor_qa qwen3-8b aqua predict --prompt_set 1 --eval_test --threads 24
 ```
+
+`--threads` 并发发送 HTTP 请求；单线程完整跑完 254 题通常需要数小时。并发前应确认账号速率限制。
+
+生成独立评测报告并交给 Harness 回放：
+
+```bash
+python evaluate_aqua.py \
+  predictions/nor_qa_qwen3_8b_aqua____prompt_set_1/prediction__aqua_to_aqua__test_subsampled.json \
+  --output results/aqua_test254/eval.json
+
+cd ..
+python -m harness run --policy harness/configs/p6_ircot.json
+```
+
+测试命令：
+
+```bash
+cd ircot
+python -m unittest discover -s tests -v
+```
+
+### 本仓库关键文件
+
+| 路径 | 用途 |
+|---|---|
+| `processing_scripts/process_aqua.py` | 将 Self-Consistency 的 AQuA JSON 转成 IRCoT 标准 JSONL |
+| `base_configs/nor_qa_qwen3_8b_aqua.jsonnet` | AQuA + SiliconFlow Qwen3-8B 配置 |
+| `commaqa/models/siliconflow_generator.py` | OpenAI 兼容聊天请求、重试与 `.env` 加载 |
+| `requirements-hosted.txt` | Python 3.12 上 AQuA + SiliconFlow 路径的精简依赖 |
+| `evaluate_aqua.py` | 不启动模型即可复算准确率、解析覆盖率和错误明细 |
+| `results/aqua_test254/` | 固定预测、评测报告、文件哈希和复现说明 |
+| `tests/` | AQuA 转换、答案解析、请求构造、NLTK 降级与评测测试 |
+
+### 运行说明
+
+- `.env` 必须包含 `SILICONFLOW_API_KEY`，且已被 `.gitignore` 排除；
+- `runner.py predict` 默认使用 dev，完整 test 评测必须加 `--eval_test`；
+- AQuA 不调用 Elasticsearch；HotpotQA、2WikiMultiHopQA、MuSiQue 才走检索链路；
+- 检索数据预处理若调用停用词过滤，需要 `python -m nltk.downloader stopwords punkt`；AQuA 导入阶段不再强制加载 NLTK 语料。
 
 Run the retrieval datasets through IRCoT as usual, for example:
 

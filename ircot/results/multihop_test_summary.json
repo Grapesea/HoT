@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "provider": "SiliconFlow",
+  "prediction_type": "answer",
+  "results": [
+    {
+      "dataset": "HotpotQA",
+      "n_questions": 500,
+      "correct_em": 150,
+      "em": 0.3,
+      "f1": 0.402,
+      "precision": 0.403,
+      "recall": 0.547,
+      "config": "prompt_set_1 / bm25_retrieval_count=2 / distractor_count=2",
+      "predictions_sha256": "df74c357e18d65796b1b5a4c2fe91e6a06f40b61a8c88d608c77cf0553237e3d"
+    },
+    {
+      "dataset": "2WikiMultiHopQA",
+      "n_questions": 500,
+      "correct_em": 127,
+      "em": 0.254,
+      "f1": 0.334,
+      "precision": 0.31,
+      "recall": 0.567,
+      "config": "prompt_set_1 / bm25_retrieval_count=2 / distractor_count=2",
+      "predictions_sha256": "c335b0da2824d88990b16cb8971ac46e1a49d4a721f0dc567742fa7335eadf1f"
+    },
+    {
+      "dataset": "MuSiQue",
+      "n_questions": 500,
+      "correct_em": 22,
+      "em": 0.044,
+      "f1": 0.092,
+      "precision": null,
+      "recall": null,
+      "config": "prompt_set_1 / bm25_retrieval_count=2 / distractor_count=2",
+      "predictions_sha256": "1338804c2b44667511b9955a938d318a2395d3044c8566c1cb7d227cf0de85f7"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # AQuA 测试集的 Self-Consistency 候选
 
+> 状态：已验收。兼容 Harness `p1_sc_candidates/p1_sc40_candidates` 与 Verifier 离线批量评测；原始生成文件和导出脚本哈希均已固定。
+
 Harness 和 verifier 可以直接读取本目录的 UTF-8 JSONL 文件。每行一道题，按 AQuA 测试集的零基行号排列。用 `id` 连接候选与标签，两种采样规模共用 `sc_test_n10_labels.jsonl`。推理时只读取 candidates，评估时再读取 labels。
 
 | 文件 | 行数 | 路径总数 | 字节数 |

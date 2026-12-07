@@ -51,6 +51,7 @@ def main():
         "--only_print", action="store_true", default=False, help="print only for eval, ignore otherwise."
     )
     parser.add_argument("--force", action="store_true", default=False, help="force predict if it exists")
+    parser.add_argument("--threads", type=int, default=1, help="parallel inference workers for predict")
     parser.add_argument(
         "--official", action="store_true", default=False, help="use official evaluation for evaluate and summarize."
     )
@@ -99,6 +100,7 @@ def main():
 
     if args.command in ("predict"):
         run_command_array.append("--skip_if_exists --silent")
+        run_command_array.append(f"--threads {args.threads}")
 
     if args.command in ("predict", "evaluate", "track", "summarize", "ground_truth_check") and args.use_backup:
         run_command_array += ["--use_backup"]

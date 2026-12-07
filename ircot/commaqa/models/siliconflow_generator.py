@@ -95,7 +95,7 @@ class SiliconFlowGenerator:
             if retry_backoff_seconds is None
             else float(retry_backoff_seconds)
         )
-        self.model_tokens_limit = int(model_tokens_limit)
+        self.model_tokens_limit = int(os.environ.get("IR_MODEL_TOKENS_LIMIT", model_tokens_limit))
         self.remove_method = remove_method
 
     @property

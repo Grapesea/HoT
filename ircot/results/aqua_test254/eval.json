@@ -1,0 +1,318 @@
+{
+  "n_questions": 254,
+  "correct": 212,
+  "accuracy": 0.8346456692913385,
+  "n_parsed": 245,
+  "parse_coverage": 0.9645669291338582,
+  "n_missing": 0,
+  "n_parse_failed": 9,
+  "answer_distribution": {
+    "A": 61,
+    "B": 54,
+    "C": 37,
+    "D": 51,
+    "E": 42
+  },
+  "confusion": {
+    "A": {
+      "A": 55,
+      "B": 1,
+      "C": 0,
+      "D": 0,
+      "E": 6,
+      "invalid": 1
+    },
+    "B": {
+      "A": 1,
+      "B": 48,
+      "C": 3,
+      "D": 1,
+      "E": 2,
+      "invalid": 3
+    },
+    "C": {
+      "A": 3,
+      "B": 1,
+      "C": 34,
+      "D": 2,
+      "E": 3,
+      "invalid": 3
+    },
+    "D": {
+      "A": 1,
+      "B": 2,
+      "C": 0,
+      "D": 47,
+      "E": 3,
+      "invalid": 0
+    },
+    "E": {
+      "A": 1,
+      "B": 2,
+      "C": 0,
+      "D": 1,
+      "E": 28,
+      "invalid": 2
+    }
+  },
+  "errors": [
+    {
+      "id": "aqua-test-000010",
+      "gold": "B",
+      "prediction": "C",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000020",
+      "gold": "C",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000029",
+      "gold": "A",
+      "prediction": "B",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000032",
+      "gold": "B",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000057",
+      "gold": "D",
+      "prediction": "A",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000059",
+      "gold": "C",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000064",
+      "gold": "D",
+      "prediction": "B",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000069",
+      "gold": "C",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000077",
+      "gold": "B",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000080",
+      "gold": "B",
+      "prediction": "C",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000104",
+      "gold": "A",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000106",
+      "gold": "D",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000107",
+      "gold": "B",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000112",
+      "gold": "C",
+      "prediction": "D",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000115",
+      "gold": "C",
+      "prediction": "A",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000117",
+      "gold": "C",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000122",
+      "gold": "A",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000124",
+      "gold": "E",
+      "prediction": "B",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000126",
+      "gold": "B",
+      "prediction": "D",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000139",
+      "gold": "E",
+      "prediction": "D",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000146",
+      "gold": "B",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000152",
+      "gold": "C",
+      "prediction": "D",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000157",
+      "gold": "D",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000159",
+      "gold": "C",
+      "prediction": "A",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000162",
+      "gold": "A",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000164",
+      "gold": "C",
+      "prediction": "B",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000165",
+      "gold": "B",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000169",
+      "gold": "A",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000172",
+      "gold": "E",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000176",
+      "gold": "D",
+      "prediction": "B",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000182",
+      "gold": "A",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000187",
+      "gold": "A",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000190",
+      "gold": "E",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000193",
+      "gold": "D",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000199",
+      "gold": "A",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000201",
+      "gold": "C",
+      "prediction": "E",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000210",
+      "gold": "E",
+      "prediction": "A",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000225",
+      "gold": "B",
+      "prediction": "A",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000228",
+      "gold": "B",
+      "prediction": "C",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000238",
+      "gold": "C",
+      "prediction": "A",
+      "status": "wrong"
+    },
+    {
+      "id": "aqua-test-000241",
+      "gold": "C",
+      "prediction": null,
+      "status": "parse_failed"
+    },
+    {
+      "id": "aqua-test-000245",
+      "gold": "E",
+      "prediction": "B",
+      "status": "wrong"
+    }
+  ],
+  "inputs": {
+    "predictions": "ircot/results/aqua_test254/predictions.json",
+    "predictions_sha256": "82e37499260456337d842b1cb32b4259f3d12ed024bc0627e93875adf14e09c1",
+    "ground_truth": "ircot/processed_data/aqua/test_subsampled.jsonl",
+    "ground_truth_sha256": "12f9b6be5f49c9ea0ba7339ca96bc2bbe6395ff2cc93e12d178b8c84a9681468"
+  }
+}

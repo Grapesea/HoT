@@ -3,6 +3,7 @@ import json
 import logging
 import time
 import os
+from functools import partial
 
 from tqdm import tqdm
 import _jsonnet
@@ -15,6 +16,16 @@ from commaqa.inference.participant_execution import ExecutionParticipant
 from commaqa.inference.utils import get_environment_variables
 
 logger = logging.getLogger(__name__)
+
+
+def _safe_return_qid_prediction(decomposer, example, debug=False, silent=False):
+    try:
+        return decomposer.return_qid_prediction(example, debug=debug, silent=silent)
+    except Exception as exception:
+        qid = example.get("qid") or example.get("question_id", "")
+        question = example.get("question") or example.get("question_text", "")
+        chain = f"\n{qid}\n{question}\nERROR: {exception}"
+        return (qid, "", chain)
 
 
 def parse_arguments():
@@ -160,7 +171,13 @@ def inference_mode(args, reader, decomposer, model_map, override_answer_by=None)
 
         mp.set_start_method("spawn")
         with mp.Pool(args.threads) as p:
-            qid_answer_chains = p.map(decomposer.return_qid_prediction, reader.read_examples(args.input))
+            predict = partial(
+                _safe_return_qid_prediction,
+                decomposer,
+                debug=args.debug,
+                silent=args.silent,
+            )
+            qid_answer_chains = p.map(predict, reader.read_examples(args.input))
     else:
         iterator = reader.read_examples(args.input)
         if args.silent:

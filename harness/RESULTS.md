@@ -8,6 +8,7 @@
 | 策略 | 配置 | 准确率 | token/题 | 备注 |
 |---|---|---:|---:|---|
 | greedy CoT | `p0_greedy` | 198（77.95%） | 665 | 单路径基线 |
+| IRCoT `nor_qa` 对照 | `p6_ircot` | 212（83.46%） | 未采集 | AQuA 无检索语料；245/254 解析成功 |
 | SC@10 | `p1_sc_candidates` | 218（85.83%） | 3,834 | 与 SC 模块公布一致 |
 | SC@40 | `p1_sc40_candidates` | 222（87.40%） | 16,732 | 当前最强基线 |
 | 全量验证 | `p2_verify_real` | 220（86.61%） | 19,248 | 比 SC@40 更贵却更差 |
@@ -34,9 +35,10 @@ n10 上 weighted = majority = 220；n40 上三种选择策略都是 222。相对
 ## 3. 复现
 
 ```bash
-python -m unittest discover -s harness/tests -t .        # 61 项，约 10 秒
+python -m unittest discover -s harness/tests -t .        # 62 项，约 3 秒
 python -m harness run --policy harness/configs/p3_cascade_real.json
 python -m harness run --policy harness/configs/p8_debate_referee.json
+python -m harness run --policy harness/configs/p6_ircot.json
 python -m harness compare --a harness/runs/p4_debate_2048 --b harness/runs/p8_debate_referee
 ```
 
@@ -46,6 +48,7 @@ python -m harness compare --a harness/runs/p4_debate_2048 --b harness/runs/p8_de
 - 阈值 0.9 落在分数的自然空档（0.706 → 0.9999）内，敏感性扫描显示 τ∈(0.71,1.0) 结果一致，不需要 dev 校准；
 - 辩论候选的评分在共享 4090 上完成，v2 截断率 10.6%（v1 为 40.5%）；
 - 辩论候选还没有 verifier 同学在 A10 上复跑的一版（可选）。
+- IRCoT 的 AQuA 结果是 `nor_qa` 无检索对照，不能替代 HotpotQA/2Wiki/MuSiQue 上的多轮检索评测。
 
 ## 5. 目录
 

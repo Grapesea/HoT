@@ -1,12 +1,19 @@
 # 测试指南
 
-一句话：**61 个测试、约 10 秒、不需要 GPU**。
+一句话：**Harness 62 个测试；IRCoT 11 个测试；均不需要 GPU**。
 
 ```bash
 python -m unittest discover -s harness/tests -t .
 ```
 
 （从仓库根目录执行。`-t .` 是为了让 `harness` 能被当作包导入。）
+
+IRCoT 自身的转换、答案归一化、SiliconFlow 请求和评测脚本测试从 `ircot/` 目录运行：
+
+```bash
+cd ircot
+python -m unittest discover -s tests -v
+```
 
 ---
 
@@ -57,13 +64,13 @@ python -m unittest discover -s harness/tests -t .
 | 投票规则一致 | `test_archive_agrees_with_stored_votes` | 拿存档里 `first_vote`/`final_vote` 反查我们的多数规则（12 题 × 2 轮） |
 | 结果可对齐 | `test_debate_1024` / `test_debate_2048` | 207 / 211，与 README 一致 |
 
-### 第 4 个模块（检索）
+### 第 4 个模块（IRCoT）
 
 | 判据 | 测试 |
 |---|---|
-| 注册表里有插槽 | `test_registry_has_slot` |
-| 空实现不破坏管线 | `test_policy_with_slot_runs_end_to_end`（retrieval → sc10 → verify 跑 20 题） |
-| 空实现返回空片段 | `test_null_retriever_returns_empty_passages` |
+| 通用检索插槽可空跑 | `test_retrieval_slot.py` |
+| IRCoT `{qid: 文本}` prediction 能解析 | `test_ircot_plugin.py`（6 项） |
+| 固定完整 prediction 可端到端回放 | `p6_ircot` + `ircot/results/aqua_test254/eval.json` |
 
 ### 真实产物（组员交付后）
 
@@ -73,7 +80,7 @@ python -m unittest discover -s harness/tests -t .
 | predictions 的分数能贴回路径、token 能用 | `test_replay_sources.PredictionSource`（3 项） |
 | 两份产物串起来能改判、能回退 | `test_replay_sources.EndToEnd`（1 项） |
 | 外部插件能按目录加载 | `test_replay_sources.ExternalPlugin`（3 项） |
-| IRCoT 的 `{qid: 文本}` prediction 能解析 | `test_ircot_plugin.py`（6 项） |
+| IRCoT 的 AQuA 转换、答案解析与独立评测 | `ircot/tests/`（11 项） |
 | **导出本身是否正确** | `python -m harness run --policy harness/configs/p1_sc_candidates.json`，`correct` 必须等于 218（**已通过**：218 / 222 均与存档逐题一致） |
 
 ---
@@ -125,17 +132,14 @@ python -m harness compare --a harness/runs/p1_sc40 --b harness/runs/p3_cascade
 
 ---
 
-## 5. 还没覆盖的部分（有 GPU 之后要补的三项验收）
+## 5. 需要目标机器复核的部分
 
-1. **真的调用 ThinkPRM**：把 `configs/p2_verify.json` 里 `sources.verifier` 改成
-   `{"kind": "library", "config": {"runtime": {"model_path": "<权重目录>"}}}`，
-   跑 `--limit 1`，检查：`path_scores` 有分、`token_usage` 非空、`cost_known=true`。
-2. **SC live 与存档一致性**：同一个 prompt、同样 `n=10`、`T=0.7`，比较两次的答案分布；
-   差异应当只来自采样随机性（`seed` 固定时可复现）。
-3. **Debate live 与存档一致性**：复用 `ROLES`/`INSTRUCTION`/`REVIEW`，跑 1 题，
-   与 `runs/test_both/1024/item_XXXX.json` 对比提示拼接与解析结果。
+1. **ThinkPRM live**：在目标 GPU 上跑 `p2_verify.json --limit 1`，检查 `path_scores`、`token_usage` 和显存余量；全量回放结果已归档。
+2. **SC live 与存档一致性**：同一 prompt、`n=10`、`T=0.7` 重采样，比较答案分布；采样随机性应与存档一致。
+3. **Debate live 与存档一致性**：复用现有角色提示，跑 1 题并核对提示拼接与 `FINAL: X` 解析。
+4. **IRCoT 检索数据集**：AQuA 的 `nor_qa` 结果已完整评测；HotpotQA/2Wiki/MuSiQue 仍需 Elasticsearch 语料和检索索引。
 
-这三项的共同判断标准：**同样的输入，harness 的输出必须能和原模块单独跑的结果对上**。
+共同判断标准：**同样的输入，Harness 输出必须能与原模块单独运行的结果对上**。
 
 ---
 

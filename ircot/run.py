@@ -488,6 +488,7 @@ def main():
     predict_subparser.add_argument("--use_backup", action="store_true", help="use backup output directory.")
     predict_subparser.add_argument("--best", action="store_true", help="predict on the best HP config.")
     predict_subparser.add_argument("--force", action="store_true", default=False, help="force predict if it exists")
+    predict_subparser.add_argument("--threads", type=int, default=1, help="parallel inference workers")
     subparsers.add_parser(
         "delete_predictions",
         description="delete predictions directory.",
@@ -721,6 +722,8 @@ def main():
                 run_command += f" --variable-replacements '{args.variable_replacements}'"
             if args.force:
                 run_command += " --force"
+            if args.threads != 1:
+                run_command += f" --threads {args.threads}"
 
             if not args.skip_if_exists:
                 print(run_command)

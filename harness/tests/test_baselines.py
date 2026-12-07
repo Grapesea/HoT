@@ -2,7 +2,7 @@
 
 这些数字来自各自的 README / summary.json，是回归基线：
   greedy 198/254 (77.95%)、SC@10 218 (85.83%)、SC@40 222 (87.40%)、
-  debate@1024 207 (81.50%)、debate@2048 211 (83.07%)。
+  IRCoT nor_qa 212 (83.46%)、debate@1024 207 (81.50%)、debate@2048 211 (83.07%)。
 """
 import unittest
 
@@ -41,6 +41,10 @@ class BaselineReproduction(unittest.TestCase):
     def test_sc40(self):
         summary = self._run("p1_sc40.json")
         self.assertEqual(summary["correct"], 222)
+
+    def test_ircot_aqua(self):
+        summary = self._run("p6_ircot.json")
+        self.assertEqual(summary["correct"], 212)
 
     def test_debate_1024(self):
         summary = self._run("p4_debate_1024.json")

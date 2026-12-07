@@ -1,6 +1,6 @@
 # Verifier 开发记录
 
-已完成无需权重即可验证的通用流程和 ThinkPRM 接入入口。没有下载权重、安装推理依赖或运行真实模型。所有新增文件均在工作区内。
+已完成无需权重即可验证的通用流程、ThinkPRM 接入和真实 GPU 验证。AQuA test 254 题的 n10/n40 评分、辩论候选评分与离线评估结果均已归档。
 
 ## 文件与功能
 
@@ -154,7 +154,7 @@ answer=None 的路径保留但不参与选择。同分按输入先后决定。�
 
 ThinkPRM 返回 -1、缺失分数、非数值、非有限数或超出 [0, 1] 的分数时，该路径保留 verification_cot、step_labels、steps、token 统计以及 finish_reason / truncated 状态，记录 status=invalid_score、path_score=None 及 failure_reason，不参与选择。具体是思维链截断还是其它生成/对数概率异常可直接结合 `truncated`、`finish_reason` 与验证文本排查。空推理也记录 failure_reason。失败结果会写入缓存，缓存命中不会重新评分或重试；排查修复后需要重新验证时，应使用新的缓存文件。
 
-部分路径失败时，只从剩余有效且有答案的路径中选择；没有可选路径时（包括所有评分失败、全部空推理、全部 answer=None 或输入为空），返回 answer=None、status=no_valid_path，三个 confidence 指标均为 0。Verifier 不执行多数投票回退，由 Harness 读取该状态，采用已获得的 Self-Consistency 答案并记录回退。当前仓库没有 Harness 实现；离线 evaluate 也不会隐式回退，None 按错误答案计入准确率。
+部分路径失败时，只从剩余有效且有答案的路径中选择；没有可选路径时（包括所有评分失败、全部空推理、全部 answer=None 或输入为空），返回 answer=None、status=no_valid_path，三个 confidence 指标均为 0。Verifier 不执行多数投票回退，由 Harness 读取该状态，采用上一阶段答案并记录回退。离线 evaluate 不做隐式回退，None 按错误答案计入准确率。
 
 模型加载、批量生成异常及批量结果数量不匹配仍直接抛给 Harness，不将这些异常伪装成单条评分失败。reasoning 不要求另外拼接 answer，也不检查二者一致性，答案提取仍由上游负责。
 
@@ -166,7 +166,7 @@ ThinkPRM 返回 -1、缺失分数、非数值、非有限数或超出 [0, 1] 的
 
 离线 evaluate 在同一批已评分路径上比较 Majority Voting、Weighted Voting 与 Best-of-N，输出准确率、候选覆盖率和逐题结果。多数投票仅作为离线对照，不代替 Self-Consistency 的生产接口。标签与预测的题目集合必须相同，以免漏题造成准确率偏高。答案按照上游规范化结果精确匹配，适合 AQuA 的选项字母。
 
-验证命令：`python3 -m unittest discover -s tests -v`。本轮 43 项测试全部通过，覆盖独立步骤切分模块（CoJ/Markdown 显式步骤头与列表、Qwen3 `<think>` / `< thi nk >` / `< think >` 空块剔除与内部推导自适应提取、LaTeX 多行公式与货币/缩写/序号掩码保护、冒号导引句前向合并、切分后为空跳过推理及 `think_mode` 缓存隔离）、选择策略差异、缓存复用及配置隔离、批量输出和离线评估、生成预算映射与无本地模型时拒绝加载，以及 Best-of-N 的不同答案比较、同答案多路径、并列、单答案、零分和无有效答案，空推理跳过模型、混合路径顺序和缓存复用，非法评分及验证文本保存、失败缓存复用、单次全失败不重试、有效零分与失败的区别、固定 version=1、单次贪心验证默认值，ThinkPRM 两阶段强制二选一评分（排除思考中途 Yes/No 干扰、缺失相反标签 logprob 安全回退不抛 IndexError、多次调用保持 max_tokens 不变）、精确 token 消耗统计与自然停止/截断判定透传，以及 ThinkPRM 路径评分与通用步骤聚合接口。还覆盖默认路径、默认磁盘缓存创建及等价默认值复用、路径覆盖、关闭磁盘缓存、步骤默认聚合及覆盖、不需要切分时忽略 splitter。下载测试覆盖默认路径与验证路径一致、自定义目录/模型/版本、命令行参数、缺少可选依赖时的提示和下载失败传播。还覆盖切换工作目录后默认模型与缓存路径不变、显式相对路径随运行目录解析、绝对路径保持一致，以及下载函数和命令行共享固定默认目标。测试缓存均使用临时目录，没有向默认缓存写入模拟评分。测试用模拟对象代替模型和网络下载，没有验证真实依赖兼容性、下载或准确率。
+验证命令：在 `verifier/` 下执行 `python -m unittest discover -s tests -v`。当前 **44 项测试全部通过**，覆盖步骤切分、选择策略、缓存、批量输出、离线评估、显存预算、ThinkPRM 两阶段判定、token 统计、截断识别、默认路径和下载入口。真实 GPU 联调与兼容性修复见 [GPU_VALIDATION.md](GPU_VALIDATION.md)。
 
 ## 本轮修改：模块内官方源码与显存预算
 
@@ -188,6 +188,6 @@ ThinkPRM 返回 -1、缺失分数、非数值、非有限数或超出 [0, 1] 的
 - **两阶段受控判定与防崩溃修复**：原仓库跑论文实验使用的是 SGLang 版 `APIThinkPRMVerifier`，而单进程 vLLM 版 `ThinkPRM.predict_correctness_batch` 采用单次自由生成并在全文扫描 `' Yes'/' No'`，在验证思维链超长截断时会误取思考中途的 `' Yes'/' No'` 产生伪分数，且当相反 token 未进入 top-k logprobs 时会因 `scores=[]` 在 `prefix_scores[-1]` 触发 `IndexError`。现将 `predict_correctness_batch` 改为两阶段生成（第一阶段遇到 `'</think>'` 或 `'Is the solution correct?'` 停止，第二阶段补齐 `'</think>\nIs the solution correct?'` 并通过 `MultipleChoiceLogitsProcessor` 约束生成 1 个 `' Yes'/' No'` token），同时使用对数空间稳定化计算概率并在对数概率缺失时安全返回 `-1.0`（映射为 `invalid_score`），且不原地覆写 `self.sampling_params`。
 - **精确 Token 统计与自然停止/截断识别**：在 `ThinkPRM`、`VerificationResult`、`Verifier.verify()` 与离线 `evaluate()` 中打通 `prompt_tokens`、`completion_tokens`、`total_tokens`、`finish_reason`（`'stop'` 自然停止 vs `'length'` 截断）与 `truncated` 字段，支持直接持久化缓存与实验报告汇总。
 
-下一步需要已有本地权重和 GPU 推理环境，完成一次真实调用并检查评分有效率、截断率、上下文预算和验证文本，再接入小组候选集开展实验。真实数据实验和部署性能均未完成；这些限制没有用模拟数据结果替代。
+真实模型已经完成示例集和 AQuA 全量候选验证。剩余工作是目标机器上的 live 一致性复核，以及按论文规模扩展 `n_verify > 1` 或多模型对照；当前主实验固定 `n_verify=1` 的原因与限制已在实验结果中注明。
 
 官方接口依据：[ThinkPRM 实现](https://github.com/mukhal/ThinkPRM/blob/main/prm/thinkprm.py)。
