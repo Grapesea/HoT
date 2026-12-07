@@ -28,6 +28,13 @@ python3 -m unittest discover -s harness/tests -t .     # 应当 73 项全过
 
 ### 0.2 提前跑好、避免现场等待
 
+> ✅ **服务器 `/data/HoT` 上已经预生成好了**（7 个目录，6.3 MB）：
+> `p1_sc10`、`p1_sc40`、`p4_debate_2048`、`p3_cascade_real`、`p8_debate_referee`、
+> `p13_hetero_light`、`p6_ircot`。录屏当天不用再跑，直接演示即可。
+>
+> 如果这些目录被清理过（`git clean -fdx` 会删掉 `runs/`，它是 gitignore 的），
+> 重跑下面这段即可，每条 0.2–0.3 秒。
+
 ```bash
 export PYTHONIOENCODING=utf-8
 for p in p1_sc10 p1_sc40 p4_debate_2048 p3_cascade_real p8_debate_referee p13_hetero_light p6_ircot; do
@@ -35,7 +42,14 @@ for p in p1_sc10 p1_sc40 p4_debate_2048 p3_cascade_real p8_debate_referee p13_he
 done
 ```
 
-这几条各耗时 0.2–0.3 秒，但放在录屏里会显得卡顿，**提前跑完**，现场只演示 `demo` 和 `compare`。
+录屏前 1 分钟的自检（三条，全部应当秒回）：
+
+```bash
+python -m harness policies | wc -l                                   # 20
+python -m harness compare --a harness/runs/p4_debate_2048 \
+                          --b harness/runs/p8_debate_referee | head -4  # b_only=6, p=0.03125
+python -m unittest discover -s harness/tests -t . | tail -3          # 73 tests, OK, 0 skipped
+```
 
 ### 0.3 绝不能出现在画面里的东西
 
