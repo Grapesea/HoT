@@ -1,6 +1,6 @@
 # 测试指南
 
-一句话：**Harness 73 个测试；IRCoT 11 个测试；均不需要 GPU**。
+一句话：**Harness 84 个测试；IRCoT 11 个测试；均不需要 GPU**。
 
 ```bash
 python -m unittest discover -s harness/tests -t .
@@ -121,7 +121,7 @@ python -m unittest harness.tests.test_baselines.BaselineReproduction.test_sc10 -
 ```bash
 # 1) 策略能被解析
 python -m harness policies
-# 期望：列出 8 个策略，最后一行是 p5_retrieval_slot
+# 期望：列出 24 个策略，包括 p14–p17 在线路由
 
 # 2) 单题轨迹：高共识题应当跳过验证
 python -m harness demo --policy harness/configs/p3_cascade.json --question 17

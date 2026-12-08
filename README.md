@@ -25,6 +25,33 @@ python -m harness compare --a harness/runs/p4_debate_2048 --b harness/runs/p8_de
 
 详细结果见 [harness/RESULTS.md](harness/RESULTS.md)，测试分层见 [harness/TESTING.md](harness/TESTING.md)。
 
+终端交互前端可直接输入题目并切换在线或回放路由：
+
+```bash
+python -m harness ui
+```
+
+进入后可用 `/route 2` 切换路由、`/routes` 查看全部路由、`/help` 查看命令。在线路由支持任意 prompt；回放路由用于输入 AQuA test 题号。终端安装 `rich` 时会显示分栏表格和彩色面板，未安装时自动使用基础文本输出。
+
+如需直接输入新问题并查看 Agent 的模型推理轨迹，使用在线交互模式：
+
+```bash
+python -m harness agent
+```
+
+也可以单次提问：
+
+```bash
+python -m harness agent \
+  --ask "13 × 17 等于多少？" \
+  --option "A) 211" \
+  --option "B) 220" \
+  --option "C) 221" \
+  --option "D) 222"
+```
+
+交互模式会自动读取 `ircot/.env` 中的 `SILICONFLOW_API_KEY`、`SILICONFLOW_BASE_URL` 和 `SILICONFLOW_MODEL`，调用 Qwen3-8B，并展示模型思维链、最终回复与结构化答案。该模式需要联网；开启思考后单题通常需要几十秒。
+
 ## 目录
 
 ```text

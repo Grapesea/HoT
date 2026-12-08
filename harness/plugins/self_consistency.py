@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from typing import Any
 
@@ -22,6 +23,15 @@ PROMPT_ID = "sc_4shot_t14"
 # 与 self-consistency/runs/paper_aqua_test254_seed42/config.json 一致
 SAMPLED = {"temperature": 0.7, "top_p": 1.0, "top_k": 40, "max_tokens": 32768}
 EXAMPLE_FILE = "self-consistency/data/aqua_paper_table14.json"
+_FINAL_INSTRUCTION = (
+    "Solve the target question step by step. End with a separate line exactly: "
+    "The answer is (x)."
+)
+_LIVE_CHOICE = re.compile(
+    r"(?:最终答案|正确答案|答案|应选|选择|选)\s*(?:是|为|:|：)?\s*[\(（]?\s*([A-E])"
+    r"|\bFINAL\s*:\s*[\(（]?\s*([A-E])",
+    re.I,
+)
 
 
 def _ensure_import_path() -> None:
@@ -35,6 +45,25 @@ def _parser(prompt: str):
     from self_consistency.parser import TargetChoiceParser
 
     return TargetChoiceParser(prompt)
+
+
+def _live_choice(text: str, options: dict[str, str], finish_reason: str = "stop"):
+    """解析交互模型常见的中英文结论，同时保留原 AQuA parser 作为首选。"""
+    _ensure_import_path()
+    from self_consistency.parser import Decision, clean, parse_end
+
+    if finish_reason == "length":
+        return Decision(None, "length_limit")
+    cleaned = clean(text)
+    decision = parse_end(cleaned, options)
+    if decision.answer:
+        return decision
+    matches = list(_LIVE_CHOICE.finditer(cleaned))
+    if matches:
+        answer = next(value for value in matches[-1].groups() if value).upper()
+        if answer in options:
+            return Decision(answer, "explicit_choice", cleaned[-180:])
+    return decision
 
 
 class ScArchive:
@@ -183,11 +212,26 @@ class ScLive:
         _ensure_import_path()
         from self_consistency.generate import make_prompt
 
-        item = {
-            "question": question.text,
-            "options": [f"{key}) {value}" for key, value in sorted((question.options or {}).items())],
-        }
-        prompt = make_prompt(self.examples, item)
+        options = sorted((question.options or {}).items())
+        if len(options) == 5:
+            item = {
+                "question": question.text,
+                "options": [f"{key}) {value}" for key, value in options],
+            }
+            prompt = make_prompt(self.examples, item)
+        else:
+            # 原论文的目标题固定为 A-E 五项；交互输入允许 2-5 项，使用同一 4-shot 格式。
+            pairs = ["\n".join(self.examples[j:j + 2])
+                     for j in range(0, len(self.examples), 2)]
+            choices = " ".join(
+                f"({key.lower()}) {value}" for key, value in options
+            )
+            target = f"Q: {question.text.strip()} Answer Choices: {choices}\nA:"
+            prompt = "\n\n".join([*pairs, target])
+        before_answer, separator, after_answer = prompt.rpartition("\nA:")
+        if separator:
+            prompt = (f"{before_answer}\n\n{_FINAL_INSTRUCTION}\nA:"
+                      f"{after_answer}")
         if context:
             # 第 4 个模块（检索增强）在这里注入外部知识；空列表即原始 4-shot 提示
             block = "\n".join(f"[{i + 1}] {p.text if hasattr(p, 'text') else p}"
@@ -197,7 +241,7 @@ class ScLive:
 
     def run(self, question: Question, params: dict[str, Any]) -> StageOutcome:
         prompt = self._prompt(question, params.get("context"))
-        parser = _parser(prompt)
+        parser = _parser(prompt) if len(question.options or {}) == 5 else None
         n = int(params.get("n", 10))
         paths: list[Path] = []
         tokens = {"prompt": 0, "completion": 0, "total": 0}
@@ -216,7 +260,13 @@ class ScLive:
             for key, source in (("prompt", "prompt_tokens"), ("completion", "completion_tokens"),
                                 ("total", "total_tokens")):
                 tokens[key] += int(usage.get(source) or 0)
-            decision = parser.parse(reply["text"], reply.get("finish_reason", "stop"))
+            decision = (parser.parse(reply["text"], reply.get("finish_reason", "stop"))
+                        if parser is not None else
+                        _live_choice(reply["text"], question.options or {},
+                                     reply.get("finish_reason", "stop")))
+            if parser is not None and decision.answer is None:
+                decision = _live_choice(reply["text"], question.options or {},
+                                        reply.get("finish_reason", "stop"))
             if decision.answer is None:
                 errors.append(f"sample {index}: {decision.reason}")
             paths.append(Path(

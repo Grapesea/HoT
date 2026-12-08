@@ -68,7 +68,7 @@ SC / IRCoT / 辩论三种来源的提示与解码都不同，错误相关性低�
 ## 4. 复现
 
 ```bash
-python -m unittest discover -s harness/tests -t .        # 73 项，约 3 秒
+python -m unittest discover -s harness/tests -t .        # 84 项，约 3 秒
 python -m harness run --policy harness/configs/p6_ircot.json
 python -m harness run --policy harness/configs/p13_hetero_light.json
 python -m harness run --policy harness/configs/p3_cascade_real.json

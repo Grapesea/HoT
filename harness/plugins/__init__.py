@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from .debate import DebatePlugin
+from .agent import AgentPlugin
 from .ircot import IrcotPlugin
 from .retrieval import NullRetriever
 from .self_consistency import SelfConsistencyPlugin
@@ -9,6 +10,7 @@ from .verifier import VerifierPlugin
 from .vote import VotePlugin
 
 REGISTRY = {
+    "agent": AgentPlugin,
     "self_consistency": SelfConsistencyPlugin,
     "debate": DebatePlugin,
     "verifier": VerifierPlugin,
@@ -28,5 +30,5 @@ def build(use: str, cfg: dict, ctx):
     return REGISTRY[use](cfg, ctx)
 
 
-__all__ = ["REGISTRY", "build", "SelfConsistencyPlugin", "DebatePlugin",
+__all__ = ["REGISTRY", "build", "AgentPlugin", "SelfConsistencyPlugin", "DebatePlugin",
            "VerifierPlugin", "NullRetriever", "IrcotPlugin", "VotePlugin"]

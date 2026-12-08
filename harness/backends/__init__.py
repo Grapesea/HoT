@@ -10,9 +10,16 @@
 from __future__ import annotations
 
 import json
+import os
+import re
 import time
 import urllib.error
 import urllib.request
+
+from .. import layout
+
+
+_ENV_REF = re.compile(r"\$\{([A-Za-z_][A-Za-z0-9_]*)\}")
 
 
 class BackendError(RuntimeError):
@@ -73,9 +80,12 @@ class OpenAICompatBackend:
             raise BackendError("backend returned no response")
 
         choice = reply["choices"][0]
+        message = choice.get("message") or {}
         usage = reply.get("usage") or {}
         return {
-            "text": choice["message"]["content"],
+            "text": message.get("content") or "",
+            # Qwen3 / vLLM 在思考模式下把推理放在独立字段中；普通模型可能没有该字段。
+            "reasoning": message.get("reasoning_content") or message.get("reasoning") or "",
             "finish_reason": choice.get("finish_reason", "stop"),
             "usage": {
                 "prompt_tokens": usage.get("prompt_tokens"),
@@ -121,6 +131,8 @@ def build_backend(cfg: dict | None):
     """按配置构造后端；``None`` / ``{"kind": "none"}`` 表示这次不需要真机生成。"""
     if not cfg or cfg.get("kind") in (None, "none"):
         return None
+    load_env_defaults()
+    cfg = {key: _expand_env(value) for key, value in cfg.items()}
     kind = cfg["kind"]
     if kind == "openai_compat":
         return OpenAICompatBackend(
@@ -130,3 +142,35 @@ def build_backend(cfg: dict | None):
             api_key=cfg.get("api_key"),
         )
     raise ValueError(f"未知后端类型：{kind}")
+
+
+def load_env_defaults() -> None:
+    """加载仓库内被忽略的 .env 文件，同时保留 shell 环境变量的优先级。"""
+    for relative in (".env", "ircot/.env"):
+        path = layout.resolve(relative)
+        if not path.is_file():
+            continue
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#"):
+                continue
+            if line.startswith("export "):
+                line = line[7:].lstrip()
+            key, separator, value = line.partition("=")
+            key = key.strip()
+            if separator and key:
+                os.environ.setdefault(key, value.strip().strip("'\""))
+
+
+def _expand_env(value):
+    if not isinstance(value, str):
+        return value
+
+    def replace(match: re.Match[str]) -> str:
+        name = match.group(1)
+        resolved = os.environ.get(name)
+        if resolved is None:
+            raise ValueError(f"模型后端缺少环境变量 {name}；请配置 shell 或 ircot/.env")
+        return resolved
+
+    return _ENV_REF.sub(replace, value)

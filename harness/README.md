@@ -3,7 +3,7 @@
 > 模块负责人：Harness / 编排（本组 5 人：4 人各做一个算法模块，1 人做编排与评测）
 > 对应选题：选题二「基于大语言模型的思维链推理」
 > 覆盖内容：多路径 + Self-Consistency、Verifier、Multi-Agent Debate、IRCoT 四类插件，以及 BONUS「agentic task 上的 harness engineering」
-> 状态：已实现。20 套策略可回放；73 项离线测试通过；AQuA test 254 题主结果见 [RESULTS.md](RESULTS.md)
+> 状态：已实现。24 套策略可回放；84 项离线测试通过；AQuA test 254 题主结果见 [RESULTS.md](RESULTS.md)
 
 ---
 
@@ -49,7 +49,7 @@ Harness 就是这一层：把三种能力包装成统一接口，用置信度门
 | 能力 | 状态 | 证据 |
 |---|---|---|
 | 统一契约与执行器 | 已实现 | `contracts.py`、`policy.py`、`runner.py`、`trace.py` |
-| 无 GPU 回放与真实产物评测 | 已实现 | 73 项测试，约 3 秒完成；SC / Verifier / Debate / IRCoT 均有回放入口 |
+| 无 GPU 回放与真实产物评测 | 已实现 | 84 项测试，约 3 秒完成；SC / Verifier / Debate / IRCoT 均有回放入口 |
 | 自适应级联 | 已实现 | `p3_cascade_real` 在 AQuA test 上 221/254，8,245 token/题 |
 | Debate referee | 已实现 | `p8_debate_referee` 相对多数投票 +6 题，McNemar `p=0.031` |
 | IRCoT 插件与完整 AQuA 评测 | 已实现 | `plugins/ircot.py`、`p6_ircot`、`ircot/RESULTS.md` |
@@ -505,11 +505,13 @@ harness/
 ├── runner.py               # 执行、预算、门控、回退、续跑
 ├── trace.py                # traces.jsonl + manifest.json + summary.json
 ├── eval.py                 # 准确率 / 成本 / 逐阶段归因 / McNemar
-├── cli.py                  # python -m harness {run,demo,eval,compare,policies}
+├── cli.py                  # python -m harness {run,demo,agent,ui,eval,compare,policies}
+├── ui.py                   # 终端前端：题目输入、路由切换、彩色结果面板
 ├── backends/__init__.py    # OpenAI 兼容后端 + MockBackend
 ├── plugins/
 │   ├── self_consistency.py # archive（答案）/ candidates（含原文）/ live 三种来源
 │   ├── debate.py           # 3×2 协议复刻 + archive / live
+│   ├── agent.py            # 自由输入 Agent + Qwen3 推理轨迹
 │   ├── verifier.py         # library（真机）/ predictions（回放真实分数）/ mock
 │   ├── ircot.py            # 第 4 个模块：读 IRCoT 产出的 prediction JSON
 │   ├── vote.py             # 集成：路径级合并 / 来源级加权投票（含平票规则）
@@ -520,8 +522,8 @@ harness/
 │   ├── analyze_sources.py  # 多来源对照：分歧率、谁在分歧时更常对、oracle 上限
 │   ├── export_verifier_inputs.py  # 候选 → verifier 能吃的 JSONL
 │   └── pull_update.ps1     # 备份 + fetch + 按目录推荐最新分支
-├── configs/                # p0–p13 共 20 套策略
-└── tests/                  # 73 项测试，含基线复现与真实产物回放的硬断言
+├── configs/                # p0–p17 共 24 套策略
+└── tests/                  # 84 项测试，含基线复现与真实产物回放的硬断言
 ```
 
 ### 12.2 跑起来
@@ -530,12 +532,38 @@ harness/
 python -m harness policies                      # 看内置策略
 python -m harness run --policy harness/configs/p1_sc10.json
 python -m harness demo  --policy harness/configs/p3_cascade.json --question 114
+python -m harness agent                           # 输入新问题，展示模型思维链
+python -m harness ui                              # 彩色终端前端 + 路由切换
 python -m harness compare --a harness/runs/p1_sc40 --b harness/runs/p3_cascade
 python -m harness.tools.analyze_sources         # 四来源对照 + oracle 上限
-python -m unittest discover -s harness/tests -t .     # 73 项，约 3 秒
+python -m unittest discover -s harness/tests -t .     # 84 项，约 3 秒
 ```
 
 测试怎么设计、每个测试证明什么、目标机器还需复核哪些 live 路径，见 [TESTING.md](TESTING.md)。
+
+交互式 Agent 使用 `p14_agent_live` 配置调用 Qwen3-8B。启动后输入问题，再逐个输入选项；直接回车开始推理。开放题可以跳过选项。
+
+```text
+问题> 一个长方形长 8 厘米、宽 5 厘米，面积是多少？
+选项 A> A) 13 平方厘米
+选项 B> B) 26 平方厘米
+选项 C> C) 40 平方厘米
+选项 D>
+```
+
+程序会打印 `【模型思维链】`、`【模型最终回复】` 和结构化 `最终答案`。后端配置从被忽略的 `ircot/.env` 自动读取，也支持 shell 环境变量覆盖。模型思维链由 Qwen 生成，可能包含错误，不应视为经过验证的解题证明。
+
+`python -m harness ui` 是推荐的统一终端入口。启动后显示 11 条路由：前 4 条为在线 Agent、Self-Consistency、自适应级联和 Multi-Agent Debate；后 7 条为 Greedy、SC、Verifier、级联、Debate、IRCoT 与多来源融合的固定题库回放。输入 `/route N` 即时切换，`/routes` 查看路由表，`/help` 查看命令。在线路由接受任意 prompt，选择题路由至少输入两个选项；回放路由接受 AQuA test 题号。
+
+也可以用参数直接启动某个路由：
+
+```bash
+python -m harness ui --route 2 --ask "13 × 17 等于多少？" \
+  --option "A) 211" --option "B) 220" \
+  --option "C) 221" --option "D) 222"
+
+python -m harness ui --route 8 --question 114
+```
 
 ### 12.3 复现结果（254 题，AQuA test）
 

@@ -13,7 +13,7 @@
 # 在仓库根目录
 cd /data/HoT
 git checkout harness-review          # 确认在 harness 分支上
-python3 -m unittest discover -s harness/tests -t .     # 应当 73 项全过
+python3 -m unittest discover -s harness/tests -t .     # 应当 84 项全过
 ```
 
 终端设置（很重要，直接影响观感）：
@@ -330,7 +330,7 @@ python -m harness compare --a harness/runs/p4_debate_2048 --b harness/runs/p8_de
 # ⑤ 分歧结构与上限 89.76%
 python -m harness.tools.analyze_sources
 
-# ⑥ 测试：73 项，3 秒
+# ⑥ 测试：84 项，3 秒
 python -m unittest discover -s harness/tests -t .
 ```
 
