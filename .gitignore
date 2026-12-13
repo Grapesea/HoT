@@ -1,10 +1,30 @@
+# Local secrets and machine-specific configuration
 .env
+.env.*
+!.env.example
+!.env.template
 _backup/
 _remote/
-tools/
+/tools/
 .es.pid
+
+# Python environments and caches
+.venv*/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .DS_Store
-docs/
+
+# Keep the fixed Debate runs used by offline replay
+/Multi-Agent-Debate/runs/*
+!/Multi-Agent-Debate/runs/test_both/
+/Multi-Agent-Debate/runs/test_both/*
+!/Multi-Agent-Debate/runs/test_both/config.json
+!/Multi-Agent-Debate/runs/test_both/1024/
+!/Multi-Agent-Debate/runs/test_both/2048/
+
+# Local course materials and recordings
+/docs/
+/report/
+/slides/
+*.mp4
