@@ -120,7 +120,13 @@ python -m verifier evaluate --predictions verifier/predictions.jsonl --labels ve
 
 ---
 
-## 4. `HoT/self-consistency` 上游数据对接现状
+## 4. AQuA 全量验证结果
 
-- `HoT/self-consistency/.gitignore` 第 9 行忽略了 `runs/*/paths_gpu*.jsonl`，导致本地拉取的 `HoT/self-consistency/runs/paper_aqua_test254_seed42/` 仅包含解析后的选项字母和投票结果（`summary.json`），不包含每条采样路径的原始推理文本（`"text"`）。
-- 后续拿到上游原运行目录中的 `paths_gpu4.jsonl` 和 `paths_gpu5.jsonl` 后，按 `index` 与 `HoT/self-consistency/data/aqua-test-26b64ed.json` 对齐，并复用 `HoT/self-consistency/self_consistency/parser.py` 解析出的 `answer` 封装为 `candidates.jsonl` / `labels.jsonl`，即可在配备 GPU 与 `ThinkPRM-1.5B` 权重的服务器上直接开展 254 题全量验证。
+上游候选已导出为 `self-consistency/exports/sc_test_n10_candidates.jsonl`（2,540 条路径）和 `sc_test_n40_candidates.jsonl`（10,160 条路径），并由 `verifier/results/sc_aqua_test254/` 中的预测与评估文件完整归档。
+
+| 配置 | 候选覆盖率 | Majority | Weighted | Best-of-N | 截断率 |
+|---|---:|---:|---:|---:|---:|
+| N=10 | 234/254 | 220 | 220 | 218 | 8.07% |
+| N=40 | 242/254 | 222 | 222 | 222 | 8.47% |
+
+辩论候选的 v2 评分另存为 `debate_predictions_v2.jsonl` 与 `debate_eval_v2.json`：762 条路径中 81 条截断（10.6%），多数票 216/254；Weighted Voting 未优于多数票。完整复现命令见 [results README](../results/sc_aqua_test254/README.md)。

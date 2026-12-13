@@ -1,0 +1,38 @@
+{
+  "name": "p9_debate_verify_all",
+  "description": "辩论 + 全量验证（真实评分 v2：10.6% 截断）：每条辩论回答都送 ThinkPRM，用加权投票定答案。对照 p8（只在无多数时裁判）。",
+  "dataset": {
+    "path": "self-consistency/data/aqua-test-26b64ed.json",
+    "split": "test"
+  },
+  "sources": {
+    "debate": {
+      "source": {
+        "kind": "archive",
+        "path": "Multi-Agent-Debate/runs/test_both"
+      },
+      "budget": 2048
+    },
+    "verifier_debate": {
+      "plugin": "verifier",
+      "kind": "predictions",
+      "path": "verifier/results/sc_aqua_test254/debate_predictions_v2.jsonl"
+    }
+  },
+  "steps": [
+    {
+      "id": "debate",
+      "use": "debate",
+      "params": {
+        "rounds": 2
+      }
+    },
+    {
+      "id": "verify",
+      "use": "verifier_debate"
+    }
+  ],
+  "gates": {},
+  "budget": {},
+  "fallback": "last_non_null"
+}

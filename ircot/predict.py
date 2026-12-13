@@ -32,6 +32,7 @@ def main():
         default="",
     )
     parser.add_argument("--silent", action="store_true", help="silent")
+    parser.add_argument("--threads", type=int, default=1, help="parallel inference workers")
     args = parser.parse_args()
 
     config_filepath = get_config_file_path_from_name_or_path(args.experiment_name_or_path)
@@ -77,6 +78,8 @@ def main():
 
     if args.variable_replacements:
         predict_command += f" --variable-replacements '{args.variable_replacements}'"
+    if args.threads != 1:
+        predict_command += f" --threads {args.threads}"
 
     print(f"Run predict_command: \n{predict_command}\n")
 

@@ -1,0 +1,13 @@
+{
+  "name": "p6_ircot",
+  "description": "IRCoT 模块的 AQuA 结果。AQuA 没有外部检索语料，模块使用 nor_qa 入口（提示词与 SC 相同的 Table 14 四示例），因此这一行是无检索对照。默认读取已归档的完整 254 题预测，也可改为 ircot/predictions 下新生成的目录。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "ircot": {"source": {"kind": "predictions", "path": "ircot/results/aqua_test254/predictions.json"}}
+  },
+  "steps": [
+    {"id": "ircot", "use": "ircot"}
+  ],
+  "gates": {},
+  "budget": {}
+}

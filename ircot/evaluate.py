@@ -22,7 +22,7 @@ from lib import (
 from metrics.drop_answer_em_f1 import DropAnswerEmAndF1
 from metrics.support_em_f1 import SupportEmF1Metric
 from metrics.answer_support_recall import AnswerSupportRecallMetric
-from metrics.aqua_choice import normalize_choice
+from metrics.aqua_choice import ChoiceAccuracyMetric, normalize_choice
 
 
 def answer_extractor(potentially_cot: str) -> str:
@@ -51,8 +51,10 @@ def evaluate_by_dicts(
     id_to_ground_truths: Dict[str, Any],
     id_to_predictions: Dict[str, Any],
 ) -> Dict:
-    if prediction_type in ("answer", "choice"):
+    if prediction_type == "answer":
         metrics = [DropAnswerEmAndF1(), SupportEmF1Metric(do_normalize_answer=True)]
+    elif prediction_type == "choice":
+        metrics = [ChoiceAccuracyMetric(), SupportEmF1Metric(do_normalize_answer=True)]
     elif prediction_type in ("titles", "pids", "real_pids"):
         metrics = [SupportEmF1Metric()]
     elif prediction_type in ("paras"):
@@ -63,7 +65,7 @@ def evaluate_by_dicts(
         prediction = id_to_predictions[id_]
 
         assert isinstance(prediction, (str, list))
-        if prediction_type == "answer" and isinstance(prediction, str):
+        if prediction_type in ("answer", "choice") and isinstance(prediction, str):
             if prediction.strip().startswith("[") or prediction.strip().endswith("]"):
                 prediction = [e for e in prediction.replace('"', "").replace("[", "").replace("]", "").split(",")]
             else:
@@ -78,7 +80,7 @@ def evaluate_by_dicts(
             metrics[1](prediction, ground_truth)
         elif prediction_type == "choice":
             prediction = [normalize_choice(_prediction) for _prediction in prediction]
-            metrics[0](prediction, [ground_truth])
+            metrics[0](prediction, ground_truth)
             metrics[1](prediction, ground_truth)
         elif prediction_type in ("titles", "pids", "real_pids"):
             metrics[0](prediction, ground_truth)

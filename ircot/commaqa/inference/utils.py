@@ -7,7 +7,7 @@ from nltk.stem.porter import PorterStemmer
 
 stemmer = PorterStemmer()
 
-stop_words_set = set(stopwords.words("english"))
+_stop_words_set = None
 
 QUESTION_MARKER = " Q: "
 COMPQ_MARKER = " QC: "
@@ -52,7 +52,25 @@ def stem_tokens(token_arr):
     return [stemmer.stem(token) for token in token_arr]
 
 
+def _load_nltk_stop_words():
+    return stopwords.words("english")
+
+
+def _get_stop_words_set():
+    global _stop_words_set
+    if _stop_words_set is None:
+        try:
+            _stop_words_set = set(_load_nltk_stop_words())
+        except LookupError as exception:
+            raise RuntimeError(
+                "NLTK stopwords are required for stop-word filtering. "
+                "Run `python -m nltk.downloader stopwords`."
+            ) from exception
+    return _stop_words_set
+
+
 def filter_stop_tokens(token_arr):
+    stop_words_set = _get_stop_words_set()
     return [token for token in token_arr if token not in stop_words_set]
 
 

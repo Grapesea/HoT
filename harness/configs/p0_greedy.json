@@ -1,0 +1,15 @@
+{
+  "name": "p0_greedy",
+  "description": "单路径 CoT：下界与成本基准（回放 SC 存档里的 greedy 样本）",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "archive", "path": "self-consistency/runs/paper_aqua_test254_seed42/summary.json"}
+    }
+  },
+  "steps": [
+    {"id": "greedy", "use": "self_consistency", "params": {"mode": "greedy"}}
+  ],
+  "gates": {},
+  "budget": {}
+}

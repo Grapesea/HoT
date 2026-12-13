@@ -1,0 +1,26 @@
+{
+  "name": "p14_agent_live",
+  "description": "交互式 Qwen3-8B Agent：输入任意问题，生成最终答案并展示模型推理轨迹。",
+  "backend": {
+    "kind": "openai_compat",
+    "base_url": "${SILICONFLOW_BASE_URL}",
+    "model": "${SILICONFLOW_MODEL}",
+    "api_key": "${SILICONFLOW_API_KEY}",
+    "timeout": 180,
+    "retries": 2
+  },
+  "sources": {
+    "agent": {
+      "kind": "live",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "max_tokens": 4096,
+      "enable_thinking": true
+    }
+  },
+  "steps": [
+    {"id": "answer", "use": "agent"}
+  ],
+  "budget": {"max_tokens_per_question": 12000, "max_calls_per_question": 2},
+  "fallback": "last_non_null"
+}

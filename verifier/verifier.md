@@ -2,7 +2,7 @@
 
 > 当前实现说明：第一版由 ThinkPRM 适配器将官方评分转换为统一的 `path_score`，默认采用独立的 `structured` 结构感知切分模块（`verifier/splitter.py`），两种选择策略共用相同评分。公共配置无需指定评分来源，省略 `scoring.aggregation`，输出 `aggregation_method=None`。步骤连续分数聚合仍属后续研究，不将 0/1 标签视为连续概率。实际调用配置见 `examples/thinkprm.json`，开发进度与接口说明见 [DEVELOPMENT.md](verifier/DEVELOPMENT.md)。以下保留完整研究方案，未实现的备选模型和后端不属于当前交付。
 
-> 当前主实验使用 `n_verify=1`、`temperature=0.0`。单次评分失败不重试，保留验证文本和失败原因，从其他有效路径中选择；没有可选路径时返回 `answer=None`、`status="no_valid_path"`，由 Harness 回退至已有的 Self-Consistency 答案并记录回退。当前仓库尚未实现 Harness 的回退逻辑。
+> 当前主实验使用 `n_verify=1`、`temperature=0.0`。单次评分失败不重试，保留验证文本和失败原因，从其他有效路径中选择；没有可选路径时返回 `answer=None`、`status="no_valid_path"`。Harness 已实现回退：保留上一阶段答案并记录逐题 `fallbacks`。AQuA test 254 题的 n10/n40 全量结果、辩论候选评分和复现命令见 [results/sc_aqua_test254/README.md](results/sc_aqua_test254/README.md)。
 
 ## 1. 项目目标
 

@@ -1,0 +1,15 @@
+{
+  "verifier": {"model": "launch/ThinkPRM-1.5B"},
+  "runtime": {
+    "engine": "vllm",
+    "model_path": "/data/HoT/verifier/verifier/models/ThinkPRM-1.5B",
+    "max_model_len": 8192,
+    "tensor_parallel_size": 1,
+    "enable_prefix_caching": true,
+    "gpu_memory_gb": 5.6
+  },
+  "generation": {"max_new_tokens": 2048, "temperature": 0.0, "n_verify": 1, "seed": 0},
+  "scoring": {"splitter": "structured"},
+  "selection": {"method": "weighted_voting"},
+  "cache_path": "/data/HoT/verifier/verifier/cache/scores_debate_v2.jsonl"
+}

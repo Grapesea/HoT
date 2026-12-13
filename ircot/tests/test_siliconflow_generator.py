@@ -57,6 +57,11 @@ class SiliconFlowGeneratorTests(unittest.TestCase):
         self.assertEqual(generator.timeout, 12)
         self.assertEqual(generator.max_retries, 3)
 
+    def test_model_token_limit_can_be_overridden_for_local_endpoint(self):
+        with mock.patch.dict(os.environ, {"IR_MODEL_TOKENS_LIMIT": "3600"}, clear=False):
+            generator = SiliconFlowGenerator(max_length=32, model_tokens_limit=30000)
+        self.assertEqual(generator.model_tokens_limit, 3600)
+
 
 if __name__ == "__main__":
     unittest.main()

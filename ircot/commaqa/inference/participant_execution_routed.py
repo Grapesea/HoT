@@ -21,8 +21,8 @@ class RoutedExecutionParticipant(ParticipantModel):
         self.next_model = next_model
         self.end_state = end_state
         self.per_model_calls = {"executer": 0, "op_executer": 0}
-        self.op_model_q_regex = re.compile("\((.+)\) \[([^\]]+)\] (.*)")
-        self.operation_only_regex = re.compile("\((.+)\)(.*)")
+        self.op_model_q_regex = re.compile(r"\((.+)\) \[([^\]]+)\] (.*)")
+        self.operation_only_regex = re.compile(r"\((.+)\)(.*)")
 
     def return_model_calls(self):
         return self.per_model_calls

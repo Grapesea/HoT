@@ -1,0 +1,23 @@
+{
+  "name": "p17_debate_live",
+  "description": "在线 Multi-Agent Debate：三个角色进行两轮交叉质证并做多数投票。",
+  "backend": {
+    "kind": "openai_compat",
+    "base_url": "${SILICONFLOW_BASE_URL}",
+    "model": "${SILICONFLOW_MODEL}",
+    "api_key": "${SILICONFLOW_API_KEY}",
+    "timeout": 180,
+    "retries": 2
+  },
+  "sources": {
+    "debate": {"kind": "live", "budget": 2048, "source": {"kind": "live"}}
+  },
+  "steps": [
+    {"id": "debate", "use": "debate", "params": {
+      "rounds": 2,
+      "max_tokens": 1024
+    }}
+  ],
+  "budget": {"max_tokens_per_question": 36000, "max_calls_per_question": 8},
+  "fallback": "last_non_null"
+}

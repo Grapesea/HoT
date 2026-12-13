@@ -12,3 +12,5 @@ official_evaluation/
 .history
 .temp
 .env
+tools/
+.downloads/

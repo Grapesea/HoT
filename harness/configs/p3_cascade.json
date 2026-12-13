@@ -1,0 +1,29 @@
+{
+  "name": "p3_cascade",
+  "description": "自适应级联：SC@10 打底，只在有分歧时验证，只在低置信时升级辩论。Verifier 为 mock，当前用于验证编排逻辑本身。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "archive", "path": "self-consistency/runs/paper_aqua_test254_seed42/summary.json"}
+    },
+    "verifier": {"kind": "mock"},
+    "debate": {
+      "source": {"kind": "archive", "path": "Multi-Agent-Debate/runs/test_both"},
+      "budget": 2048
+    }
+  },
+  "steps": [
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}},
+    {"id": "verify", "use": "verifier", "when": "disagree", "params": {"top_k": 4}},
+    {"id": "debate", "use": "debate", "when": "low_confidence", "params": {"rounds": 2}},
+    {"id": "judge", "use": "verifier", "when": "debate_no_majority"}
+  ],
+  "gates": {
+    "disagree": {"top1_share_lt": 0.9},
+    "low_confidence": {"margin_lt": 0.5, "max_path_score_lt": 0.75},
+    "debate_no_majority": {"answer_none_is": true},
+    "accept": {"margin_gte": 0.5, "max_path_score_gte": 0.75}
+  },
+  "budget": {"max_tokens_per_question": 60000, "max_calls_per_question": 30},
+  "fallback": "last_non_null"
+}

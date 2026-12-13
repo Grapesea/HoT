@@ -1,0 +1,43 @@
+{
+  "name": "p8_debate_referee",
+  "description": "辩论 + 验证器裁判（真实评分）：辩论有 ≥2 票多数就直接用；没有多数时，用 ThinkPRM 的路径分在 3 个候选里选一个。对照组是 p4_debate_2048（纯多数投票，211/254）。",
+  "dataset": {
+    "path": "self-consistency/data/aqua-test-26b64ed.json",
+    "split": "test"
+  },
+  "sources": {
+    "debate": {
+      "source": {
+        "kind": "archive",
+        "path": "Multi-Agent-Debate/runs/test_both"
+      },
+      "budget": 2048
+    },
+    "verifier_debate": {
+      "plugin": "verifier",
+      "kind": "predictions",
+      "path": "verifier/results/sc_aqua_test254/debate_predictions_v2.jsonl"
+    }
+  },
+  "steps": [
+    {
+      "id": "debate",
+      "use": "debate",
+      "params": {
+        "rounds": 2
+      }
+    },
+    {
+      "id": "judge",
+      "use": "verifier_debate",
+      "when": "debate_no_majority"
+    }
+  ],
+  "gates": {
+    "debate_no_majority": {
+      "answer_none_is": true
+    }
+  },
+  "budget": {},
+  "fallback": "last_non_null"
+}

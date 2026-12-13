@@ -1,0 +1,28 @@
+{
+  "name": "p13_hetero_light",
+  "description": "轻量异质集成：SC@10 + IRCoT + 辩论，三个来源各投一票（等权）。不需要 PRM、不需要额外推理，纯离线合并；AQuA test 上 221/254（87.01%），与需要 ThinkPRM 的 p3_cascade_real 同分，但流水线简单得多。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "sc10": {
+      "plugin": "self_consistency",
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"}
+    },
+    "ircot": {"source": {"kind": "predictions",
+                         "path": "ircot/results/aqua_test254/predictions.json"}},
+    "debate": {
+      "source": {"kind": "archive", "path": "Multi-Agent-Debate/runs/test_both"},
+      "budget": 2048
+    },
+    "vote": {"from": ["sc10", "ircot", "debate"], "mode": "source"}
+  },
+  "steps": [
+    {"id": "sc10", "use": "sc10", "params": {"n": 10}},
+    {"id": "ircot", "use": "ircot"},
+    {"id": "debate", "use": "debate", "params": {"rounds": 2}},
+    {"id": "merge", "use": "vote", "params": {"from": ["sc10", "ircot", "debate"],
+                                              "mode": "source"}}
+  ],
+  "gates": {},
+  "budget": {}
+}

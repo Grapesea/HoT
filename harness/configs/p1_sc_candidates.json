@@ -1,0 +1,16 @@
+{
+  "name": "p1_sc_candidates",
+  "description": "用导出的候选原文跑 SC@10。等 self-consistency/exports/sc_test_n10_candidates.jsonl 到位后，结果必须与 p1_sc10 的 218 题一致——这是候选导出正确性的交叉校验。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n10_candidates.jsonl"}
+    }
+  },
+  "steps": [
+    {"id": "sc10", "use": "self_consistency", "params": {"n": 10}}
+  ],
+  "gates": {},
+  "budget": {}
+}

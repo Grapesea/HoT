@@ -1,0 +1,16 @@
+{
+  "name": "p4_debate_2048",
+  "description": "纯多智能体辩论（2048 token 预算），复现存档的 83.07%",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "debate": {
+      "source": {"kind": "archive", "path": "Multi-Agent-Debate/runs/test_both"},
+      "budget": 2048
+    }
+  },
+  "steps": [
+    {"id": "debate", "use": "debate", "params": {"rounds": 2}}
+  ],
+  "gates": {},
+  "budget": {}
+}

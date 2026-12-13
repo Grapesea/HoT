@@ -1,0 +1,16 @@
+{
+  "name": "p1_sc40_candidates",
+  "description": "用导出的 N=40 候选原文跑 SC@40，结果必须与 p1_sc40 的 222 一致（交叉校验 N=40 导出）。",
+  "dataset": {"path": "self-consistency/data/aqua-test-26b64ed.json", "split": "test"},
+  "sources": {
+    "self_consistency": {
+      "source": {"kind": "candidates",
+                 "path": "self-consistency/exports/sc_test_n40_candidates.jsonl"}
+    }
+  },
+  "steps": [
+    {"id": "sc40", "use": "self_consistency", "params": {"n": 40}}
+  ],
+  "gates": {},
+  "budget": {}
+}
